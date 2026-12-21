@@ -63,7 +63,7 @@ Réponds UNIQUEMENT avec ce JSON :
 Si ce n'est pas une soirée à venir, réponds {"soirees": []}.
 categorie parmi : soiree, club, bar, concert, festival, etudiant, sport, autre. Si l'heure n'est pas écrite, mets 20:00 pour un concert ou un spectacle, 23:00 pour une soirée en club, 19:00 pour un bar, et mets la fin 5 heures plus tard (2 heures pour un match). Si une autre info manque, mets une chaîne vide. N'invente rien.`;
 
-let modele = 0, quotaJour = false;
+let modele = 0, quotaJour = false; const jetons = { e: 0, s: 0 };
 const DEBUT = Date.now(), BUDGET = 20 * 60e3; // on s'arrête de lire au bout de 20 minutes, le reste attend le prochain passage
 const avecDelai = (url, opts, ms) => { const ac = new AbortController(), to = setTimeout(() => ac.abort(), ms); return fetch(url, { ...opts, signal: ac.signal }).finally(() => clearTimeout(to)); };
 async function gemini(p) {
@@ -78,7 +78,7 @@ async function gemini(p) {
         model: MODELE_CLAUDE, max_tokens: 4000, output_config: { effort: 'low' },
         messages: [{ role: 'user', content: [{ type: 'image', source: { type: 'base64', media_type: mime, data: buf.toString('base64') } }, { type: 'text', text: consigne(p) }] }]
       });
-      p.buf = buf;
+      p.buf = buf; jetons.e += r.usage?.input_tokens || 0; jetons.s += r.usage?.output_tokens || 0;
       if (r.stop_reason === 'refusal') return '{"soirees": []}';
       return r.content.filter(b => b.type === 'text').map(b => b.text).join('');
     } catch (e) {
@@ -160,5 +160,6 @@ const garde = Date.now() - 21 * 864e5;
 writeJSON('data/ig_vus.json', Object.fromEntries(Object.entries(vus).filter(([, t]) => t > garde)));
 writeJSON('data/ig_erreurs.json', { quand: new Date().toISOString(), erreurs });
 console.log(`OK : ${aLire.length} posts lus, ${nouvelles.length} soirées trouvées, ${ajout} nouvelles. Erreurs : ${erreurs.length}`);
+if (claude) console.log(`Claude : ${jetons.e} jetons lus, ${jetons.s} écrits (environ ${((jetons.e * 2 + jetons.s * 10) / 1e6).toFixed(3)} $ au tarif Sonnet)`);
 erreurs.slice(0, 10).forEach(e => console.log(' -', e));
 if (aLire.length && nouvelles.length === 0 && erreurs.length >= aLire.length) process.exit(1);
