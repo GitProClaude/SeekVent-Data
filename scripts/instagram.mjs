@@ -61,7 +61,7 @@ Regarde l'image (souvent une affiche) et le texte. Dis si ce post annonce une ou
 Réponds UNIQUEMENT avec ce JSON :
 {"soirees": [{ "titre": "nom court de la soirée", "debut": "2026-12-19T23:00:00+01:00", "fin": "2026-12-20T05:00:00+01:00", "style": "techno, house, shatta, afro, rap, latino...", "categorie": "club", "prix": "15 €", "gratuit": false, "resume": "une phrase qui donne envie"}]}
 Si ce n'est pas une soirée à venir, réponds {"soirees": []}.
-categorie parmi : soiree, club, bar, concert, festival, etudiant, sport, autre. Si l'heure n'est pas écrite, mets 20:00 pour un concert ou un spectacle, 23:00 pour une soirée en club, 19:00 pour un bar, et mets la fin 5 heures plus tard (2 heures pour un match). Si une autre info manque, mets une chaîne vide. N'invente rien.`;
+categorie parmi : club (boîte de nuit, soirée DJ), bar (soirée dans un bar), concert, spectacle (théâtre, humour, cabaret), activite (jeux, échecs, quiz, karaoké, cours, atelier), sport, autre. Si l'heure n'est pas écrite, mets 20:00 pour un concert ou un spectacle, 23:00 pour une soirée en club, 19:00 pour un bar, et mets la fin 5 heures plus tard (2 heures pour un match). Si une autre info manque, mets une chaîne vide. N'invente rien.`;
 
 let modele = 0, quotaJour = false; const jetons = { e: 0, s: 0 };
 const DEBUT = Date.now(), BUDGET = 20 * 60e3; // on s'arrête de lire au bout de 20 minutes, le reste attend le prochain passage
@@ -100,7 +100,7 @@ async function gemini(p) {
   throw new Error('Gemini : trop de demandes, on réessaiera au prochain passage');
 }
 
-const CATS = ['soiree', 'club', 'bar', 'concert', 'festival', 'etudiant', 'sport', 'autre'];
+const CATS = ['club', 'bar', 'concert', 'spectacle', 'activite', 'sport', 'autre', 'soiree'];
 const nouvelles = [];
 let n = 0;
 for (const p of aLire) {

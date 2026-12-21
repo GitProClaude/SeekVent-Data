@@ -3,6 +3,9 @@
 // celles qui ne sont pas finies et commencent dans les 32 jours, sans les messes.
 import fs from 'node:fs';
 import { readJSON, writeJSON, sansAcc, CULTE } from './common.mjs';
+import { categorie } from './categorie.mjs';
+
+const typeLieu = new Map(readJSON('lieux.json', []).map(l => [sansAcc(l.nom || ''), l.type_lieu || '']));
 
 const now = Date.now(), max = now + 32 * 864e5;
 const rows = [...readJSON('data/oa.json', []), ...readJSON('data/ig.json', [])]
@@ -11,7 +14,7 @@ const rows = [...readJSON('data/oa.json', []), ...readJSON('data/ig.json', [])]
   .filter(r => !CULTE.test(sansAcc(r.titre)))
   .sort((a, b) => a.debut.localeCompare(b.debut));
 
-const ev = rows.map(r => [r.uid, r.categorie || 'autre', r.titre || '', r.debut, r.fin, r.lieu || '', r.adresse || '',
+const ev = rows.map(r => [r.uid, categorie(r, typeLieu.get(sansAcc(r.lieu || '')) || ''), r.titre || '', r.debut, r.fin, r.lieu || '', r.adresse || '',
   +(+r.lat).toFixed(6), +(+r.lon).toFixed(6), r.prix || '', r.description || '', r.lien || '', r.source || '', r.style || '', r.image || '', 'Lyon']);
 writeJSON('events.json', { v: 2, ville: 'lyon', maj: new Date().toISOString(), n: ev.length, ev });
 
