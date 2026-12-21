@@ -57,27 +57,33 @@ Réponds UNIQUEMENT avec ce JSON :
 Si ce n'est pas une soirée à venir, réponds {"soirees": []}.
 categorie parmi : soiree, club, bar, concert, festival, etudiant, sport, autre. Si l'heure n'est pas écrite, mets 20:00 pour un concert ou un spectacle, 23:00 pour une soirée en club, 19:00 pour un bar, et mets la fin 5 heures plus tard (2 heures pour un match). Si une autre info manque, mets une chaîne vide. N'invente rien.`;
 
-let modele = 0;
+let modele = 0, quotaJour = false;
+const DEBUT = Date.now(), BUDGET = 20 * 60e3; // on s'arrête de lire au bout de 20 minutes, le reste attend le prochain passage
+const avecDelai = (url, opts, ms) => { const ac = new AbortController(), to = setTimeout(() => ac.abort(), ms); return fetch(url, { ...opts, signal: ac.signal }).finally(() => clearTimeout(to)); };
 async function gemini(p) {
-  const img = await fetch(p.image);
+  const img = await avecDelai(p.image, {}, 20000);
   if (!img.ok) throw new Error('affiche ' + img.status);
   const buf = Buffer.from(await img.arrayBuffer());
   const mime = (img.headers.get('content-type') || 'image/jpeg').split(';')[0];
   const body = JSON.stringify({ contents: [{ parts: [{ text: consigne(p) }, { inline_data: { mime_type: mime, data: buf.toString('base64') } }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.1 } });
-  for (let essai = 0; essai < 4; essai++) {
-    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${MODELES[modele]}:generateContent`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': GEMINI }, body });
+  for (let essai = 0; essai < 3; essai++) {
+    const r = await avecDelai(`https://generativelanguage.googleapis.com/v1beta/models/${MODELES[modele]}:generateContent`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': GEMINI }, body }, 90000);
     if (r.ok) { const j = await r.json(); p.buf = buf; return (((j.candidates || [])[0] || {}).content || {}).parts?.map(x => x.text || '').join('') || ''; }
-    const t = (await r.text()).slice(0, 200);
-    if (r.status === 404 && modele < MODELES.length - 1) { modele++; continue; }
-    if (r.status === 429 || r.status >= 500) { await sleep(20000 * (essai + 1)); continue; }
-    throw new Error(`Gemini ${r.status} ${t}`);
+    const t = (await r.text()).slice(0, 600);
+    if ((r.status === 404 || (r.status === 429 && /PerDay|per day|limit: 0/i.test(t))) && modele < MODELES.length - 1) { console.log(`modèle ${MODELES[modele]} indisponible (${r.status}), on passe à ${MODELES[modele + 1]}`); modele++; continue; }
+    if (r.status === 429 && /PerDay|per day|limit: 0/i.test(t)) { quotaJour = true; throw new Error('Gemini : limite du jour atteinte, la suite au prochain passage'); }
+    if (r.status === 429 || r.status >= 500) { const w = +((t.match(/retry in ([\d.]+)s/i) || [])[1] || 30); console.log(`Gemini ${r.status}, pause ${Math.ceil(w)} s`); await sleep(Math.min(w, 60) * 1000 + 1000); continue; }
+    throw new Error(`Gemini ${r.status} ${t.slice(0, 200)}`);
   }
   throw new Error('Gemini : trop de demandes, on réessaiera au prochain passage');
 }
 
 const CATS = ['soiree', 'club', 'bar', 'concert', 'festival', 'etudiant', 'sport', 'autre'];
 const nouvelles = [];
+let n = 0;
 for (const p of aLire) {
+  if (quotaJour || Date.now() - DEBUT > BUDGET) { console.log('arrêt : ' + (quotaJour ? 'limite du jour Gemini' : 'temps écoulé') + `, ${aLire.length - n} posts gardés pour plus tard`); break; }
+  n++; console.log(`${n}/${aLire.length} @${p.lieu.instagram}`);
   let txt;
   try { txt = await gemini(p); } catch (e) { erreurs.push(`${p.lieu.instagram} : ${String(e.message).slice(0, 160)}`); await sleep(5000); continue; }
   vus[p.uid] = Date.now();
