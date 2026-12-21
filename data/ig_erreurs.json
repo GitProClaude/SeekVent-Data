@@ -1,7 +1,7 @@
 {
- "quand": "2026-12-21T10:09:30.865Z",
+ "quand": "2026-12-21T10:27:30.488Z",
  "erreurs": [
-  "rockneat : Gemini : trop de demandes, on réessaiera au prochain passage",
-  "ldlc_arena : Gemini refuse la clé (401) : clé à refaire dans aistudio.google.com/apikey"
+  "lesucrelyon : Gemini : trop de demandes, on réessaiera au prochain passage",
+  "rockneat : Gemini refuse la clé (403) : clé à refaire dans aistudio.google.com/apikey"
  ]
 }
