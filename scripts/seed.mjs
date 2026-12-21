@@ -10,7 +10,7 @@ const rows = ev.map(a => Object.fromEntries(K.map((k, i) => [k, a[i] ?? ''])));
 const oa = rows.filter(x => !x.uid.startsWith('ig-')), ig = rows.filter(x => x.uid.startsWith('ig-'));
 fs.mkdirSync('images', { recursive: true });
 for (const x of ig) {
-  const id = x.uid.replace(/-\d+$/, '');
+  const id = x.uid.replace(/-\d{1,2}$/, '');
   if (!/^https:/.test(x.image)) continue;
   if (!fs.existsSync(`images/${id}.jpg`)) {
     try { const im = await fetch(x.image); if (im.ok) fs.writeFileSync(`images/${id}.jpg`, Buffer.from(await im.arrayBuffer())); else { console.warn('affiche', x.uid, im.status); continue; } }

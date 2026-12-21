@@ -16,6 +16,6 @@ const ev = rows.map(r => [r.uid, r.categorie || 'autre', r.titre || '', r.debut,
 writeJSON('events.json', { v: 2, ville: 'lyon', maj: new Date().toISOString(), n: ev.length, ev });
 
 // Les copies d'affiches Instagram des soirées finies depuis plus de 2 jours sont effacées.
-const garder = new Set(readJSON('data/ig.json', []).filter(r => new Date(r.fin).getTime() > now - 2 * 864e5).map(r => r.uid.replace(/-\d+$/, '')));
+const garder = new Set(readJSON('data/ig.json', []).filter(r => new Date(r.fin).getTime() > now - 2 * 864e5).map(r => r.uid.replace(/-\d{1,2}$/, '')));
 if (fs.existsSync('images')) for (const f of fs.readdirSync('images')) if (f.endsWith('.jpg') && !garder.has(f.slice(0, -4))) fs.unlinkSync('images/' + f);
 console.log(`events.json : ${ev.length} événements (${ev.filter(e => e[0].startsWith('ig-')).length} Instagram)`);
