@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-21T17:51:48.247Z",
- "n": 84,
+ "maj": "2026-12-21T19:00:03.706Z",
+ "n": 85,
  "ev": [
   [
    "oa-89138582",
@@ -1010,6 +1010,24 @@
    "OpenAgenda",
    "",
    "https://img.openagenda.com/main/56ca16eaba4d44a2b0da87d243741975.base.image.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18044884907893625",
+   "bar",
+   "Nouvel An chez Soda",
+   "2026-12-31T17:30:00.000Z",
+   "2027-01-01T03:00:00.000Z",
+   "Soda Bar",
+   "7 rue de la Martinière, 69001 Lyon",
+   45.76828,
+   4.829024,
+   "",
+   "Réveillon au Soda Bar avec DJ set de Greg S et cocktails signatures dès 8 € jusqu'à 4h du matin.",
+   "https://www.instagram.com/reel/DhODm1voc4D/",
+   "Instagram @sodabarlyon",
+   "soul",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18044884907893625.jpg",
    "Lyon"
   ],
   [

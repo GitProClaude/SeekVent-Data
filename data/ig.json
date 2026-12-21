@@ -220,6 +220,26 @@
   "mis_a_jour": "2026-12-21T10:42:58.759Z"
  },
  {
+  "uid": "ig-18044884907893625",
+  "titre": "Nouvel An chez Soda",
+  "categorie": "bar",
+  "style": "soul",
+  "debut": "2026-12-31T17:30:00.000Z",
+  "fin": "2027-01-01T03:00:00.000Z",
+  "lieu": "Soda Bar",
+  "adresse": "7 rue de la Martinière, 69001 Lyon",
+  "lat": 45.76828,
+  "lon": 4.829024,
+  "prix": "",
+  "gratuit": false,
+  "description": "Réveillon au Soda Bar avec DJ set de Greg S et cocktails signatures dès 8 € jusqu'à 4h du matin.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18044884907893625.jpg",
+  "lien": "https://www.instagram.com/reel/DhODm1voc4D/",
+  "source": "Instagram @sodabarlyon",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-21T18:59:59.936Z"
+ },
+ {
   "uid": "ig-17920368855515481",
   "titre": "Soirée Time Machine",
   "categorie": "bar",
@@ -918,6 +938,26 @@
   "source": "Instagram @larayonne_",
   "ville": "Lyon",
   "mis_a_jour": "2026-12-17T20:55:32.000Z"
+ },
+ {
+  "uid": "ig-17939584905411039",
+  "titre": "EYEHATEGOD + BL'AST!",
+  "categorie": "concert",
+  "style": "sludge metal, metal",
+  "debut": "2027-04-20T18:00:00.000Z",
+  "fin": "2027-04-20T23:00:00.000Z",
+  "lieu": "Rock'n Eat",
+  "adresse": "32 quai Arloing, 69009 Lyon",
+  "lat": 45.77098,
+  "lon": 4.81149,
+  "prix": "20 € en prévente, 25 € sur place",
+  "gratuit": false,
+  "description": "Les légendes du sludge d'EYEHATEGOD en tournée européenne au Rock N' Eat, avec les furieux BL'AST! en invités spéciaux.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17939584905411039.jpg",
+  "lien": "https://www.instagram.com/p/DhOGFwttdqq/",
+  "source": "Instagram @rockneat",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-21T18:59:54.469Z"
  },
  {
   "uid": "ig-18660868918052228",
