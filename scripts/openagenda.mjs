@@ -1,11 +1,12 @@
 // Robot OpenAgenda (Shotgun, Fnac Spectacles, See Tickets et agendas lyonnais)
 // Reprend le robot n8n « Seekvent - Événements Lyon (OpenAgenda) » : chaque heure, lit les événements
-// des 7 prochains jours dans le Grand Lyon, les met au format Seekvent et les range dans data/oa.json.
+// des 14 prochains jours dans le Grand Lyon, les met au format Seekvent et les range dans data/oa.json.
 import { sleep, readJSON, writeJSON, sansAcc, km, CULTE, getJSON } from './common.mjs';
 
 const KEY = process.env.OPENAGENDA_KEY;
 if (!KEY) { console.error('Secret OPENAGENDA_KEY manquant'); process.exit(1); }
 const OA = 'https://api.openagenda.com/v2';
+const JOURS = 14; // fenêtre lue : les 14 prochains jours (comme la bande des jours de l'appli)
 const H = { headers: { key: KEY } };
 const FICHIER = 'data/oa.json';
 
@@ -42,8 +43,25 @@ async function agendas() {
 }
 
 // ---------- 2. Lire les événements ----------
+// Lit toutes les pages d'un agenda (100 événements par page, 5 pages au plus).
+async function toutes(a, p) {
+  const tout = [];
+  let after = null;
+  for (let page = 0; page < 5; page++) {
+    const q = new URLSearchParams(p);
+    if (after) for (const v of after) q.append('after[]', v);
+    let r;
+    try { r = await getJSON(`${OA}/agendas/${a.uid}/events?${q}`, { ...H, timeout: 45000 }); }
+    catch (e) { console.warn('agenda', a.slug || a.uid, e.message); break; }
+    const ev = r.events || [];
+    tout.push(...ev);
+    if (ev.length < 100 || !Array.isArray(r.after) || !r.after.length) break;
+    after = r.after;
+  }
+  return tout;
+}
 async function evenements(liste) {
-  const lim = new Date(Date.now() + 7 * 864e5).toISOString();
+  const lim = new Date(Date.now() + JOURS * 864e5).toISOString();
   const out = [];
   for (let i = 0; i < liste.length; i += 3) {
     const lot = liste.slice(i, i + 3);
@@ -51,9 +69,9 @@ async function evenements(liste) {
       const p = new URLSearchParams([['relative[]', 'current'], ['relative[]', 'upcoming'], ['timings[lte]', lim],
         ['geo[northEast][lat]', BB[2]], ['geo[northEast][lng]', BB[3]], ['geo[southWest][lat]', BB[0]], ['geo[southWest][lng]', BB[1]],
         ['detailed', '1'], ['size', '100']]);
-      return getJSON(`${OA}/agendas/${a.uid}/events?${p}`, { ...H, timeout: 45000 }).catch(e => { console.warn('agenda', a.slug || a.uid, e.message); return {}; });
+      return toutes(a, p);
     }));
-    for (const r of res) out.push(...(r.events || []));
+    for (const r of res) out.push(...r);
     await sleep(250);
   }
   return out;
@@ -94,7 +112,7 @@ function formater(events) {
     if (ENFANTS.test(titre + ' ' + desc + ' ' + kw) && !ADULTE.test(titre)) continue;
     const all = (e.timings || []).map(x => ({ b: new Date(x.begin), f: new Date(x.end) }));
     if (all.length > 1) { const span = Math.max(...all.map(x => +x.f)) - Math.min(...all.map(x => +x.b)); if (span > 14 * 864e5 && !ADULTE.test(titre)) continue; }
-    const t = all.filter(x => x.f.getTime() > now && x.b.getTime() < now + 7 * 864e5).sort((a, b) => a.b - b.b)[0];
+    const t = all.filter(x => x.f.getTime() > now && x.b.getTime() < now + JOURS * 864e5).sort((a, b) => a.b - b.b)[0];
     if (!t) continue;
     const loc = e.location || {};
     const lat = Number(loc.latitude), lon = Number(loc.longitude);
