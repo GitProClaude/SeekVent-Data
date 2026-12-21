@@ -86,5 +86,109 @@
   ],
   "t": "housenumber",
   "s": 0.5180842731285437
+ },
+ "PLACE SAINT JEAN, 69005, LYON, LYON|45.761|4.826": {
+  "c": [
+   4.826479,
+   45.760954
+  ],
+  "t": "street",
+  "s": 0.7618363779480752
+ },
+ "1, Place Antonin Jutard, 69003, LYON, LYON|45.757|4.841": {
+  "c": [
+   4.841261,
+   45.756531
+  ],
+  "t": "housenumber",
+  "s": 0.7811794377927095
+ },
+ "18/20, Quai de Bondy, 69005, LYON, LYON|45.766|4.829": {
+  "c": [
+   4.82886,
+   45.765626
+  ],
+  "t": "housenumber",
+  "s": 0.7096602388990797
+ },
+ "7 Rue Mourguet, 69005, LYON, LYON|45.760|4.826": {
+  "c": [
+   4.825882,
+   45.759715
+  ],
+  "t": "housenumber",
+  "s": 0.7543296489737618
+ },
+ "45 Rue Saint-Georges, 69005, LYON, LYON|45.757|4.825": {
+  "c": [
+   4.824588,
+   45.756942
+  ],
+  "t": "housenumber",
+  "s": 0.7849179761904761
+ },
+ "1, place Bertone, 69004, LYON, LYON|45.777|4.835": {
+  "c": [
+   4.834629,
+   45.777548
+  ],
+  "t": "housenumber",
+  "s": 0.6377442540365182
+ },
+ "67, chemin de Vassieux, 69300, CALUIRE-ET-CUIRE, CALUIRE-ET-CUIRE|45.798|4.867": {
+  "c": [
+   4.866923,
+   45.797955
+  ],
+  "t": "housenumber",
+  "s": 0.6813574400844008
+ },
+ "Rue du Castellard, 69370, SAINT-DIDIER-AU-MONT-D'OR, SAINT-DIDIER-AU-MONT-D'OR|45.811|4.797": {
+  "c": [
+   4.796603,
+   45.810656
+  ],
+  "t": "street",
+  "s": 0.611979684322309
+ },
+ "2 MONTEE DU GOURGUILLON, 69005, LYON, LYON|45.759|4.825": {
+  "c": [
+   4.82536,
+   45.759416
+  ],
+  "t": "housenumber",
+  "s": 0.7908257869036985
+ },
+ "1 PLACE ANTONIN JUTARD, 69003, LYON, LYON|45.757|4.841": {
+  "c": [
+   4.841261,
+   45.756531
+  ],
+  "t": "housenumber",
+  "s": 0.7811794819819821
+ },
+ "7 IMPASSE FLESSELLES, 69001, LYON, LYON|45.771|4.825": {
+  "c": [
+   4.824731,
+   45.770487
+  ],
+  "t": "housenumber",
+  "s": 0.7724929749898255
+ },
+ "353 Avenue Jean Jaurès, 69007, LYON, LYON|45.724|4.832": {
+  "c": [
+   4.829983,
+   45.724638
+  ],
+  "t": "housenumber",
+  "s": 0.7970356977350656
+ },
+ "331 rue Francis de Pressensé, Villeurbanne|45.767|4.898": {
+  "c": [
+   4.898008,
+   45.766508
+  ],
+  "t": "housenumber",
+  "s": 0.9849316666666668
  }
 }
