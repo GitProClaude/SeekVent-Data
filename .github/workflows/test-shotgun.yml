@@ -4,11 +4,18 @@ jobs:
   t:
     runs-on: ubuntu-latest
     steps:
-      - run: |
-          UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
-          curl -sL -A "$UA" -o p.html -w "code %{http_code} size %{size_download}\n" https://shotgun.live/fr/venues/la-marquise
-          grep -o '<script type="application/ld+json"[^>]*>[^<]*' p.html | head -c 4000; echo
-          echo ---- NEXT
-          grep -c '__NEXT_DATA__' p.html || true
-          grep -o 'self.__next_f.push' p.html | wc -l
-          grep -oE '"startTime":"[^"]+"|"startDate":"[^"]+"|"/fr/events/[a-z0-9-]+' p.html | sort -u | head -40
+      - env:
+          K: ${{ secrets.OPENAGENDA_KEY }}
+        run: |
+          cat > t.mjs <<'JS'
+          const H={headers:{key:process.env.K}};
+          const g=async u=>(await fetch(u,H)).json();
+          const a=await g('https://api.openagenda.com/v2/agendas?search=shotgun&size=20');
+          for (const ag of a.agendas||[]) {
+            const e=await g(`https://api.openagenda.com/v2/agendas/${ag.uid}/events?search=marquise&relative[]=upcoming&size=20&detailed=0`);
+            const f=await g(`https://api.openagenda.com/v2/agendas/${ag.uid}/events?search=docks&relative[]=upcoming&size=20&detailed=0`);
+            console.log('AGENDA',ag.slug,ag.uid,'marquise',e.total,'docks',f.total);
+            for (const x of [...(e.events||[]),...(f.events||[])]) console.log('  ',x.title?.fr||JSON.stringify(x.title),'|',x.location?.name,'|',x.firstTiming?.begin||'');
+          }
+          JS
+          node t.mjs
