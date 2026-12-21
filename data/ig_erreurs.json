@@ -1,26 +1,7 @@
 {
- "quand": "2026-12-21T09:53:51.531Z",
+ "quand": "2026-12-21T10:09:30.865Z",
  "erreurs": [
-  "lesucrelyon : Gemini 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"The bound service account is deleted or disabled. The service account bound to the API key must be ac",
-  "hotclubdelyon : Gemini 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"The bound service account is deleted or disabled. The service account bound to the API key must be ac",
-  "rockneat : Gemini 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"The bound service account is deleted or disabled. The service account bound to the API key must be ac",
-  "marche_gare : Gemini 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"The bound service account is deleted or disabled. The service account bound to the API key must be ac",
-  "halletonygarnier : Gemini 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"The bound service account is deleted or disabled. The service account bound to the API key must be ac",
-  "maisonmlyon : Gemini 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"The bound service account is deleted or disabled. The service account bound to the API key must be ac",
-  "sonic_lyon : Gemini 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"The bound service account is deleted or disabled. The service account bound to the API key must be ac",
-  "sodabarlyon : Gemini 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"The bound service account is deleted or disabled. The service account bound to the API key must be ac",
-  "fandkbistroclub : Gemini 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"The bound service account is deleted or disabled. The service account bound to the API key must be ac",
-  "lecoupdepelle : Gemini 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"The bound service account is deleted or disabled. The service account bound to the API key must be ac",
-  "rockneat : Gemini 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"The bound service account is deleted or disabled. The service account bound to the API key must be ac",
-  "ldlc_arena : Gemini 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"The bound service account is deleted or disabled. The service account bound to the API key must be ac",
-  "marche_gare : Gemini 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"The bound service account is deleted or disabled. The service account bound to the API key must be ac",
-  "halletonygarnier : Gemini 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"The bound service account is deleted or disabled. The service account bound to the API key must be ac",
-  "ldlc_arena : Gemini 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"The bound service account is deleted or disabled. The service account bound to the API key must be ac",
-  "penicheloupika : Gemini 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"The bound service account is deleted or disabled. The service account bound to the API key must be ac",
-  "epicerie_moderne : Gemini 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"The bound service account is deleted or disabled. The service account bound to the API key must be ac",
-  "halletonygarnier : Gemini 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"The bound service account is deleted or disabled. The service account bound to the API key must be ac",
-  "maisonmlyon : Gemini 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"The bound service account is deleted or disabled. The service account bound to the API key must be ac",
-  "larayonne_ : Gemini 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"The bound service account is deleted or disabled. The service account bound to the API key must be ac",
-  "epicerie_moderne : Gemini 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"The bound service account is deleted or disabled. The service account bound to the API key must be ac"
+  "rockneat : Gemini : trop de demandes, on réessaiera au prochain passage",
+  "ldlc_arena : Gemini refuse la clé (401) : clé à refaire dans aistudio.google.com/apikey"
  ]
 }
