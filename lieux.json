@@ -348,5 +348,15 @@
     "lat": 45.74,
     "lon": 4.8146,
     "actif": true
+  },
+  {
+    "nom": "La Marquise (péniche)",
+    "instagram": "lamarquiselyon",
+    "type_lieu": "club",
+    "style": "techno, house",
+    "adresse": "20 quai Victor Augagneur, 69003 Lyon",
+    "lat": 45.7586,
+    "lon": 4.841,
+    "actif": true
   }
 ]
