@@ -1,0 +1,26 @@
+name: Reprendre les événements de n8n (une fois)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: robots
+  cancel-in-progress: false
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/seed.mjs
+      - run: node scripts/build.mjs
+      - name: Enregistrer
+        run: |
+          git config user.name "seekvent-robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "Reprise des événements de n8n"
+          git push

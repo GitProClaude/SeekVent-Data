@@ -1,0 +1,136 @@
+// Robot Instagram : lit les posts publics des lieux de lieux.json (API officielle Business Discovery),
+// Gemini lit l'affiche et le texte, et les soirées à venir sont rangées dans data/ig.json.
+// Un post déjà lu n'est jamais relu (data/ig_vus.json), pour rester dans l'offre gratuite de Gemini.
+import fs from 'node:fs';
+import { sleep, readJSON, writeJSON, sansAcc, km, getJSON } from './common.mjs';
+
+const META = process.env.META_TOKEN, GEMINI = process.env.GEMINI_KEY;
+if (!META || !GEMINI) { console.error('Secrets META_TOKEN ou GEMINI_KEY manquants'); process.exit(1); }
+const IG_ID = '17841433752336257';           // compte pro @seekvent
+const RAW = 'https://raw.githubusercontent.com/GitProClaude/seekvent-data/main';
+const JOURS = 7, MAX_POSTS = 40;
+const MODELES = ['gemini-3.5-flash', 'gemini-2.5-flash'];
+const lieux = readJSON('lieux.json', []).filter(l => l.actif && l.instagram);
+const vus = readJSON('data/ig_vus.json', {});
+const erreurs = [];
+
+// ---------- 1. Lire les derniers posts ----------
+const DATE = /(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|\b(lun|mar|mer|jeu|ven|sam|dim)\.|janv|f[ée]vr|mars|avril|mai\b|juin|juil|ao[uû]t|sept|oct|nov|d[ée]c|ce soir|demain|this (fri|sat)|tonight|\b\d{1,2}[\/.]\d{1,2}\b|\b\d{1,2} ?[h:]\d{0,2}\b)/i;
+const limite = Date.now() - JOURS * 864e5;
+const posts = [];
+for (const l of lieux) {
+  const u = l.instagram.replace(/^@/, '').trim();
+  const fields = `business_discovery.username(${u}){media.limit(8){id,caption,media_url,thumbnail_url,permalink,timestamp,media_type}}`;
+  try {
+    const r = await getJSON(`https://graph.facebook.com/v25.0/${IG_ID}?fields=${encodeURIComponent(fields)}&access_token=${encodeURIComponent(META)}`, { timeout: 20000 }, 2);
+    for (const m of (((r.business_discovery || {}).media || {}).data || [])) {
+      if (!m || !m.id || vus['ig-' + m.id]) continue;
+      if (!(new Date(m.timestamp).getTime() > limite)) continue;
+      const cap = String(m.caption || '');
+      if (cap.length > 40 && !DATE.test(cap)) { vus['ig-' + m.id] = Date.now(); continue; }
+      const image = m.media_type === 'VIDEO' ? (m.thumbnail_url || '') : (m.media_url || '');
+      if (!image) continue;
+      posts.push({ uid: 'ig-' + m.id, caption: cap.slice(0, 2000), image, lien: m.permalink || '', publie_le: m.timestamp, lieu: l });
+    }
+  } catch (e) {
+    const msg = String(e.message || e);
+    erreurs.push(`@${u} : ${msg.slice(0, 160)}`);
+    if (/OAuthException|code\":190|expired|Session has expired/i.test(msg)) { console.error('Le jeton Meta ne marche plus : à renouveler.'); break; }
+  }
+  await sleep(1500);
+}
+posts.sort((a, b) => new Date(b.publie_le) - new Date(a.publie_le));
+const aLire = posts.slice(0, MAX_POSTS);
+console.log('posts nouveaux', posts.length, '| lus cette fois', aLire.length);
+
+// ---------- 2. Gemini lit l'affiche ----------
+const jour = new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Paris' });
+const consigne = p => `Tu aides l'appli de sorties Seekvent à Lyon. Voici un post Instagram publié le ${p.publie_le} par le lieu « ${p.lieu.nom} » (${p.lieu.adresse}). Nous sommes le ${jour}.
+
+Texte du post :
+${p.caption || '(aucun texte)'}
+
+Regarde l'image (souvent une affiche) et le texte. Dis si ce post annonce une ou plusieurs soirées précises à venir, avec une date. Si le post annonce plusieurs soirées (programme de la semaine), mets-les toutes dans la liste. Une simple photo d'ambiance, un recrutement ou une soirée déjà passée ne comptent pas. Un match à venir dans ce lieu compte aussi (catégorie sport).
+
+Réponds UNIQUEMENT avec ce JSON :
+{"soirees": [{ "titre": "nom court de la soirée", "debut": "2026-12-19T23:00:00+01:00", "fin": "2026-12-20T05:00:00+01:00", "style": "techno, house, shatta, afro, rap, latino...", "categorie": "club", "prix": "15 €", "gratuit": false, "resume": "une phrase qui donne envie"}]}
+Si ce n'est pas une soirée à venir, réponds {"soirees": []}.
+categorie parmi : soiree, club, bar, concert, festival, etudiant, sport, autre. Si l'heure n'est pas écrite, mets 20:00 pour un concert ou un spectacle, 23:00 pour une soirée en club, 19:00 pour un bar, et mets la fin 5 heures plus tard (2 heures pour un match). Si une autre info manque, mets une chaîne vide. N'invente rien.`;
+
+let modele = 0;
+async function gemini(p) {
+  const img = await fetch(p.image);
+  if (!img.ok) throw new Error('affiche ' + img.status);
+  const buf = Buffer.from(await img.arrayBuffer());
+  const mime = (img.headers.get('content-type') || 'image/jpeg').split(';')[0];
+  const body = JSON.stringify({ contents: [{ parts: [{ text: consigne(p) }, { inline_data: { mime_type: mime, data: buf.toString('base64') } }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.1 } });
+  for (let essai = 0; essai < 4; essai++) {
+    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${MODELES[modele]}:generateContent`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': GEMINI }, body });
+    if (r.ok) { const j = await r.json(); p.buf = buf; return (((j.candidates || [])[0] || {}).content || {}).parts?.map(x => x.text || '').join('') || ''; }
+    const t = (await r.text()).slice(0, 200);
+    if (r.status === 404 && modele < MODELES.length - 1) { modele++; continue; }
+    if (r.status === 429 || r.status >= 500) { await sleep(20000 * (essai + 1)); continue; }
+    throw new Error(`Gemini ${r.status} ${t}`);
+  }
+  throw new Error('Gemini : trop de demandes, on réessaiera au prochain passage');
+}
+
+const CATS = ['soiree', 'club', 'bar', 'concert', 'festival', 'etudiant', 'sport', 'autre'];
+const nouvelles = [];
+for (const p of aLire) {
+  let txt;
+  try { txt = await gemini(p); } catch (e) { erreurs.push(`${p.lieu.instagram} : ${String(e.message).slice(0, 160)}`); await sleep(5000); continue; }
+  vus[p.uid] = Date.now();
+  const m = txt.match(/\{[\s\S]*\}/);
+  let r = null; try { r = m ? JSON.parse(m[0]) : null; } catch { }
+  const liste = r && Array.isArray(r.soirees) ? r.soirees : [];
+  // L'adresse d'image d'Instagram expire au bout de quelques jours : on garde une copie dans le dépôt.
+  if (liste.length && p.buf) { fs.mkdirSync('images', { recursive: true }); fs.writeFileSync(`images/${p.uid}.jpg`, p.buf); p.image = `${RAW}/images/${p.uid}.jpg`; }
+  liste.forEach((s, k) => {
+    if (!s || !s.debut) return;
+    const debut = new Date(s.debut), fin = s.fin ? new Date(s.fin) : new Date(debut.getTime() + 5 * 3600e3);
+    if (isNaN(debut) || isNaN(fin) || fin.getTime() < Date.now()) return;
+    const l = p.lieu;
+    nouvelles.push({
+      uid: k === 0 ? p.uid : p.uid + '-' + k, titre: String(s.titre || ('Soirée ' + l.nom)).slice(0, 140),
+      categorie: CATS.includes(s.categorie) ? s.categorie : (l.type_lieu === 'bar' ? 'bar' : 'club'),
+      style: String(s.style || l.style || '').toLowerCase().slice(0, 80),
+      debut: debut.toISOString(), fin: fin.toISOString(), lieu: l.nom, adresse: l.adresse, lat: l.lat, lon: l.lon,
+      prix: String(s.prix || '').slice(0, 60), gratuit: !!s.gratuit, description: String(s.resume || '').slice(0, 300),
+      image: p.image, lien: p.lien, source: 'Instagram @' + l.instagram, ville: 'Lyon', mis_a_jour: new Date().toISOString()
+    });
+  });
+  await sleep(6500); // offre gratuite : environ 10 demandes par minute
+}
+
+// ---------- 3. Enlever les doublons et ranger ----------
+const normN = s => sansAcc(s).replace(/^(le|la|les|l')\s*/, '').replace(/[^a-z0-9]/g, '');
+const jourP = d => new Date(new Date(d).getTime() + 3600e3 - 6 * 3600e3).toISOString().slice(0, 10);
+const dateP = d => new Date(new Date(d).getTime() + 3600e3).toISOString().slice(0, 10);
+const VIDES = new Set(['club', 'soiree', 'soirees', 'night', 'concert', 'party', 'live', 'release', 'fete', 'avec', 'lyon', 'presente', 'edition', 'special', 'nouvel']);
+const motsT = s => new Set(sansAcc(s).split(/[^a-z0-9]+/).filter(w => w.length >= 4 && !VIDES.has(w)));
+const motCommun = (a, b) => { const A = motsT(a); for (const w of motsT(b)) if (A.has(w)) return true; return false; };
+const ig = readJSON('data/ig.json', []).filter(r => new Date(r.fin).getTime() > Date.now() - 6 * 3600e3);
+const connus = readJSON('data/oa.json', []).concat(ig);
+let ajout = 0;
+for (const e of nouvelles) {
+  const t = new Date(e.debut).getTime(), nl = normN(e.lieu);
+  const doublon = connus.some(r => {
+    if (r.uid === e.uid) return false;
+    const proche = Math.abs(new Date(r.debut).getTime() - t) <= 3600e3 || ((jourP(r.debut) === jourP(e.debut) || dateP(r.debut) === dateP(e.debut)) && motCommun(r.titre, e.titre));
+    if (!proche) return false;
+    const memeNom = nl && normN(r.lieu) && (normN(r.lieu).includes(nl) || nl.includes(normN(r.lieu)));
+    return memeNom || (r.lat && e.lat && km(r.lat, r.lon, e.lat, e.lon) < 0.15);
+  });
+  if (doublon) continue;
+  const i = ig.findIndex(r => r.uid === e.uid);
+  if (i >= 0) ig[i] = e; else { ig.push(e); ajout++; }
+  connus.push(e);
+}
+writeJSON('data/ig.json', ig.sort((a, b) => a.debut.localeCompare(b.debut)));
+const garde = Date.now() - 21 * 864e5;
+writeJSON('data/ig_vus.json', Object.fromEntries(Object.entries(vus).filter(([, t]) => t > garde)));
+writeJSON('data/ig_erreurs.json', { quand: new Date().toISOString(), erreurs });
+console.log(`OK : ${aLire.length} posts lus, ${nouvelles.length} soirées trouvées, ${ajout} nouvelles. Erreurs : ${erreurs.length}`);
+erreurs.slice(0, 10).forEach(e => console.log(' -', e));
+if (aLire.length && nouvelles.length === 0 && erreurs.length >= aLire.length) process.exit(1);

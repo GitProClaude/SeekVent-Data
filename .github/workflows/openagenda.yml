@@ -1,0 +1,33 @@
+name: Robot OpenAgenda (chaque heure)
+on:
+  schedule:
+    - cron: '5 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: robots
+  cancel-in-progress: false
+jobs:
+  robot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Lire OpenAgenda et Shotgun
+        env:
+          OPENAGENDA_KEY: ${{ secrets.OPENAGENDA_KEY }}
+        run: node scripts/openagenda.mjs
+      - name: Fabriquer events.json
+        run: node scripts/build.mjs
+      - name: Enregistrer
+        run: |
+          git config user.name "seekvent-robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "OpenAgenda : mise à jour"
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done

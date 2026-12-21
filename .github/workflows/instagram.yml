@@ -1,0 +1,34 @@
+name: Robot Instagram (toutes les 3 heures)
+on:
+  schedule:
+    - cron: '20 */3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: robots
+  cancel-in-progress: false
+jobs:
+  robot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Lire les posts Instagram des lieux
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          GEMINI_KEY: ${{ secrets.GEMINI_KEY }}
+        run: node scripts/instagram.mjs
+      - name: Fabriquer events.json
+        run: node scripts/build.mjs
+      - name: Enregistrer
+        run: |
+          git config user.name "seekvent-robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "Instagram : mise à jour"
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done
