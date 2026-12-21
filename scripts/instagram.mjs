@@ -71,6 +71,7 @@ async function gemini(p) {
     if (r.ok) { const j = await r.json(); p.buf = buf; return (((j.candidates || [])[0] || {}).content || {}).parts?.map(x => x.text || '').join('') || ''; }
     const t = (await r.text()).slice(0, 600);
     if ((r.status === 404 || r.status === 401 || r.status === 403 || (r.status === 429 && /PerDay|per day|limit: 0|exceeded your current quota/i.test(t)) || (r.status === 503 && essai > 0)) && modele < MODELES.length - 1) { console.log(`modèle ${MODELES[modele]} indisponible (${r.status}), on passe à ${MODELES[modele + 1]}`); modele++; continue; }
+    if (r.status === 401 || r.status === 403) { quotaJour = true; throw new Error('Gemini refuse la clé (' + r.status + ') : clé à refaire dans aistudio.google.com/apikey'); }
     if (r.status === 429 && /PerDay|per day|limit: 0|exceeded your current quota/i.test(t)) { quotaJour = true; throw new Error('Gemini : limite du jour atteinte, la suite au prochain passage'); }
     if (r.status === 429 || r.status >= 500) { const w = +((t.match(/retry in ([\d.]+)s/i) || [])[1] || 30); console.log(`Gemini ${r.status}, pause ${Math.ceil(w)} s`); await sleep(Math.min(w, 60) * 1000 + 1000); continue; }
     throw new Error(`Gemini ${r.status} ${t.slice(0, 200)}`);
@@ -82,7 +83,7 @@ const CATS = ['soiree', 'club', 'bar', 'concert', 'festival', 'etudiant', 'sport
 const nouvelles = [];
 let n = 0;
 for (const p of aLire) {
-  if (quotaJour || Date.now() - DEBUT > BUDGET) { console.log('arrêt : ' + (quotaJour ? 'limite du jour Gemini' : 'temps écoulé') + `, ${aLire.length - n} posts gardés pour plus tard`); break; }
+  if (quotaJour || Date.now() - DEBUT > BUDGET) { console.log('arrêt : ' + (quotaJour ? 'Gemini indisponible (limite du jour ou clé refusée)' : 'temps écoulé') + `, ${aLire.length - n} posts gardés pour plus tard`); break; }
   n++; console.log(`${n}/${aLire.length} @${p.lieu.instagram}`);
   let txt;
   try { txt = await gemini(p); } catch (e) { erreurs.push(`${p.lieu.instagram} : ${String(e.message).slice(0, 160)}`); await sleep(5000); continue; }
