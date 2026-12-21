@@ -1,7 +1,4 @@
 {
- "quand": "2026-12-21T10:29:20.067Z",
- "erreurs": [
-  "lesucrelyon : Gemini : trop de demandes, on réessaiera au prochain passage",
-  "rockneat : Gemini refuse la clé (403) : clé à refaire dans aistudio.google.com/apikey"
- ]
+ "quand": "2026-12-21T10:43:35.466Z",
+ "erreurs": []
 }
