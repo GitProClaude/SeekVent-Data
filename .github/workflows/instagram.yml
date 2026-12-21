@@ -17,10 +17,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - run: npm install --no-audit --no-fund
       - name: Lire les posts Instagram des lieux
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           GEMINI_KEY: ${{ secrets.GEMINI_KEY }}
+          ANTHROPIC_KEY: ${{ secrets.ANTHROPIC_KEY }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
         run: node scripts/instagram.mjs
       - name: Fabriquer events.json
         run: node scripts/build.mjs

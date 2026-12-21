@@ -4,8 +4,14 @@
 import fs from 'node:fs';
 import { sleep, readJSON, writeJSON, sansAcc, km, getJSON } from './common.mjs';
 
-const META = process.env.META_TOKEN, GEMINI = process.env.GEMINI_KEY;
-if (!META || !GEMINI) { console.error('Secrets META_TOKEN ou GEMINI_KEY manquants'); process.exit(1); }
+const META = process.env.META_TOKEN, GEMINI = process.env.GEMINI_KEY, CLAUDE = process.env.ANTHROPIC_KEY;
+if (!META || (!GEMINI && !CLAUDE)) { console.error('Secrets manquants : META_TOKEN, et ANTHROPIC_KEY ou GEMINI_KEY'); process.exit(1); }
+// Si le secret ANTHROPIC_KEY existe, Claude lit les affiches ; sinon Gemini.
+const MODELE_CLAUDE = process.env.CLAUDE_MODEL || 'claude-opus-5-5';
+let claude = null;
+let Anthropic = null;
+if (CLAUDE) { ({ default: Anthropic } = await import('@anthropic-ai/sdk')); claude = new Anthropic({ apiKey: CLAUDE }); console.log('lecteur : Claude', MODELE_CLAUDE); }
+else console.log('lecteur : Gemini');
 const IG_ID = '17841433752336257';           // compte pro @seekvent
 const RAW = 'https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main';
 const JOURS = 7, MAX_POSTS = 15; // 15 affiches au plus par passage (8 passages par jour), pour rester discret avec Gemini
@@ -64,7 +70,22 @@ async function gemini(p) {
   const img = await avecDelai(p.image, {}, 20000);
   if (!img.ok) throw new Error('affiche ' + img.status);
   const buf = Buffer.from(await img.arrayBuffer());
-  const mime = (img.headers.get('content-type') || 'image/jpeg').split(';')[0];
+  let mime = (img.headers.get('content-type') || 'image/jpeg').split(';')[0];
+  if (claude) {
+    if (!['image/jpeg', 'image/png', 'image/gif', 'image/webp'].includes(mime)) mime = 'image/jpeg';
+    try {
+      const r = await claude.messages.create({
+        model: MODELE_CLAUDE, max_tokens: 4000, output_config: { effort: 'low' },
+        messages: [{ role: 'user', content: [{ type: 'image', source: { type: 'base64', media_type: mime, data: buf.toString('base64') } }, { type: 'text', text: consigne(p) }] }]
+      });
+      p.buf = buf;
+      if (r.stop_reason === 'refusal') return '{"soirees": []}';
+      return r.content.filter(b => b.type === 'text').map(b => b.text).join('');
+    } catch (e) {
+      if (e instanceof Anthropic.AuthenticationError || e instanceof Anthropic.PermissionDeniedError) { quotaJour = true; throw new Error('Claude refuse la clé : à vérifier dans console.anthropic.com'); }
+      throw new Error('Claude ' + (e.status || '') + ' ' + String(e.message).slice(0, 160));
+    }
+  }
   const body = JSON.stringify({ contents: [{ parts: [{ text: consigne(p) }, { inline_data: { mime_type: mime, data: buf.toString('base64') } }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.1 } });
   for (let essai = 0; essai < 3; essai++) {
     const r = await avecDelai(`https://generativelanguage.googleapis.com/v1beta/models/${MODELES[modele]}:generateContent`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': GEMINI }, body }, 90000);
@@ -107,7 +128,7 @@ for (const p of aLire) {
       image: p.image, lien: p.lien, source: 'Instagram @' + l.instagram, ville: 'Lyon', mis_a_jour: new Date().toISOString()
     });
   });
-  await sleep(10000); // une affiche toutes les 10 s au plus
+  await sleep(claude ? 1000 : 10000); // Gemini gratuit : une affiche toutes les 10 s au plus
 }
 
 // ---------- 3. Enlever les doublons et ranger ----------
