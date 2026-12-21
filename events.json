@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-21T15:16:46.474Z",
- "n": 83,
+ "maj": "2026-12-21T15:18:40.163Z",
+ "n": 84,
  "ev": [
   [
    "oa-93531186",
@@ -1442,6 +1442,24 @@
    "Instagram @radiantbellevue",
    "punk, théâtre musical",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18096513752301721.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-17998975104059134",
+   "concert",
+   "Borderline + Great Panic Roger",
+   "2027-01-15T19:30:00.000Z",
+   "2027-01-16T00:30:00.000Z",
+   "Kraspek Myzik",
+   "28 montée Saint-Sébastien, 69001 Lyon",
+   45.772171,
+   4.835315,
+   "6 € · 9 € · 11 € · 16,5 € + adhésion à l'association Lerocke",
+   "Nouvelle date au Kraspek Myzik : le nü rock explosif de Borderline suivi du post punk noise et electro incendiaire de Great Panic Roger.",
+   "https://www.instagram.com/p/DhNwEW0kfCN/",
+   "Instagram @kraspek_myzik",
+   "nu rock, post punk, noise, electro",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17998975104059134.jpg",
    "Lyon"
   ],
   [

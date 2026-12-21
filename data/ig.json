@@ -380,6 +380,26 @@
   "mis_a_jour": "2026-12-21T10:43:24.795Z"
  },
  {
+  "uid": "ig-17998975104059134",
+  "titre": "Borderline + Great Panic Roger",
+  "categorie": "concert",
+  "style": "nu rock, post punk, noise, electro",
+  "debut": "2027-01-15T19:30:00.000Z",
+  "fin": "2027-01-16T00:30:00.000Z",
+  "lieu": "Kraspek Myzik",
+  "adresse": "28 montée Saint-Sébastien, 69001 Lyon",
+  "lat": 45.772171,
+  "lon": 4.835315,
+  "prix": "6 € · 9 € · 11 € · 16,5 € + adhésion à l'association Lerocke",
+  "gratuit": false,
+  "description": "Nouvelle date au Kraspek Myzik : le nü rock explosif de Borderline suivi du post punk noise et electro incendiaire de Great Panic Roger.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17998975104059134.jpg",
+  "lien": "https://www.instagram.com/p/DhNwEW0kfCN/",
+  "source": "Instagram @kraspek_myzik",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-21T15:18:32.658Z"
+ },
+ {
   "uid": "ig-18049550897827778",
   "titre": "DJ Marthely Birthday",
   "categorie": "bar",
