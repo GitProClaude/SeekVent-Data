@@ -1,0 +1,14 @@
+name: Test Shotgun (temporaire)
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
+          curl -sL -A "$UA" -o p.html -w "code %{http_code} size %{size_download}\n" https://shotgun.live/fr/venues/la-marquise
+          grep -o '<script type="application/ld+json"[^>]*>[^<]*' p.html | head -c 4000; echo
+          echo ---- NEXT
+          grep -c '__NEXT_DATA__' p.html || true
+          grep -o 'self.__next_f.push' p.html | wc -l
+          grep -oE '"startTime":"[^"]+"|"startDate":"[^"]+"|"/fr/events/[a-z0-9-]+' p.html | sort -u | head -40
