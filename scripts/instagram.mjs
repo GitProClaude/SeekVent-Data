@@ -7,7 +7,7 @@ import { sleep, readJSON, writeJSON, sansAcc, km, getJSON } from './common.mjs';
 const META = process.env.META_TOKEN, GEMINI = process.env.GEMINI_KEY, CLAUDE = process.env.ANTHROPIC_KEY;
 if (!META || (!GEMINI && !CLAUDE)) { console.error('Secrets manquants : META_TOKEN, et ANTHROPIC_KEY ou GEMINI_KEY'); process.exit(1); }
 // Si le secret ANTHROPIC_KEY existe, Claude lit les affiches ; sinon Gemini.
-const MODELE_CLAUDE = process.env.CLAUDE_MODEL || 'claude-opus-5-5';
+const MODELE_CLAUDE = process.env.CLAUDE_MODEL || 'claude-sonnet-5-5';
 let claude = null;
 let Anthropic = null;
 if (CLAUDE) { ({ default: Anthropic } = await import('@anthropic-ai/sdk')); claude = new Anthropic({ apiKey: CLAUDE }); console.log('lecteur : Claude', MODELE_CLAUDE); }
