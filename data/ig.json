@@ -21,8 +21,9 @@
  },
  {
   "uid": "ig-18205945564386085",
-  "categorie": "soiree",
   "titre": "Salsa Night – Cours initiation débutant",
+  "categorie": "soiree",
+  "style": "salsa, latino",
   "debut": "2026-12-23T19:30:00.000Z",
   "fin": "2026-12-23T20:30:00.000Z",
   "lieu": "Calle Latino",
@@ -30,19 +31,19 @@
   "lat": 45.7509,
   "lon": 4.82456,
   "prix": "10 € + une boisson offerte au choix",
-  "description": "Initiez-vous à la salsa avec Nathanael & Monika dans une ambiance latino conviviale à la Calle Latino, boisson offerte incluse.",
+  "gratuit": false,
+  "description": "Un cours d'initiation à la salsa pour débutants avec Nathanael et Monika, dans une ambiance conviviale à la Calle Latino, boisson offerte comprise.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18205945564386085.jpg",
   "lien": "https://www.instagram.com/p/Dg8gAb9IEk2/",
   "source": "Instagram @callelatino",
-  "style": "salsa, latino",
-  "image": "",
   "ville": "Lyon",
-  "gratuit": false,
-  "mis_a_jour": "2026-12-21T08:04:42.139Z"
+  "mis_a_jour": "2026-12-21T11:44:49.168Z"
  },
  {
   "uid": "ig-18509633533096931",
-  "categorie": "club",
   "titre": "International Social Club",
+  "categorie": "club",
+  "style": "variés",
   "debut": "2026-12-23T22:00:00.000Z",
   "fin": "2026-12-24T03:00:00.000Z",
   "lieu": "Maison M",
@@ -50,14 +51,13 @@
   "lat": 45.7688,
   "lon": 4.8276,
   "prix": "Gratuit",
-  "description": "Une soirée pour rencontrer du monde, découvrir d'autres cultures et voyager sans quitter Lyon, de la beach party au club jusqu'au petit matin.",
+  "gratuit": true,
+  "description": "Rencontre du monde, découvre d'autres cultures et voyage sans quitter Lyon, de la beach party au club, en entrée libre.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18509633533096931.jpg",
   "lien": "https://www.instagram.com/p/DhALcEYl0Ag/",
   "source": "Instagram @maisonmlyon",
-  "style": "musiques du monde",
-  "image": "",
   "ville": "Lyon",
-  "gratuit": true,
-  "mis_a_jour": "2026-12-21T08:04:42.139Z"
+  "mis_a_jour": "2026-12-21T11:44:06.572Z"
  },
  {
   "uid": "ig-17915390271306806",
@@ -381,8 +381,9 @@
  },
  {
   "uid": "ig-18049550897827778",
-  "categorie": "bar",
   "titre": "DJ Marthely Birthday",
+  "categorie": "bar",
+  "style": "latino",
   "debut": "2027-01-16T17:30:00.000Z",
   "fin": "2027-01-17T02:00:00.000Z",
   "lieu": "Calle Latino",
@@ -390,14 +391,13 @@
   "lat": 45.7509,
   "lon": 4.82456,
   "prix": "Gratuit",
-  "description": "Calle Latino fête l'anniversaire de DJ Marthely : ambiance latino dès 18h30, DJ aux platines de 22h à 3h, entrée gratuite toute la nuit.",
+  "gratuit": true,
+  "description": "Calle Latino fête l'anniversaire de DJ Marthely avec un set aux platines de 22h à 3h et une entrée gratuite toute la nuit.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18049550897827778.jpg",
   "lien": "https://www.instagram.com/p/Dg93z7poG05/",
   "source": "Instagram @callelatino",
-  "style": "latino",
-  "image": "",
   "ville": "Lyon",
-  "gratuit": true,
-  "mis_a_jour": "2026-12-21T08:04:42.139Z"
+  "mis_a_jour": "2026-12-21T11:44:40.007Z"
  },
  {
   "uid": "ig-17961136206339790",
@@ -512,18 +512,18 @@
   "lon": 4.85751,
   "prix": "",
   "gratuit": false,
-  "description": "Le rap de ST Graal sur la scène de L'Épicerie Moderne.",
-  "image": "",
+  "description": "Le rap de ST Graal fait sa rentrée 2027 sur la scène de L'Épicerie Moderne.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17996200223862150.jpg",
   "lien": "https://www.instagram.com/p/Dg-lkDeiKI0/",
   "source": "Instagram @epicerie_moderne",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-17T20:55:32.000Z"
+  "mis_a_jour": "2026-12-21T11:44:19.544Z"
  },
  {
   "uid": "ig-18069573020550030",
-  "titre": "Les iNOUïS du Printemps de Bourges : auditions (jour 1)",
+  "titre": "Les iNOUïS du Printemps de Bourges – Auditions Rhône-Alpes (jour 1)",
   "categorie": "concert",
-  "style": "scène émergente",
+  "style": "concert, scène émergente",
   "debut": "2027-02-03T19:00:00.000Z",
   "fin": "2027-02-04T00:00:00.000Z",
   "lieu": "L'Épicerie Moderne",
@@ -532,18 +532,18 @@
   "lon": 4.85751,
   "prix": "Gratuit sur réservation",
   "gratuit": true,
-  "description": "Les artistes présélectionnés pour les iNOUïS du Printemps de Bourges, gratuit sur réservation.",
-  "image": "",
+  "description": "Découvre les artistes présélectionnés Rhône-Alpes pour les iNOUïS du Printemps de Bourges sur la scène de L'Épicerie Moderne.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18069573020550030.jpg",
   "lien": "https://www.instagram.com/p/DhAtP44CNd4/",
   "source": "Instagram @epicerie_moderne",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-17T20:55:32.000Z"
+  "mis_a_jour": "2026-12-21T11:43:59.409Z"
  },
  {
   "uid": "ig-18069573020550030-1",
-  "titre": "Les iNOUïS du Printemps de Bourges : auditions (jour 2)",
+  "titre": "Les iNOUïS du Printemps de Bourges – Auditions Rhône-Alpes (jour 2)",
   "categorie": "concert",
-  "style": "scène émergente",
+  "style": "concert, scène émergente",
   "debut": "2027-02-04T19:00:00.000Z",
   "fin": "2027-02-05T00:00:00.000Z",
   "lieu": "L'Épicerie Moderne",
@@ -552,12 +552,12 @@
   "lon": 4.85751,
   "prix": "Gratuit sur réservation",
   "gratuit": true,
-  "description": "Deuxième soirée d'auditions avec 8 projets en lice, gratuit sur réservation.",
-  "image": "",
+  "description": "Deuxième soir des auditions régionales avec huit projets en lice : Dear Pola, Lisa Claudie, Tulipe Tulipe, Yanka, Salut l'Orage, 13 avril, Insen et Toera.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18069573020550030.jpg",
   "lien": "https://www.instagram.com/p/DhAtP44CNd4/",
   "source": "Instagram @epicerie_moderne",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-17T20:55:32.000Z"
+  "mis_a_jour": "2026-12-21T11:43:59.409Z"
  },
  {
   "uid": "ig-17929385088448833",
@@ -712,12 +712,12 @@
   "lon": 4.85751,
   "prix": "",
   "gratuit": false,
-  "description": "Une pop kaléidoscope entre exaltation, poésie et mélancolie.",
-  "image": "",
+  "description": "Une pop kaléidoscopique entre exaltation, poésie et mélancolie, pour les fans de King Krule et Sébastien Tellier.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17996200223862150.jpg",
   "lien": "https://www.instagram.com/p/Dg-lkDeiKI0/",
   "source": "Instagram @epicerie_moderne",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-17T20:55:32.000Z"
+  "mis_a_jour": "2026-12-21T11:44:19.544Z"
  },
  {
   "uid": "ig-18055580552814488-1",
@@ -752,12 +752,12 @@
   "lon": 4.85751,
   "prix": "",
   "gratuit": false,
-  "description": "L'étoile montante du rap belge, pour le festival Les Chants de Mars.",
-  "image": "",
+  "description": "L'étoile montante du rap belge et son hip-hop introspectif et poétique, dans le cadre du Festival Les Chants de Mars.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17996200223862150.jpg",
   "lien": "https://www.instagram.com/p/Dg-lkDeiKI0/",
   "source": "Instagram @epicerie_moderne",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-17T20:55:32.000Z"
+  "mis_a_jour": "2026-12-21T11:44:19.544Z"
  },
  {
   "uid": "ig-18137182744704894-1",
@@ -783,7 +783,7 @@
   "uid": "ig-17996200223862150-3",
   "titre": "Johan Papaconstantino",
   "categorie": "concert",
-  "style": "pop, funk, électro",
+  "style": "nouvelle pop, funk, electro, raï'n'b",
   "debut": "2027-03-24T18:30:00.000Z",
   "fin": "2027-03-24T23:30:00.000Z",
   "lieu": "L'Épicerie Moderne",
@@ -792,12 +792,12 @@
   "lon": 4.85751,
   "prix": "",
   "gratuit": false,
-  "description": "Funk, électro, chanson et influences grecques et corses.",
-  "image": "",
+  "description": "Un univers libre aux origines grecques et corses, mêlant funk, electro, chanson française et Raï'n'B.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17996200223862150.jpg",
   "lien": "https://www.instagram.com/p/Dg-lkDeiKI0/",
   "source": "Instagram @epicerie_moderne",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-17T20:55:32.000Z"
+  "mis_a_jour": "2026-12-21T11:44:19.544Z"
  },
  {
   "uid": "ig-18055580552814488-2",
@@ -901,7 +901,7 @@
  },
  {
   "uid": "ig-18660868918052228",
-  "titre": "ASININE",
+  "titre": "Asinine",
   "categorie": "concert",
   "style": "rap",
   "debut": "2027-04-28T18:00:00.000Z",
@@ -912,12 +912,12 @@
   "lon": 4.91703,
   "prix": "",
   "gratuit": false,
-  "description": "La rappeuse marseillaise asinine237 et ses sons acoustiques et expérimentaux.",
-  "image": "",
+  "description": "La rappeuse marseillaise asinine237 présente son univers singulier, entre sonorités acoustiques, mélodies électroniques et expérimentations, avant la sortie de son premier album.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18660868918052228.jpg",
   "lien": "https://www.instagram.com/p/Dg9yeNnMFof/",
   "source": "Instagram @larayonne_",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-17T20:55:32.000Z"
+  "mis_a_jour": "2026-12-21T11:44:44.544Z"
  },
  {
   "uid": "ig-18669861151012257",
@@ -960,6 +960,26 @@
   "mis_a_jour": "2026-12-17T20:55:32.000Z"
  },
  {
+  "uid": "ig-18132915040856758",
+  "titre": "Marilyn Manson",
+  "categorie": "concert",
+  "style": "shock rock, metal",
+  "debut": "2027-06-15T18:00:00.000Z",
+  "fin": "2027-06-15T23:00:00.000Z",
+  "lieu": "Halle Tony Garnier",
+  "adresse": "20 place Docteurs Charles et Christophe Mérieux, 69007 Lyon",
+  "lat": 45.731366,
+  "lon": 4.825486,
+  "prix": "",
+  "gratuit": false,
+  "description": "Vingt ans après son premier concert à la Halle, le Shock Rock sulfureux de Marilyn Manson revient à Lyon.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18132915040856758.jpg",
+  "lien": "https://www.instagram.com/p/DhAqRayJRwE/",
+  "source": "Instagram @halletonygarnier",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-21T11:44:02.585Z"
+ },
+ {
   "uid": "ig-17963968179016695",
   "titre": "SKÁLD",
   "categorie": "concert",
@@ -992,12 +1012,12 @@
   "lon": 4.91703,
   "prix": "",
   "gratuit": false,
-  "description": "Trois groupes de metal extrême réunis à La Rayonne.",
-  "image": "",
+  "description": "Trois groupes de metal extrême réunis pour une soirée de chaos entre orchestrations apocalyptiques, black metal mélodique et blackened speed metal.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18222699871359053.jpg",
   "lien": "https://www.instagram.com/p/Dg9y256sQjO/",
   "source": "Instagram @larayonne_",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-17T20:55:32.000Z"
+  "mis_a_jour": "2026-12-21T11:44:11.430Z"
  },
  {
   "uid": "ig-17946973020101745",

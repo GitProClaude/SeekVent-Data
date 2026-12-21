@@ -1,27 +1,9 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-21T11:25:20.994Z",
- "n": 45,
+ "maj": "2026-12-21T11:44:50.228Z",
+ "n": 44,
  "ev": [
-  [
-   "oa-39898555",
-   "spectacle",
-   "Les Cadeaux du Cœur - Acte 2 Théâtre, Lyon",
-   "2026-12-21T09:30:00.000Z",
-   "2026-12-21T11:30:00.000Z",
-   "Acte 2 Théâtre",
-   "32, quai Arloing, 69009, LYON, LYON",
-   45.77106,
-   4.811561,
-   "",
-   "Présenté par Acte 2 ThéâtrePlongez dans l’univers enchanteur de “Les Cadeaux duCœur”, un spectacle émouvant où la magie de Noël est menacée.Maman Noël, désespérée et mélancolique, a perdu…",
-   "https://www.fnacspectacles.com/artist/les-cadeaux-du-coeur/",
-   "OpenAgenda",
-   "",
-   "https://img.openagenda.com/main/ac6395ab55de4e8ab3c3eb5d9ee45f4a.base.image.jpg",
-   "Lyon"
-  ],
   [
    "oa-55976604",
    "spectacle",
@@ -303,11 +285,11 @@
    45.7509,
    4.82456,
    "10 € + une boisson offerte au choix",
-   "Initiez-vous à la salsa avec Nathanael & Monika dans une ambiance latino conviviale à la Calle Latino, boisson offerte incluse.",
+   "Un cours d'initiation à la salsa pour débutants avec Nathanael et Monika, dans une ambiance conviviale à la Calle Latino, boisson offerte comprise.",
    "https://www.instagram.com/p/Dg8gAb9IEk2/",
    "Instagram @callelatino",
    "salsa, latino",
-   "",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18205945564386085.jpg",
    "Lyon"
   ],
   [
@@ -321,11 +303,11 @@
    45.7688,
    4.8276,
    "Gratuit",
-   "Une soirée pour rencontrer du monde, découvrir d'autres cultures et voyager sans quitter Lyon, de la beach party au club jusqu'au petit matin.",
+   "Rencontre du monde, découvre d'autres cultures et voyage sans quitter Lyon, de la beach party au club, en entrée libre.",
    "https://www.instagram.com/p/DhALcEYl0Ag/",
    "Instagram @maisonmlyon",
-   "musiques du monde",
-   "",
+   "variés",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18509633533096931.jpg",
    "Lyon"
   ],
   [
@@ -771,11 +753,11 @@
    45.7509,
    4.82456,
    "Gratuit",
-   "Calle Latino fête l'anniversaire de DJ Marthely : ambiance latino dès 18h30, DJ aux platines de 22h à 3h, entrée gratuite toute la nuit.",
+   "Calle Latino fête l'anniversaire de DJ Marthely avec un set aux platines de 22h à 3h et une entrée gratuite toute la nuit.",
    "https://www.instagram.com/p/Dg93z7poG05/",
    "Instagram @callelatino",
    "latino",
-   "",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18049550897827778.jpg",
    "Lyon"
   ],
   [
