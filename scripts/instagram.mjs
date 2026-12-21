@@ -8,7 +8,7 @@ const META = process.env.META_TOKEN, GEMINI = process.env.GEMINI_KEY;
 if (!META || !GEMINI) { console.error('Secrets META_TOKEN ou GEMINI_KEY manquants'); process.exit(1); }
 const IG_ID = '17841433752336257';           // compte pro @seekvent
 const RAW = 'https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main';
-const JOURS = 7, MAX_POSTS = 40;
+const JOURS = 7, MAX_POSTS = 15; // 15 affiches au plus par passage (8 passages par jour), pour rester discret avec Gemini
 const MODELES = ['gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-flash-lite-latest', 'gemini-3-flash-preview']; // modèles gratuits ouverts à la clé de Max (essai du 21/12)
 const lieux = readJSON('lieux.json', []).filter(l => l.actif && l.instagram);
 const vus = readJSON('data/ig_vus.json', {});
@@ -107,7 +107,7 @@ for (const p of aLire) {
       image: p.image, lien: p.lien, source: 'Instagram @' + l.instagram, ville: 'Lyon', mis_a_jour: new Date().toISOString()
     });
   });
-  await sleep(6500); // offre gratuite : environ 10 demandes par minute
+  await sleep(10000); // une affiche toutes les 10 s au plus
 }
 
 // ---------- 3. Enlever les doublons et ranger ----------
