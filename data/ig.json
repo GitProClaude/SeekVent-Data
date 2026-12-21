@@ -663,7 +663,7 @@
   "uid": "ig-18095370746697833",
   "titre": "Salma Mousfi chante Ziad Rahbani",
   "categorie": "concert",
-  "style": "jazz oriental",
+  "style": "jazz oriental libanais",
   "debut": "2027-02-25T17:00:00.000Z",
   "fin": "2027-02-25T22:00:00.000Z",
   "lieu": "Rock'n Eat",
@@ -672,12 +672,12 @@
   "lon": 4.81149,
   "prix": "22,88 € (prévente)",
   "gratuit": false,
-  "description": "Un hommage à Ziad Rahbani en jazz oriental libanais.",
-  "image": "",
+  "description": "Hommage à Ziad Rahbani par Salma Mousfi et ses musiciens, sous la direction musicale de Ryan Naccour, pour une soirée de jazz oriental libanais au Rock'n Eat.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18095370746697833.jpg",
   "lien": "https://www.instagram.com/p/Dg7r1NCtm9j/",
   "source": "Instagram @rockneat",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-17T20:55:32.000Z"
+  "mis_a_jour": "2026-12-21T12:42:20.748Z"
  },
  {
   "uid": "ig-18137182744704894",
@@ -950,14 +950,14 @@
   "adresse": "34 rue Casimir Périer, 69002 Lyon",
   "lat": 45.74135,
   "lon": 4.82264,
-  "prix": "26 € à 29 € en prévente",
+  "prix": "26 € à 29 € en prévente (25 € tarif réduit abonnés)",
   "gratuit": false,
-  "description": "Anciens membres et invités de la scène punk réunis pour faire revivre Parabellum.",
-  "image": "",
+  "description": "Un collectif d'anciens membres de Parabellum, de la famille de Sven et d'invités de la scène punk rock française fait revivre sur scène l'héritage d'un groupe culte du punk français.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17970008031247080.jpg",
   "lien": "https://www.instagram.com/p/Dg766NRhr6b/",
   "source": "Instagram @marche_gare",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-17T20:55:32.000Z"
+  "mis_a_jour": "2026-12-21T12:42:17.526Z"
  },
  {
   "uid": "ig-18132915040856758",
