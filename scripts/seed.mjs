@@ -1,8 +1,8 @@
 // À lancer une seule fois : reprend les événements que l'ancien système (n8n) connaît déjà.
 import fs from 'node:fs';
 import { readJSON, writeJSON } from './common.mjs';
-const RAW = 'https://raw.githubusercontent.com/GitProClaude/seekvent-data/main';
-const r = await fetch('https://breviotech.app.n8n.cloud/webhook/seekvent-evenements?ville=Lyon', { headers: { 'user-agent': 'Mozilla/5.0 (seekvent-robot)', accept: 'application/json', origin: 'https://delightful-dusk-faf72f.netlify.app' } });
+const RAW = 'https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main';
+const r = await fetch('https://breviotech.app.n8n.cloud/webhook/seekvent-evenements?ville=Lyon', { headers: { 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36', accept: 'application/json', origin: 'https://delightful-dusk-faf72f.netlify.app' } });
 if (!r.ok) { console.error('n8n', r.status, (await r.text()).slice(0, 500)); process.exit(1); }
 const { ev } = await r.json();
 const K = ['uid', 'categorie', 'titre', 'debut', 'fin', 'lieu', 'adresse', 'lat', 'lon', 'prix', 'description', 'lien', 'source', 'style', 'image', 'ville'];

@@ -7,7 +7,7 @@ import { sleep, readJSON, writeJSON, sansAcc, km, getJSON } from './common.mjs';
 const META = process.env.META_TOKEN, GEMINI = process.env.GEMINI_KEY;
 if (!META || !GEMINI) { console.error('Secrets META_TOKEN ou GEMINI_KEY manquants'); process.exit(1); }
 const IG_ID = '17841433752336257';           // compte pro @seekvent
-const RAW = 'https://raw.githubusercontent.com/GitProClaude/seekvent-data/main';
+const RAW = 'https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main';
 const JOURS = 7, MAX_POSTS = 40;
 const MODELES = ['gemini-3.5-flash', 'gemini-2.5-flash'];
 const lieux = readJSON('lieux.json', []).filter(l => l.actif && l.instagram);
