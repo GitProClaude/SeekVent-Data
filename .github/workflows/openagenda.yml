@@ -1,5 +1,5 @@
 name: Robot OpenAgenda (chaque heure)
-# Horaire réenregistré le 21/12 (les passages automatiques ne partaient pas après le renommage du dépôt).
+# Horaire réenregistré le 21/12 (les passages automatiques ne partaient pas après le renommage du dépôt).  
 on:
   schedule:
     - cron: '5 * * * *'
