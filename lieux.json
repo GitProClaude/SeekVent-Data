@@ -1,342 +1,352 @@
 [
- {
-  "nom": "Le Sucre",
-  "instagram": "lesucrelyon",
-  "type_lieu": "club",
-  "style": "techno, house",
-  "adresse": "50 quai Rambaud, 69002 Lyon",
-  "lat": 45.7381,
-  "lon": 4.8168,
-  "actif": true
- },
- {
-  "nom": "Le Petit Salon",
-  "instagram": "lepetitsalonlyon",
-  "type_lieu": "club",
-  "style": "techno, house",
-  "adresse": "3 rue de Cronstadt, 69007 Lyon",
-  "lat": 45.74082,
-  "lon": 4.84882,
-  "actif": true
- },
- {
-  "nom": "Azar Club",
-  "instagram": "azarclub",
-  "type_lieu": "club",
-  "style": "house, commercial",
-  "adresse": "Quai Rambaud, 69002 Lyon",
-  "lat": 45.73553,
-  "lon": 4.81555,
-  "actif": true
- },
- {
-  "nom": "La Rayonne",
-  "instagram": "larayonne_",
-  "type_lieu": "concert",
-  "style": "électro, concerts",
-  "adresse": "Rue de la Poudrette, 69100 Villeurbanne",
-  "lat": 45.75695,
-  "lon": 4.91703,
-  "actif": true
- },
- {
-  "nom": "Le Sonic",
-  "instagram": "sonic_lyon",
-  "type_lieu": "club",
-  "style": "rock, électro",
-  "adresse": "Quai des Étroits, 69005 Lyon",
-  "lat": 45.75073,
-  "lon": 4.82035,
-  "actif": true
- },
- {
-  "nom": "F&K Bistroclub",
-  "instagram": "fandkbistroclub",
-  "type_lieu": "club",
-  "style": "disco, house",
-  "adresse": "13 place Jules Ferry, 69006 Lyon",
-  "lat": 45.76644,
-  "lon": 4.85976,
-  "actif": true
- },
- {
-  "nom": "Maison M",
-  "instagram": "maisonmlyon",
-  "type_lieu": "club",
-  "style": "house, électro",
-  "adresse": "21 place Gabriel Rambaud, 69001 Lyon",
-  "lat": 45.7688,
-  "lon": 4.8276,
-  "actif": true
- },
- {
-  "nom": "Marché Gare",
-  "instagram": "marche_gare",
-  "type_lieu": "concert",
-  "style": "rap, électro, concerts",
-  "adresse": "34 rue Casimir Périer, 69002 Lyon",
-  "lat": 45.74135,
-  "lon": 4.82264,
-  "actif": true
- },
- {
-  "nom": "L'Épicerie Moderne",
-  "instagram": "epicerie_moderne",
-  "type_lieu": "concert",
-  "style": "concerts",
-  "adresse": "Place René Lescot, 69320 Feyzin",
-  "lat": 45.67477,
-  "lon": 4.85751,
-  "actif": true
- },
- {
-  "nom": "Toï Toï le Zinc",
-  "instagram": "toitoilezinc",
-  "type_lieu": "concert",
-  "style": "rock, concerts",
-  "adresse": "17 rue Marcel Dutartre, 69100 Villeurbanne",
-  "lat": 45.77988,
-  "lon": 4.87721,
-  "actif": true
- },
- {
-  "nom": "Heat",
-  "instagram": "heat_lyon",
-  "type_lieu": "bar",
-  "style": "dj, street food",
-  "adresse": "Rue Francisque Collomb, 69002 Lyon",
-  "lat": 45.73737,
-  "lon": 4.81964,
-  "actif": true
- },
- {
-  "nom": "Rock'n Eat",
-  "instagram": "rockneat",
-  "type_lieu": "concert",
-  "style": "rock, concerts",
-  "adresse": "32 quai Arloing, 69009 Lyon",
-  "lat": 45.77098,
-  "lon": 4.81149,
-  "actif": true
- },
- {
-  "nom": "Mama Shelter Lyon",
-  "instagram": "mamashelterlyon",
-  "type_lieu": "bar",
-  "style": "dj, afterwork",
-  "adresse": "13 rue Domer, 69007 Lyon",
-  "lat": 45.74695,
-  "lon": 4.84501,
-  "actif": true
- },
- {
-  "nom": "La Feria",
-  "instagram": "laferialyon",
-  "type_lieu": "bar",
-  "style": "latino, reggaeton",
-  "adresse": "Quai Romain Rolland, 69005 Lyon",
-  "lat": 45.76353,
-  "lon": 4.82891,
-  "actif": true
- },
- {
-  "nom": "Les Berthom Opéra",
-  "instagram": "lesberthom",
-  "type_lieu": "bar",
-  "style": "bières",
-  "adresse": "24 rue Pizay, 69001 Lyon",
-  "lat": 45.76714,
-  "lon": 4.83659,
-  "actif": true
- },
- {
-  "nom": "Big White",
-  "instagram": "bigwhitelyon",
-  "type_lieu": "bar",
-  "style": "cocktails",
-  "adresse": "Rue Saint-Jean, 69005 Lyon",
-  "lat": 45.76464,
-  "lon": 4.8281,
-  "actif": true
- },
- {
-  "nom": "Le Florian",
-  "instagram": "leflorian_lyon",
-  "type_lieu": "bar",
-  "style": "jazz, cocktails",
-  "adresse": "Rue Saint-Jean, 69005 Lyon",
-  "lat": 45.76325,
-  "lon": 4.8285,
-  "actif": true
- },
- {
-  "nom": "Calle Latino",
-  "instagram": "callelatino",
-  "type_lieu": "bar",
-  "style": "latino, salsa",
-  "adresse": "Cours de Verdun Gensoul, 69002 Lyon",
-  "lat": 45.7509,
-  "lon": 4.82456,
-  "actif": true
- },
- {
-  "nom": "Nuits de Fourvière",
-  "instagram": "nuitsdefourviere",
-  "type_lieu": "festival",
-  "style": "concerts, spectacles",
-  "adresse": "Théâtre antique de Fourvière, 69005 Lyon",
-  "lat": 45.7597,
-  "lon": 4.8197,
-  "actif": true
- },
- {
-  "nom": "Le Coup de Pelle",
-  "instagram": "lecoupdepelle",
-  "type_lieu": "bar",
-  "style": "bar à copains, dj",
-  "adresse": "Grande Rue des Feuillants, 69001 Lyon",
-  "lat": 45.7695,
-  "lon": 4.83684,
-  "actif": true
- },
- {
-  "nom": "Barberousse Lyon",
-  "instagram": "barberousselyon",
-  "type_lieu": "bar",
-  "style": "bar à rhum",
-  "adresse": "18 rue Terraille, 69001 Lyon",
-  "lat": 45.7692,
-  "lon": 4.8369,
-  "actif": true
- },
- {
-  "nom": "Boston Tavern",
-  "instagram": "bostontavernlyon",
-  "type_lieu": "bar",
-  "style": "bières, burgers",
-  "adresse": "8 place des Terreaux, 69001 Lyon",
-  "lat": 45.7675,
-  "lon": 4.834,
-  "actif": true
- },
- {
-  "nom": "Le Plouf (bateau)",
-  "instagram": "leplouf_lyon",
-  "type_lieu": "club",
-  "style": "club",
-  "adresse": "21 quai Victor Augagneur, 69003 Lyon",
-  "lat": 45.7582957,
-  "lon": 4.8409806,
-  "actif": true
- },
- {
-  "nom": "Halle Tony Garnier",
-  "instagram": "halletonygarnier",
-  "type_lieu": "concert",
-  "style": "concerts, spectacles",
-  "adresse": "20 place Docteurs Charles et Christophe Mérieux, 69007 Lyon",
-  "lat": 45.731366,
-  "lon": 4.825486,
-  "actif": true
- },
- {
-  "nom": "Hot Club de Lyon",
-  "instagram": "hotclubdelyon",
-  "type_lieu": "concert",
-  "style": "jazz, concerts",
-  "adresse": "26 rue Lanterne, 69001 Lyon",
-  "lat": 45.765641,
-  "lon": 4.831986,
-  "actif": true
- },
- {
-  "nom": "Radiant-Bellevue",
-  "instagram": "radiantbellevue",
-  "type_lieu": "concert",
-  "style": "concerts, spectacles",
-  "adresse": "1 rue Jean Moulin, 69300 Caluire-et-Cuire",
-  "lat": 45.797254,
-  "lon": 4.843351,
-  "actif": true
- },
- {
-  "nom": "Les Subs",
-  "instagram": "les_subs_lyon",
-  "type_lieu": "concert",
-  "style": "danse, théâtre, cirque, musique",
-  "adresse": "8 bis quai Saint-Vincent, 69001 Lyon",
-  "lat": 45.767952,
-  "lon": 4.816746,
-  "actif": true
- },
- {
-  "nom": "Péniche Loupika",
-  "instagram": "penicheloupika",
-  "type_lieu": "club",
-  "style": "techno, house, électro",
-  "adresse": "47 quai Rambaud, 69002 Lyon",
-  "lat": 45.737868,
-  "lon": 4.815094,
-  "actif": true
- },
- {
-  "nom": "Kraspek Myzik",
-  "instagram": "kraspek_myzik",
-  "type_lieu": "concert",
-  "style": "indie, pop, folk, rock, hip hop",
-  "adresse": "28 montée Saint-Sébastien, 69001 Lyon",
-  "lat": 45.772171,
-  "lon": 4.835315,
-  "actif": true
- },
- {
-  "nom": "Soda Bar",
-  "instagram": "sodabarlyon",
-  "type_lieu": "bar",
-  "style": "soul, cocktails",
-  "adresse": "7 rue de la Martinière, 69001 Lyon",
-  "lat": 45.76828,
-  "lon": 4.829024,
-  "actif": true
- },
- {
-  "nom": "Paddy's Corner",
-  "instagram": "paddyscorner",
-  "type_lieu": "bar",
-  "style": "pub, concerts, quiz",
-  "adresse": "4 rue de la Terrasse, 69004 Lyon",
-  "lat": 45.774647,
-  "lon": 4.830739,
-  "actif": true
- },
- {
-  "nom": "Café Oz Lyon",
-  "instagram": "cafeozlyon",
-  "type_lieu": "bar",
-  "style": "dj, soirées à thème",
-  "adresse": "4 quai Victor Augagneur, 69003 Lyon",
-  "lat": 45.761683,
-  "lon": 4.84136,
-  "actif": true
- },
- {
-  "nom": "LDLC Arena",
-  "instagram": "ldlc_arena",
-  "type_lieu": "concert",
-  "style": "concerts, basket",
-  "adresse": "5 avenue Simone Veil, 69150 Décines-Charpieu",
-  "lat": 45.76861,
-  "lon": 4.97833,
-  "actif": true
- },
- {
-  "nom": "Groupama Stadium",
-  "instagram": "groupamastadium",
-  "type_lieu": "concert",
-  "style": "football, concerts",
-  "adresse": "10 avenue Simone Veil, 69150 Décines-Charpieu",
-  "lat": 45.7653,
-  "lon": 4.982,
-  "actif": true
- }
+  {
+    "nom": "Le Sucre",
+    "instagram": "lesucrelyon",
+    "type_lieu": "club",
+    "style": "techno, house",
+    "adresse": "50 quai Rambaud, 69002 Lyon",
+    "lat": 45.7381,
+    "lon": 4.8168,
+    "actif": true
+  },
+  {
+    "nom": "Le Petit Salon",
+    "instagram": "lepetitsalonlyon",
+    "type_lieu": "club",
+    "style": "techno, house",
+    "adresse": "3 rue de Cronstadt, 69007 Lyon",
+    "lat": 45.74082,
+    "lon": 4.84882,
+    "actif": true
+  },
+  {
+    "nom": "Azar Club",
+    "instagram": "azarclub",
+    "type_lieu": "club",
+    "style": "house, commercial",
+    "adresse": "Quai Rambaud, 69002 Lyon",
+    "lat": 45.73553,
+    "lon": 4.81555,
+    "actif": true
+  },
+  {
+    "nom": "La Rayonne",
+    "instagram": "larayonne_",
+    "type_lieu": "concert",
+    "style": "électro, concerts",
+    "adresse": "Rue de la Poudrette, 69100 Villeurbanne",
+    "lat": 45.75695,
+    "lon": 4.91703,
+    "actif": true
+  },
+  {
+    "nom": "Le Sonic",
+    "instagram": "sonic_lyon",
+    "type_lieu": "club",
+    "style": "rock, électro",
+    "adresse": "Quai des Étroits, 69005 Lyon",
+    "lat": 45.75073,
+    "lon": 4.82035,
+    "actif": true
+  },
+  {
+    "nom": "F&K Bistroclub",
+    "instagram": "fandkbistroclub",
+    "type_lieu": "club",
+    "style": "disco, house",
+    "adresse": "13 place Jules Ferry, 69006 Lyon",
+    "lat": 45.76644,
+    "lon": 4.85976,
+    "actif": true
+  },
+  {
+    "nom": "Maison M",
+    "instagram": "maisonmlyon",
+    "type_lieu": "club",
+    "style": "house, électro",
+    "adresse": "21 place Gabriel Rambaud, 69001 Lyon",
+    "lat": 45.7688,
+    "lon": 4.8276,
+    "actif": true
+  },
+  {
+    "nom": "Marché Gare",
+    "instagram": "marche_gare",
+    "type_lieu": "concert",
+    "style": "rap, électro, concerts",
+    "adresse": "34 rue Casimir Périer, 69002 Lyon",
+    "lat": 45.74135,
+    "lon": 4.82264,
+    "actif": true
+  },
+  {
+    "nom": "L'Épicerie Moderne",
+    "instagram": "epicerie_moderne",
+    "type_lieu": "concert",
+    "style": "concerts",
+    "adresse": "Place René Lescot, 69320 Feyzin",
+    "lat": 45.67477,
+    "lon": 4.85751,
+    "actif": true
+  },
+  {
+    "nom": "Toï Toï le Zinc",
+    "instagram": "toitoilezinc",
+    "type_lieu": "concert",
+    "style": "rock, concerts",
+    "adresse": "17 rue Marcel Dutartre, 69100 Villeurbanne",
+    "lat": 45.77988,
+    "lon": 4.87721,
+    "actif": true
+  },
+  {
+    "nom": "Heat",
+    "instagram": "heat_lyon",
+    "type_lieu": "bar",
+    "style": "dj, street food",
+    "adresse": "Rue Francisque Collomb, 69002 Lyon",
+    "lat": 45.73737,
+    "lon": 4.81964,
+    "actif": true
+  },
+  {
+    "nom": "Rock'n Eat",
+    "instagram": "rockneat",
+    "type_lieu": "concert",
+    "style": "rock, concerts",
+    "adresse": "32 quai Arloing, 69009 Lyon",
+    "lat": 45.77098,
+    "lon": 4.81149,
+    "actif": true
+  },
+  {
+    "nom": "Mama Shelter Lyon",
+    "instagram": "mamashelterlyon",
+    "type_lieu": "bar",
+    "style": "dj, afterwork",
+    "adresse": "13 rue Domer, 69007 Lyon",
+    "lat": 45.74695,
+    "lon": 4.84501,
+    "actif": true
+  },
+  {
+    "nom": "La Feria",
+    "instagram": "laferialyon",
+    "type_lieu": "bar",
+    "style": "latino, reggaeton",
+    "adresse": "Quai Romain Rolland, 69005 Lyon",
+    "lat": 45.76353,
+    "lon": 4.82891,
+    "actif": true
+  },
+  {
+    "nom": "Les Berthom Opéra",
+    "instagram": "lesberthom",
+    "type_lieu": "bar",
+    "style": "bières",
+    "adresse": "24 rue Pizay, 69001 Lyon",
+    "lat": 45.76714,
+    "lon": 4.83659,
+    "actif": true
+  },
+  {
+    "nom": "Big White",
+    "instagram": "bigwhitelyon",
+    "type_lieu": "bar",
+    "style": "cocktails",
+    "adresse": "Rue Saint-Jean, 69005 Lyon",
+    "lat": 45.76464,
+    "lon": 4.8281,
+    "actif": true
+  },
+  {
+    "nom": "Le Florian",
+    "instagram": "leflorian_lyon",
+    "type_lieu": "bar",
+    "style": "jazz, cocktails",
+    "adresse": "Rue Saint-Jean, 69005 Lyon",
+    "lat": 45.76325,
+    "lon": 4.8285,
+    "actif": true
+  },
+  {
+    "nom": "Calle Latino",
+    "instagram": "callelatino",
+    "type_lieu": "bar",
+    "style": "latino, salsa",
+    "adresse": "Cours de Verdun Gensoul, 69002 Lyon",
+    "lat": 45.7509,
+    "lon": 4.82456,
+    "actif": true
+  },
+  {
+    "nom": "Nuits de Fourvière",
+    "instagram": "nuitsdefourviere",
+    "type_lieu": "festival",
+    "style": "concerts, spectacles",
+    "adresse": "Théâtre antique de Fourvière, 69005 Lyon",
+    "lat": 45.7597,
+    "lon": 4.8197,
+    "actif": true
+  },
+  {
+    "nom": "Le Coup de Pelle",
+    "instagram": "lecoupdepelle",
+    "type_lieu": "bar",
+    "style": "bar à copains, dj",
+    "adresse": "Grande Rue des Feuillants, 69001 Lyon",
+    "lat": 45.7695,
+    "lon": 4.83684,
+    "actif": true
+  },
+  {
+    "nom": "Barberousse Lyon",
+    "instagram": "barberousselyon",
+    "type_lieu": "bar",
+    "style": "bar à rhum",
+    "adresse": "18 rue Terraille, 69001 Lyon",
+    "lat": 45.7692,
+    "lon": 4.8369,
+    "actif": true
+  },
+  {
+    "nom": "Boston Tavern",
+    "instagram": "bostontavernlyon",
+    "type_lieu": "bar",
+    "style": "bières, burgers",
+    "adresse": "8 place des Terreaux, 69001 Lyon",
+    "lat": 45.7675,
+    "lon": 4.834,
+    "actif": true
+  },
+  {
+    "nom": "Le Plouf (bateau)",
+    "instagram": "leplouf_lyon",
+    "type_lieu": "club",
+    "style": "club",
+    "adresse": "21 quai Victor Augagneur, 69003 Lyon",
+    "lat": 45.7582957,
+    "lon": 4.8409806,
+    "actif": true
+  },
+  {
+    "nom": "Halle Tony Garnier",
+    "instagram": "halletonygarnier",
+    "type_lieu": "concert",
+    "style": "concerts, spectacles",
+    "adresse": "20 place Docteurs Charles et Christophe Mérieux, 69007 Lyon",
+    "lat": 45.731366,
+    "lon": 4.825486,
+    "actif": true
+  },
+  {
+    "nom": "Hot Club de Lyon",
+    "instagram": "hotclubdelyon",
+    "type_lieu": "concert",
+    "style": "jazz, concerts",
+    "adresse": "26 rue Lanterne, 69001 Lyon",
+    "lat": 45.765641,
+    "lon": 4.831986,
+    "actif": true
+  },
+  {
+    "nom": "Radiant-Bellevue",
+    "instagram": "radiantbellevue",
+    "type_lieu": "concert",
+    "style": "concerts, spectacles",
+    "adresse": "1 rue Jean Moulin, 69300 Caluire-et-Cuire",
+    "lat": 45.797254,
+    "lon": 4.843351,
+    "actif": true
+  },
+  {
+    "nom": "Les Subs",
+    "instagram": "les_subs_lyon",
+    "type_lieu": "concert",
+    "style": "danse, théâtre, cirque, musique",
+    "adresse": "8 bis quai Saint-Vincent, 69001 Lyon",
+    "lat": 45.767952,
+    "lon": 4.816746,
+    "actif": true
+  },
+  {
+    "nom": "Péniche Loupika",
+    "instagram": "penicheloupika",
+    "type_lieu": "club",
+    "style": "techno, house, électro",
+    "adresse": "47 quai Rambaud, 69002 Lyon",
+    "lat": 45.737868,
+    "lon": 4.815094,
+    "actif": true
+  },
+  {
+    "nom": "Kraspek Myzik",
+    "instagram": "kraspek_myzik",
+    "type_lieu": "concert",
+    "style": "indie, pop, folk, rock, hip hop",
+    "adresse": "28 montée Saint-Sébastien, 69001 Lyon",
+    "lat": 45.772171,
+    "lon": 4.835315,
+    "actif": true
+  },
+  {
+    "nom": "Soda Bar",
+    "instagram": "sodabarlyon",
+    "type_lieu": "bar",
+    "style": "soul, cocktails",
+    "adresse": "7 rue de la Martinière, 69001 Lyon",
+    "lat": 45.76828,
+    "lon": 4.829024,
+    "actif": true
+  },
+  {
+    "nom": "Paddy's Corner",
+    "instagram": "paddyscorner",
+    "type_lieu": "bar",
+    "style": "pub, concerts, quiz",
+    "adresse": "4 rue de la Terrasse, 69004 Lyon",
+    "lat": 45.774647,
+    "lon": 4.830739,
+    "actif": true
+  },
+  {
+    "nom": "Café Oz Lyon",
+    "instagram": "cafeozlyon",
+    "type_lieu": "bar",
+    "style": "dj, soirées à thème",
+    "adresse": "4 quai Victor Augagneur, 69003 Lyon",
+    "lat": 45.761683,
+    "lon": 4.84136,
+    "actif": true
+  },
+  {
+    "nom": "LDLC Arena",
+    "instagram": "ldlc_arena",
+    "type_lieu": "concert",
+    "style": "concerts, basket",
+    "adresse": "5 avenue Simone Veil, 69150 Décines-Charpieu",
+    "lat": 45.76861,
+    "lon": 4.97833,
+    "actif": true
+  },
+  {
+    "nom": "Groupama Stadium",
+    "instagram": "groupamastadium",
+    "type_lieu": "concert",
+    "style": "football, concerts",
+    "adresse": "10 avenue Simone Veil, 69150 Décines-Charpieu",
+    "lat": 45.7653,
+    "lon": 4.982,
+    "actif": true
+  },
+  {
+    "nom": "Docks 40",
+    "instagram": "docks40",
+    "type_lieu": "club",
+    "style": "électro, concerts",
+    "adresse": "40 quai Rambaud, 69002 Lyon",
+    "lat": 45.74,
+    "lon": 4.8146,
+    "actif": true
+  }
 ]
