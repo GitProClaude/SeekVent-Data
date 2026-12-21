@@ -121,8 +121,9 @@
  },
  {
   "uid": "ig-17988422738902054",
-  "categorie": "club",
   "titre": "Soirée 100% lyonnaise",
+  "categorie": "club",
+  "style": "techno, house",
   "debut": "2026-12-26T22:00:00.000Z",
   "fin": "2026-12-27T04:00:00.000Z",
   "lieu": "Le Sucre",
@@ -130,14 +131,13 @@
   "lat": 45.7381,
   "lon": 4.8168,
   "prix": "12/16 €",
-  "description": "Une nuit au Sucre 100% lyonnaise avec asil_sound, radarmusic_____, cedot__ et djsalledefaite aux platines.",
+  "gratuit": false,
+  "description": "Une nuit 100% lyonnaise au Sucre avec asil_sound, radarmusic_____, cedot__ et djsalledefaite.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17988422738902054.jpg",
   "lien": "https://www.instagram.com/reel/DhDqmPvBU4a/",
   "source": "Instagram @lesucrelyon",
-  "style": "techno, house",
-  "image": "",
   "ville": "Lyon",
-  "gratuit": false,
-  "mis_a_jour": "2026-12-21T08:04:42.139Z"
+  "mis_a_jour": "2026-12-21T11:24:33.500Z"
  },
  {
   "uid": "ig-18101315753439855",
@@ -221,8 +221,9 @@
  },
  {
   "uid": "ig-17920368855515481",
-  "categorie": "bar",
   "titre": "Soirée Time Machine",
+  "categorie": "bar",
+  "style": "hits années 60 à 2020, disco, variété française, tubes de camping",
   "debut": "2026-12-31T18:00:00.000Z",
   "fin": "2027-01-01T02:00:00.000Z",
   "lieu": "Le Coup de Pelle",
@@ -230,14 +231,13 @@
   "lat": 45.7695,
   "lon": 4.83684,
   "prix": "",
-  "description": "Pour le réveillon, voyage de 7 décennies de bangers, des années 60 à 2020, avec le DJ set de Mistafly dès 22h au Coup de Pelle.",
+  "gratuit": false,
+  "description": "Réveillon du 31 : 7 décennies de bangers des années 60 à 2020, avec DJ set de Mistafly dès 22h au Coup de Pelle.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17920368855515481.jpg",
   "lien": "https://www.instagram.com/p/DhBFxGkoN47/",
   "source": "Instagram @lecoupdepelle",
-  "style": "hits des années 60 à 2020, disco, variété française, années 2000",
-  "image": "",
   "ville": "Lyon",
-  "gratuit": false,
-  "mis_a_jour": "2026-12-21T08:04:42.139Z"
+  "mis_a_jour": "2026-12-21T11:25:05.540Z"
  },
  {
   "uid": "ig-18199636174412092",
@@ -443,7 +443,7 @@
   "uid": "ig-18243207694317608",
   "titre": "Demented Are Go + Jay Poïson & The Bat People",
   "categorie": "concert",
-  "style": "psychobilly, punk rock",
+  "style": "psychobilly, rock",
   "debut": "2027-01-24T19:00:00.000Z",
   "fin": "2027-01-25T00:00:00.000Z",
   "lieu": "Rock'n Eat",
@@ -452,12 +452,12 @@
   "lon": 4.81149,
   "prix": "16 € en prévente, 20 € sur place",
   "gratuit": false,
-  "description": "Les légendes du psychobilly Demented Are Go, avec Jay Poïson & The Bat People en première partie.",
-  "image": "",
+  "description": "Les légendes du psychobilly Demented Are Go débarquent au Rock'n Eat, avec Jay Poïson & The Bat People en première partie.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18243207694317608.jpg",
   "lien": "https://www.instagram.com/p/DhAx0b6tnfi/",
   "source": "Instagram @rockneat",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-17T20:55:32.000Z"
+  "mis_a_jour": "2026-12-21T11:25:08.366Z"
  },
  {
   "uid": "ig-18191044762420728",
@@ -478,6 +478,26 @@
   "source": "Instagram @marche_gare",
   "ville": "Lyon",
   "mis_a_jour": "2026-12-21T10:43:32.039Z"
+ },
+ {
+  "uid": "ig-18083529809419851",
+  "titre": "Disney sur glace : Le voyage enchanté",
+  "categorie": "autre",
+  "style": "spectacle familial sur glace",
+  "debut": "2027-01-27T19:00:00.000Z",
+  "fin": "2027-01-31T00:00:00.000Z",
+  "lieu": "Halle Tony Garnier",
+  "adresse": "20 place Docteurs Charles et Christophe Mérieux, 69007 Lyon",
+  "lat": 45.731366,
+  "lon": 4.825486,
+  "prix": "",
+  "gratuit": false,
+  "description": "Un spectacle Disney sur glace pour toute la famille, avec Woody, Buzz, Mary Poppins, Aladdin et Jasmine, à la Halle Tony Garnier.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18083529809419851.jpg",
+  "lien": "https://www.instagram.com/p/DhDIM1dD_28/",
+  "source": "Instagram @halletonygarnier",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-21T11:24:48.645Z"
  },
  {
   "uid": "ig-17996200223862150",
@@ -540,6 +560,26 @@
   "mis_a_jour": "2026-12-17T20:55:32.000Z"
  },
  {
+  "uid": "ig-17929385088448833",
+  "titre": "Aldebert – Enfantillages",
+  "categorie": "concert",
+  "style": "chanson française, jeune public et famille",
+  "debut": "2027-02-06T19:00:00.000Z",
+  "fin": "2027-02-07T00:00:00.000Z",
+  "lieu": "Halle Tony Garnier",
+  "adresse": "20 place Docteurs Charles et Christophe Mérieux, 69007 Lyon",
+  "lat": 45.731366,
+  "lon": 4.825486,
+  "prix": "",
+  "gratuit": false,
+  "description": "Aldebert en concert à la Halle Tony Garnier le 6 février 2027, avec 2 places à gagner par tirage au sort sur Instagram.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17929385088448833.jpg",
+  "lien": "https://www.instagram.com/p/DhAyBgkjSXe/",
+  "source": "Instagram @halletonygarnier",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-21T11:25:16.853Z"
+ },
+ {
   "uid": "ig-18042538154891022",
   "titre": "The Music of Square Enix",
   "categorie": "concert",
@@ -563,7 +603,7 @@
   "uid": "ig-17912310948600266",
   "titre": "Ciné Book Club : The Cure",
   "categorie": "autre",
-  "style": "projection, rock, cold wave",
+  "style": "projection, rencontre, rock",
   "debut": "2027-02-09T19:00:00.000Z",
   "fin": "2027-02-10T00:00:00.000Z",
   "lieu": "Marché Gare",
@@ -572,12 +612,12 @@
   "lon": 4.82264,
   "prix": "",
   "gratuit": false,
-  "description": "Projection du documentaire Cure Toujours, puis rencontre avec Pierre Andrieu, biographe du groupe.",
-  "image": "",
+  "description": "Projection du documentaire Cure Toujours de Marc Cortés, suivie d'une rencontre avec Pierre Andrieu, auteur de « Just Like Heaven », pour percer le secret de la longévité de The Cure.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17912310948600266.jpg",
   "lien": "https://www.instagram.com/p/DhDTqwEh-rC/",
   "source": "Instagram @marche_gare",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-17T20:55:32.000Z"
+  "mis_a_jour": "2026-12-21T11:24:43.345Z"
  },
  {
   "uid": "ig-18001956597045871",
@@ -892,12 +932,12 @@
   "lon": 4.81149,
   "prix": "15 € en prévente, 18 € au guichet",
   "gratuit": false,
-  "description": "Les Belges d'Hippotraktor et leur mur de guitares, avec Cobra the Impaler en invité.",
-  "image": "",
+  "description": "Les Belges d'Hippotraktor déploient leur mur du son polyrythmique, avec Cobra the Impaler en special guest, au Rock'n Eat.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18669861151012257.jpg",
   "lien": "https://www.instagram.com/p/DhDby3ntVi9/",
   "source": "Instagram @rockneat",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-17T20:55:32.000Z"
+  "mis_a_jour": "2026-12-21T11:24:38.938Z"
  },
  {
   "uid": "ig-17970008031247080",
