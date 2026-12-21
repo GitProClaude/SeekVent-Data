@@ -1,0 +1,90 @@
+{
+ "32, quai Arloing, 69009, LYON, LYON|45.771|4.812": {
+  "c": [
+   4.811761,
+   45.77104
+  ],
+  "t": "housenumber",
+  "s": 0.7646991584910388
+ },
+ "2 AVENUE SIMONE VEIL, 69150, DECINES CHARPIEU, DECINES CHARPIEU|45.768|4.980": {
+  "c": [
+   4.979795,
+   45.76826
+  ],
+  "t": "housenumber",
+  "s": 0.6651858050847458
+ },
+ "6, rue Grolée, 69002, LYON, LYON|45.763|4.837": {
+  "c": [
+   4.836695,
+   45.762606
+  ],
+  "t": "housenumber",
+  "s": 0.7443711088000496
+ },
+ "1, rue Jean Moulin, 69300, CALUIRE ET CUIRE, CALUIRE ET CUIRE|45.798|4.842": {
+  "c": [
+   4.843351,
+   45.797254
+  ],
+  "t": "housenumber",
+  "s": 0.6648184400904548
+ },
+ "7 Rue des Capucins, 69001, LYON, LYON|45.769|4.833": {
+  "c": [
+   4.832865,
+   45.769139
+  ],
+  "t": "housenumber",
+  "s": 0.7722002922735728
+ },
+ "5 rue octavio mey, 69005, LYON, LYON|45.766|4.828": {
+  "c": [
+   4.827998,
+   45.765992
+  ],
+  "t": "housenumber",
+  "s": 0.7639275
+ },
+ "205, place Guichard, 69003, LYON, LYON|45.759|4.848": {
+  "c": [
+   4.847374,
+   45.759204
+  ],
+  "t": "locality",
+  "s": 0.6750969067494635
+ },
+ "1, Place Gerson, 69005, LYON, LYON|45.767|4.826": {
+  "c": [
+   4.826509,
+   45.766717
+  ],
+  "t": "housenumber",
+  "s": 0.7510446548867624
+ },
+ "Place des Cordeliers, 69002, LYON, LYON|45.764|4.837": {
+  "c": [
+   4.837405,
+   45.763616
+  ],
+  "t": "street",
+  "s": 0.7720304744919698
+ },
+ "5 avenue Simone Veil, 69150, DÉCINES-CHARPIEU, DÉCINES-CHARPIEU|45.768|4.980": {
+  "c": [
+   4.979889,
+   45.76843
+  ],
+  "t": "housenumber",
+  "s": 0.6651858050847458
+ },
+ "3 Pl. Bertone, Lyon, Lyon|45.778|4.834": {
+  "c": [
+   4.834266,
+   45.777803
+  ],
+  "t": "housenumber",
+  "s": 0.5180842731285437
+ }
+}
