@@ -9,7 +9,7 @@ if (!META || !GEMINI) { console.error('Secrets META_TOKEN ou GEMINI_KEY manquant
 const IG_ID = '17841433752336257';           // compte pro @seekvent
 const RAW = 'https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main';
 const JOURS = 7, MAX_POSTS = 40;
-const MODELES = ['gemini-3.5-flash', 'gemini-2.5-flash'];
+const MODELES = ['gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-flash-lite-latest', 'gemini-3-flash-preview']; // modèles gratuits ouverts à la clé de Max (essai du 21/12)
 const lieux = readJSON('lieux.json', []).filter(l => l.actif && l.instagram);
 const vus = readJSON('data/ig_vus.json', {});
 const erreurs = [];
@@ -70,8 +70,8 @@ async function gemini(p) {
     const r = await avecDelai(`https://generativelanguage.googleapis.com/v1beta/models/${MODELES[modele]}:generateContent`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': GEMINI }, body }, 90000);
     if (r.ok) { const j = await r.json(); p.buf = buf; return (((j.candidates || [])[0] || {}).content || {}).parts?.map(x => x.text || '').join('') || ''; }
     const t = (await r.text()).slice(0, 600);
-    if ((r.status === 404 || (r.status === 429 && /PerDay|per day|limit: 0/i.test(t))) && modele < MODELES.length - 1) { console.log(`modèle ${MODELES[modele]} indisponible (${r.status}), on passe à ${MODELES[modele + 1]}`); modele++; continue; }
-    if (r.status === 429 && /PerDay|per day|limit: 0/i.test(t)) { quotaJour = true; throw new Error('Gemini : limite du jour atteinte, la suite au prochain passage'); }
+    if ((r.status === 404 || (r.status === 429 && /PerDay|per day|limit: 0|exceeded your current quota/i.test(t)) || (r.status === 503 && essai > 0)) && modele < MODELES.length - 1) { console.log(`modèle ${MODELES[modele]} indisponible (${r.status}), on passe à ${MODELES[modele + 1]}`); modele++; continue; }
+    if (r.status === 429 && /PerDay|per day|limit: 0|exceeded your current quota/i.test(t)) { quotaJour = true; throw new Error('Gemini : limite du jour atteinte, la suite au prochain passage'); }
     if (r.status === 429 || r.status >= 500) { const w = +((t.match(/retry in ([\d.]+)s/i) || [])[1] || 30); console.log(`Gemini ${r.status}, pause ${Math.ceil(w)} s`); await sleep(Math.min(w, 60) * 1000 + 1000); continue; }
     throw new Error(`Gemini ${r.status} ${t.slice(0, 200)}`);
   }
