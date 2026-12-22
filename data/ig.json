@@ -780,6 +780,26 @@
   "mis_a_jour": "2026-12-21T11:44:40.007Z"
  },
  {
+  "uid": "ig-18088617629708213",
+  "titre": "Mangoustine + Olga Bost",
+  "categorie": "concert",
+  "style": "indie pop, chanson alternative, indie dance",
+  "debut": "2027-01-16T19:30:00.000Z",
+  "fin": "2027-01-17T00:30:00.000Z",
+  "lieu": "Kraspek Myzik",
+  "adresse": "28 montée Saint-Sébastien, 69001 Lyon",
+  "lat": 45.772171,
+  "lon": 4.835315,
+  "prix": "6 · 9 · 11 · 16,5 € + adhésion à l'association à partir de 2",
+  "gratuit": false,
+  "description": "Double plateau indie au Kraspek Myzik : la pop lumineuse en français de Mangoustine suivie de l'électro live acide d'Olga Bost pour finir sur le dancefloor.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18088617629708213.jpg",
+  "lien": "https://www.instagram.com/p/DhQU1KHEdqE/",
+  "source": "Instagram @kraspek_myzik",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-22T17:05:10.887Z"
+ },
+ {
   "uid": "ig-18122397389587042-7",
   "titre": "Hi-Potent Collectif",
   "categorie": "club",
@@ -978,6 +998,26 @@
   "source": "Instagram @centdix.club",
   "ville": "Lyon",
   "mis_a_jour": "2026-12-22T09:18:43.986Z"
+ },
+ {
+  "uid": "ig-18140880154799033",
+  "titre": "Disco Raï",
+  "categorie": "club",
+  "style": "raï, musiques du maghreb, pop arabe",
+  "debut": "2027-01-23T22:00:00.000Z",
+  "fin": "2027-01-24T04:00:00.000Z",
+  "lieu": "La Rayonne",
+  "adresse": "Rue de la Poudrette, 69100 Villeurbanne",
+  "lat": 45.75695,
+  "lon": 4.91703,
+  "prix": "",
+  "gratuit": false,
+  "description": "Une nuit festive dédiée au raï et à la pop arabe, avec DJ MED aux platines à La Rayonne.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18140880154799033.jpg",
+  "lien": "https://www.instagram.com/p/DhQCvKzR77Z/",
+  "source": "Instagram @larayonne_",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-22T17:04:57.325Z"
  },
  {
   "uid": "ig-18243207694317608",

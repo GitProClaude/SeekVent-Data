@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-22T17:01:49.561Z",
- "n": 96,
+ "maj": "2026-12-22T17:05:11.955Z",
+ "n": 97,
  "ev": [
   [
    "oa-43704764",
@@ -1586,6 +1586,24 @@
    "Instagram @callelatino",
    "latino",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18049550897827778.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18088617629708213",
+   "concert",
+   "Mangoustine + Olga Bost",
+   "2027-01-16T19:30:00.000Z",
+   "2027-01-17T00:30:00.000Z",
+   "Kraspek Myzik",
+   "28 montée Saint-Sébastien, 69001 Lyon",
+   45.772171,
+   4.835315,
+   "6 · 9 · 11 · 16,5 € + adhésion à l'association à partir de 2",
+   "Double plateau indie au Kraspek Myzik : la pop lumineuse en français de Mangoustine suivie de l'électro live acide d'Olga Bost pour finir sur le dancefloor.",
+   "https://www.instagram.com/p/DhQU1KHEdqE/",
+   "Instagram @kraspek_myzik",
+   "indie pop, chanson alternative, indie dance",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18088617629708213.jpg",
    "Lyon"
   ],
   [
