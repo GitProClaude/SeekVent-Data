@@ -32,6 +32,8 @@ export function categorie(r, typeLieu = '') {
   if (NUIT.test(titre)) return typeLieu === 'bar' ? 'bar' : 'club';
   if (typeLieu === 'bar') return 'bar';
   if (typeLieu === 'club') return 'club';
+  if (typeLieu === 'theatre') return 'spectacle';
+  if (typeLieu === 'danse') return 'activite';
   if (ACTIVITE.test(texte)) return 'activite';
   if (SCENE.test(texte)) return 'spectacle';
   return 'autre';
