@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-22T20:09:43.219Z",
- "n": 103,
+ "maj": "2026-12-22T21:01:43.057Z",
+ "n": 101,
  "ev": [
   [
    "ig-18122623967079598",
@@ -20,42 +20,6 @@
    "Instagram @bar_le_lyons",
    "networking",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18122623967079598.jpg",
-   "Lyon"
-  ],
-  [
-   "oa-21543160",
-   "spectacle",
-   "Fabrice Luchini Lit Victor Hugo",
-   "2026-12-22T19:00:00.000Z",
-   "2026-12-22T21:00:00.000Z",
-   "Radiant-Bellevue",
-   "1, rue Jean Moulin, 69300, CALUIRE ET CUIRE, CALUIRE ET CUIRE",
-   45.797254,
-   4.843351,
-   "",
-   "en accord avec Assise Production. Fabrice Luchini lit Victor Hugo. Dans cette création mise en scène par Emmanuelle Garassino, Fabrice Luchini lit des textes et poèmes de Victor Hugo, sublimant les mots, le souffle et le rythme du grand poète.« J’ai fait une première lecture de textes et poèmes de Victor Hugo devant le public en juin 2021, dans les jardins de la Maison de Chateaubriand. Contrairement à la phrase d’André Gide, pourtant fin analyste, « Quel est le plus grand poète français ? Victor Hugo, hélas », il y a pour moi des éblouissements dans les écrits de Victor Hugo qui dépassent l’artisan doué, et des bonheurs d’écriture qui surgissent de sa création très féconde. » Fabrice Luchini présente ici au public une pure lecture de textes, comme le sublime « Booz endormi », que Marcel Proust définissait comme le plus beau du 19e siècle, mais également des poèmes puissants ou des commentaires d’écrivains comme Charles Baudelaire et Charles Péguy sur Victor Hugo. La lecture démarre au moment de son exil à Jersey et Guernesey, et évoque notamment la mort de sa fille Léopoldine.",
-   "https://www.fnacspectacles.com/artist/fabrice-luchini/fabrice-luchini-lit-victor-hugo-4109524/",
-   "OpenAgenda",
-   "",
-   "https://img.openagenda.com/main/ade33518d7d24f4b929bd61635ec7d46.base.image.jpg",
-   "Lyon"
-  ],
-  [
-   "oa-19097075",
-   "spectacle",
-   "Le Lac des Cygnes - International Classical Ballet of Ukraine",
-   "2026-12-22T19:00:00.000Z",
-   "2026-12-22T21:00:00.000Z",
-   "Bourse du Travail Lyon",
-   "205, place Guichard, 69003, LYON, LYON",
-   45.759417,
-   4.848148,
-   "",
-   "D’après le Chef-d’oeuvre de P.I. TCHAÏKOVSKI. Ballet en 2 actes. Direction artistique : Andrey Litvinov. Solistes Étoiles : Alisa Vornova & Aleksandr Tarasov. Ballet classique tout public.",
-   "https://www.fnacspectacles.com/artist/le-lac-des-cygnes/le-lac-des-cygnes-international-classical-ballet-of-ukraine-tournee-3565274/",
-   "OpenAgenda",
-   "",
-   "https://img.openagenda.com/main/9de2629464c842099904f2c945446044.base.image.jpg",
    "Lyon"
   ],
   [
