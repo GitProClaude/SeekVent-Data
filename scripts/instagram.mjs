@@ -51,6 +51,17 @@ console.log('posts nouveaux', posts.length, '| lus cette fois', aLire.length);
 
 // ---------- 2. Gemini lit l'affiche ----------
 const jour = new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Paris' });
+const consigneMedia = p => `Tu aides l'appli de sorties Seekvent à Lyon. Voici un post Instagram publié le ${p.publie_le} par « ${p.lieu.nom} », un MÉDIA lyonnais (actus, culture, fête), pas un lieu. Nous sommes le ${jour}.
+
+Texte du post :
+${p.caption || '(aucun texte)'}
+
+Regarde l'image et le texte. Fais un tri strict : garde SEULEMENT les sorties précises à venir à Lyon ou dans la métropole, qui ont à la fois une date précise (un jour, pas « tout le mois » ni « jusqu'au… ») et un lieu nommé. Ignore : actualités, portraits, mode, ouvertures de restaurants ou de boutiques, expositions longues, concours et jeux-concours, publicités et partenariats sans événement daté, vidéos d'ambiance, événements hors de la métropole de Lyon, événements passés. Si le post est une sélection (ex. « les spectacles à voir en décembre »), garde chaque sortie qui a une date précise et un lieu, ignore les autres.
+
+Réponds UNIQUEMENT avec ce JSON :
+{"soirees": [{ "titre": "nom court", "lieu": "nom du lieu", "adresse": "adresse si écrite, sinon vide", "debut": "2026-12-19T20:00:00+01:00", "fin": "2026-12-19T23:00:00+01:00", "style": "", "categorie": "concert", "prix": "", "gratuit": false, "resume": "une phrase qui donne envie"}]}
+Si rien ne passe le tri, réponds {"soirees": []}.
+categorie parmi : club (boîte de nuit, soirée DJ), bar, concert, spectacle (théâtre, humour, cabaret, danse), activite (jeux, quiz, cours, atelier), sport, autre. Si l'heure n'est pas écrite, mets 20:00 pour un concert ou un spectacle, 23:00 pour une soirée en club, 19:00 pour un bar, et la fin 3 heures plus tard (5 h pour un club). N'invente rien.`;
 const consigne = p => `Tu aides l'appli de sorties Seekvent à Lyon. Voici un post Instagram publié le ${p.publie_le} par le lieu « ${p.lieu.nom} » (${p.lieu.adresse}). Nous sommes le ${jour}.
 
 Texte du post :
@@ -76,7 +87,7 @@ async function gemini(p) {
     try {
       const r = await claude.messages.create({
         model: MODELE_CLAUDE, max_tokens: 4000, output_config: { effort: 'low' },
-        messages: [{ role: 'user', content: [{ type: 'image', source: { type: 'base64', media_type: mime, data: buf.toString('base64') } }, { type: 'text', text: consigne(p) }] }]
+        messages: [{ role: 'user', content: [{ type: 'image', source: { type: 'base64', media_type: mime, data: buf.toString('base64') } }, { type: 'text', text: (p.lieu.type_lieu === 'media' ? consigneMedia : consigne)(p) }] }]
       });
       p.buf = buf; jetons.e += r.usage?.input_tokens || 0; jetons.s += r.usage?.output_tokens || 0;
       if (r.stop_reason === 'refusal') return '{"soirees": []}';
@@ -86,7 +97,7 @@ async function gemini(p) {
       throw new Error('Claude ' + (e.status || '') + ' ' + String(e.message).slice(0, 160));
     }
   }
-  const body = JSON.stringify({ contents: [{ parts: [{ text: consigne(p) }, { inline_data: { mime_type: mime, data: buf.toString('base64') } }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.1 } });
+  const body = JSON.stringify({ contents: [{ parts: [{ text: (p.lieu.type_lieu === 'media' ? consigneMedia : consigne)(p) }, { inline_data: { mime_type: mime, data: buf.toString('base64') } }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.1 } });
   for (let essai = 0; essai < 3; essai++) {
     const r = await avecDelai(`https://generativelanguage.googleapis.com/v1beta/models/${MODELES[modele]}:generateContent`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': GEMINI }, body }, 90000);
     if (r.ok) { const j = await r.json(); p.buf = buf; return (((j.candidates || [])[0] || {}).content || {}).parts?.map(x => x.text || '').join('') || ''; }
@@ -98,6 +109,28 @@ async function gemini(p) {
     throw new Error(`Gemini ${r.status} ${t.slice(0, 200)}`);
   }
   throw new Error('Gemini : trop de demandes, on réessaiera au prochain passage');
+}
+
+// Pour un média, la position vient du lieu écrit dans le post : lieu déjà connu, sinon géocodeur officiel (data.geopf.fr), dans la métropole seulement.
+const tousLieux = readJSON('lieux.json', []);
+const nL = x => sansAcc(x).replace(/^(le|la|les|l')\s*/, '').replace(/[^a-z0-9]/g, '');
+async function ouEst(s) {
+  const nom = String(s.lieu || '').trim(); if (!nom) return null;
+  const k = nL(nom), c = tousLieux.find(l => l.lat && nL(l.nom) && (nL(l.nom) === k || (k.length > 5 && (nL(l.nom).includes(k) || k.includes(nL(l.nom))))));
+  if (c) return { lieu: c.nom, adresse: c.adresse, lat: c.lat, lon: c.lon };
+  for (const q of [s.adresse ? s.adresse + ' Lyon' : '', nom + ' Lyon'].filter(Boolean)) {
+    try {
+      const prm = new URLSearchParams({ q: q.slice(0, 200), limit: '1', index: 'poi,address', lat: '45.76', lon: '4.84' });
+      const r = await getJSON('https://data.geopf.fr/geocodage/search?' + prm, { timeout: 15000 }, 2);
+      const g = (r.features || [])[0];
+      if (g && g.geometry && (g.properties || {}).score >= 0.5) {
+        const [lo, la] = g.geometry.coordinates;
+        if (km(45.76, 4.84, la, lo) < 15) return { lieu: nom, adresse: s.adresse || [].concat(g.properties.label || g.properties.name || '')[0], lat: Math.round(la * 1e6) / 1e6, lon: Math.round(lo * 1e6) / 1e6 };
+      }
+    } catch { }
+    await sleep(150);
+  }
+  return null;
 }
 
 const CATS = ['club', 'bar', 'concert', 'spectacle', 'activite', 'sport', 'autre', 'soiree'];
@@ -114,11 +147,12 @@ for (const p of aLire) {
   const liste = r && Array.isArray(r.soirees) ? r.soirees : [];
   // L'adresse d'image d'Instagram expire au bout de quelques jours : on garde une copie dans le dépôt.
   if (liste.length && p.buf) { fs.mkdirSync('images', { recursive: true }); fs.writeFileSync(`images/${p.uid}.jpg`, p.buf); p.image = `${RAW}/images/${p.uid}.jpg`; }
-  liste.forEach((s, k) => {
-    if (!s || !s.debut) return;
+  for (const [k, s] of liste.entries()) {
+    if (!s || !s.debut) continue;
     const debut = new Date(s.debut), fin = s.fin ? new Date(s.fin) : new Date(debut.getTime() + 5 * 3600e3);
-    if (isNaN(debut) || isNaN(fin) || fin.getTime() < Date.now()) return;
-    const l = p.lieu;
+    if (isNaN(debut) || isNaN(fin) || fin.getTime() < Date.now()) continue;
+    let l = p.lieu;
+    if (l.type_lieu === 'media') { const o = await ouEst(s); if (!o) { console.log('  lieu introuvable, écarté :', s.titre, '@', s.lieu); continue; } l = { ...l, nom: o.lieu, adresse: o.adresse, lat: o.lat, lon: o.lon, type_lieu: '' }; }
     nouvelles.push({
       uid: k === 0 ? p.uid : p.uid + '-' + k, titre: String(s.titre || ('Soirée ' + l.nom)).slice(0, 140),
       categorie: CATS.includes(s.categorie) ? s.categorie : (l.type_lieu === 'bar' ? 'bar' : 'club'),
@@ -127,7 +161,7 @@ for (const p of aLire) {
       prix: String(s.prix || '').slice(0, 60), gratuit: !!s.gratuit, description: String(s.resume || '').slice(0, 300),
       image: p.image, lien: p.lien, source: 'Instagram @' + l.instagram, ville: 'Lyon', mis_a_jour: new Date().toISOString()
     });
-  });
+  }
   await sleep(claude ? 1000 : 10000); // Gemini gratuit : une affiche toutes les 10 s au plus
 }
 

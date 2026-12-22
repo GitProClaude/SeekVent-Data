@@ -668,5 +668,14 @@
   "lat": 45.74935,
   "lon": 4.83517,
   "actif": true
+ },
+ {
+  "nom": "Culturel Lyon",
+  "instagram": "culturel_lyon",
+  "type_lieu": "media",
+  "style": "",
+  "adresse": "",
+  "actif": true,
+  "note": "média (choix de Max 22/12) : le lieu est lu dans chaque post, tri strict"
  }
 ]
