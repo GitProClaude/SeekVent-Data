@@ -190,5 +190,13 @@
   ],
   "t": "housenumber",
   "s": 0.9849316666666668
+ },
+ "44 avenue Marcel Cerdan 69100 Villeurbanne, Villeurbanne|45.767|4.907": {
+  "c": [
+   4.906746,
+   45.766636
+  ],
+  "t": "housenumber",
+  "s": 0.7126643149911293
  }
 }
