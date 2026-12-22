@@ -198,5 +198,13 @@
   ],
   "t": "housenumber",
   "s": 0.7126643149911293
+ },
+ "23 Rue Valentin Hauy, 69100 Villeurbanne, Villeurbanne|45.760|4.884": {
+  "c": [
+   4.883553,
+   45.759552
+  ],
+  "t": "housenumber",
+  "s": 0.6979568041270777
  }
 }

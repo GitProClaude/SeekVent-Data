@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-22T07:53:00.637Z",
- "n": 85,
+ "maj": "2026-12-22T08:51:08.967Z",
+ "n": 87,
  "ev": [
   [
    "oa-39898555",
@@ -1406,6 +1406,42 @@
    "OpenAgenda",
    "",
    "https://img.openagenda.com/main/ba39a26e20da4e98be2bfe1313eee4e0.base.image.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-85321307",
+   "autre",
+   "VIES ET MÉMOIRE DE L'EAU",
+   "2027-01-05T08:00:00.000Z",
+   "2027-01-05T10:00:00.000Z",
+   "Le Rize",
+   "23 Rue Valentin Hauy, 69100 Villeurbanne, Villeurbanne",
+   45.759928,
+   4.883507,
+   "",
+   "_Thème de l'exposition annuelle",
+   "https://openagenda.com/le-rize-villeurbanne/events/85321307_vies-et-memoire-de-leau",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/53b3a1e3d67344c7aab7b0cc701ea4eb.base.image.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-98359919",
+   "autre",
+   "FUMEUSES MEMOIRES",
+   "2027-01-05T08:00:00.000Z",
+   "2027-01-05T10:00:00.000Z",
+   "Le Rize",
+   "23 Rue Valentin Hauy, 69100 Villeurbanne, Villeurbanne",
+   45.759928,
+   4.883507,
+   "",
+   "EXPOSITIONS",
+   "https://openagenda.com/le-rize-villeurbanne/events/98359919_fumeuses-memoires",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/d10e5ed85b4140deb833759231b4caeb.base.image.jpg",
    "Lyon"
   ],
   [
