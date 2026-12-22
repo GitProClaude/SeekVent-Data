@@ -158,7 +158,7 @@ for (const p of aLire) {
       categorie: CATS.includes(s.categorie) ? s.categorie : (l.type_lieu === 'bar' ? 'bar' : 'club'),
       style: String(s.style || l.style || '').toLowerCase().slice(0, 80),
       debut: debut.toISOString(), fin: fin.toISOString(), lieu: l.nom, adresse: l.adresse, lat: l.lat, lon: l.lon,
-      prix: String(s.prix || '').slice(0, 60), gratuit: !!s.gratuit, description: String(s.resume || '').slice(0, 300),
+      prix: String(s.prix || '').slice(0, 60), gratuit: !!s.gratuit, description: String(s.resume || '').slice(0, 700),
       image: p.image, lien: p.lien, source: 'Instagram @' + l.instagram, ville: 'Lyon', mis_a_jour: new Date().toISOString()
     });
   }
