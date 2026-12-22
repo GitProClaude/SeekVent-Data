@@ -31,8 +31,11 @@ const rows = [...readJSON('data/oa.json', []), ...readJSON('data/ig.json', [])]
   .filter(r => !CULTE.test(sansAcc(r.titre)))
   .sort((a, b) => a.debut.localeCompare(b.debut));
 
-const ev = rows.map(r => [r.uid, categorie(r, typeLieu.get(sansAcc(r.lieu || '')) || ''), titrePropre(r.titre, r.lieu), r.debut, r.fin, r.lieu || '', r.adresse || '',
+let ev = rows.map(r => [r.uid, categorie(r, typeLieu.get(sansAcc(r.lieu || '')) || ''), titrePropre(r.titre, r.lieu), r.debut, r.fin, r.lieu || '', r.adresse || '',
   +(+r.lat).toFixed(6), +(+r.lon).toFixed(6), r.prix || '', texteAere(r.description), r.lien || '', r.source || '', r.style || '', r.image || '', 'Lyon']);
+// Choix de Max (22/12) : pas de spectacles en journée (avant 17 h, surtout jeune public), le théâtre du soir reste.
+const heureParis = d => +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: 'numeric', hourCycle: 'h23' }).format(new Date(d));
+for (let i = ev.length - 1; i >= 0; i--) if (ev[i][1] === 'spectacle' && heureParis(ev[i][3]) < 17) ev.splice(i, 1);
 writeJSON('events.json', { v: 2, ville: 'lyon', maj: new Date().toISOString(), n: ev.length, ev });
 
 // Les copies d'affiches Instagram des soirées finies depuis plus de 2 jours sont effacées.
