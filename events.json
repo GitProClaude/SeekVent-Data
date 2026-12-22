@@ -1,27 +1,9 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-22T18:49:55.704Z",
- "n": 102,
+ "maj": "2026-12-22T19:01:47.642Z",
+ "n": 103,
  "ev": [
-  [
-   "oa-43704764",
-   "spectacle",
-   "La Relève Comedy Club: Les Canuts",
-   "2026-12-22T17:00:00.000Z",
-   "2026-12-22T19:00:00.000Z",
-   "La Releve",
-   "5 rue octavio mey, 69005, LYON, LYON",
-   45.765992,
-   4.827998,
-   "",
-   "Découvrez nos artistes talentueux qui viennent tester, affiner et bousculer leurs sketchs. Sortie au chapeau pour les artistes. Arrivée 30 minutes avant le début du spectacle.",
-   "https://www.fnacspectacles.com/eventseries/la-releve-comedy-club-les-canuts-4207820/",
-   "OpenAgenda",
-   "",
-   "https://img.openagenda.com/main/1af3343ae7284d04aa09f4c05cdcc8a2.base.image.jpg",
-   "Lyon"
-  ],
   [
    "ig-18122623967079598",
    "bar",
@@ -182,6 +164,24 @@
    "Instagram @hotclubdelyon",
    "jazz, soul, pop",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18194100877417515.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-43704764",
+   "spectacle",
+   "La Relève Comedy Club: Les Canuts",
+   "2026-12-23T17:00:00.000Z",
+   "2026-12-23T19:00:00.000Z",
+   "La Releve",
+   "5 rue octavio mey, 69005, LYON, LYON",
+   45.765992,
+   4.827998,
+   "",
+   "Découvrez nos artistes talentueux qui viennent tester, affiner et bousculer leurs sketchs. Sortie au chapeau pour les artistes. Arrivée 30 minutes avant le début du spectacle.",
+   "https://www.fnacspectacles.com/eventseries/la-releve-comedy-club-les-canuts-4207820/",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/1af3343ae7284d04aa09f4c05cdcc8a2.base.image.jpg",
    "Lyon"
   ],
   [
@@ -1838,6 +1838,24 @@
    "Instagram @centdix.club",
    "",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18122397389587042.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18141391033757216-3",
+   "activite",
+   "SPUNK! – Compagnie LA MAISON (+ ateliers et fête)",
+   "2027-01-23T19:00:00.000Z",
+   "2027-01-24T00:00:00.000Z",
+   "Théâtre le Ciel",
+   "22 Rue Commandant Pégout 69008 Lyon",
+   45.73015,
+   4.86773,
+   "de 5 € à 15 €",
+   "Dernière de SPUNK!, spectacle punk et déjanté pour enfants, avec ateliers et fête ce samedi-là.",
+   "https://www.instagram.com/reel/DhKsqKroKfc/",
+   "Instagram @theatreleciel",
+   "théâtre et concert punk, dès 7 ans",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18141391033757216.jpg",
    "Lyon"
   ]
  ]
