@@ -20,26 +20,6 @@
   "mis_a_jour": "2026-12-21T08:04:42.139Z"
  },
  {
-  "uid": "oa-21543160",
-  "titre": "Fabrice Luchini Lit Victor Hugo",
-  "categorie": "spectacle",
-  "debut": "2026-12-21T19:00:00.000Z",
-  "fin": "2026-12-21T21:00:00.000Z",
-  "lieu": "Radiant-Bellevue",
-  "adresse": "1, rue Jean Moulin, 69300, CALUIRE ET CUIRE, CALUIRE ET CUIRE",
-  "lat": 45.797254,
-  "lon": 4.843351,
-  "prix": "Tarif : 65,00 €",
-  "gratuit": false,
-  "description": "en accord avec Assise Production.Fabrice Luchini lit Victor Hugo.Dans cette création mise en scène par Emmanuelle Garassino, Fabrice Luchini lit des textes et poèmes de Victor Hugo, sublimant les…",
-  "image": "https://img.openagenda.com/main/ade33518d7d24f4b929bd61635ec7d46.base.image.jpg",
-  "lien": "https://www.fnacspectacles.com/artist/fabrice-luchini/fabrice-luchini-lit-victor-hugo-4109524/",
-  "source": "OpenAgenda",
-  "style": "",
-  "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.163Z"
- },
- {
   "uid": "oa-71597767",
   "titre": "A la Fin il Meurt",
   "categorie": "autre",
@@ -77,7 +57,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.164Z"
+  "mis_a_jour": "2026-12-22T00:24:38.722Z"
  },
  {
   "uid": "oa-55976604",
@@ -97,7 +77,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.165Z"
+  "mis_a_jour": "2026-12-22T00:24:38.724Z"
  },
  {
   "uid": "oa-52224968",
@@ -117,7 +97,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.165Z"
+  "mis_a_jour": "2026-12-22T00:24:38.724Z"
  },
  {
   "uid": "oa-93531186",
@@ -137,7 +117,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.166Z"
+  "mis_a_jour": "2026-12-22T00:24:38.725Z"
  },
  {
   "uid": "oa-43704764",
@@ -157,7 +137,27 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.166Z"
+  "mis_a_jour": "2026-12-22T00:24:38.726Z"
+ },
+ {
+  "uid": "oa-21543160",
+  "titre": "Fabrice Luchini Lit Victor Hugo",
+  "categorie": "spectacle",
+  "debut": "2026-12-22T19:00:00.000Z",
+  "fin": "2026-12-22T21:00:00.000Z",
+  "lieu": "Radiant-Bellevue",
+  "adresse": "1, rue Jean Moulin, 69300, CALUIRE ET CUIRE, CALUIRE ET CUIRE",
+  "lat": 45.797254,
+  "lon": 4.843351,
+  "prix": "",
+  "gratuit": false,
+  "description": "en accord avec Assise Production.Fabrice Luchini lit Victor Hugo.Dans cette création mise en scène par Emmanuelle Garassino, Fabrice Luchini lit des textes et poèmes de Victor Hugo, sublimant les…",
+  "image": "https://img.openagenda.com/main/ade33518d7d24f4b929bd61635ec7d46.base.image.jpg",
+  "lien": "https://www.fnacspectacles.com/artist/fabrice-luchini/fabrice-luchini-lit-victor-hugo-4109524/",
+  "source": "OpenAgenda",
+  "style": "",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-22T00:24:38.726Z"
  },
  {
   "uid": "oa-19097075",
@@ -177,7 +177,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.166Z"
+  "mis_a_jour": "2026-12-22T00:24:38.726Z"
  },
  {
   "uid": "oa-7216942",
@@ -197,7 +197,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.166Z"
+  "mis_a_jour": "2026-12-22T00:24:38.726Z"
  },
  {
   "uid": "oa-57820657",
@@ -217,7 +217,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.166Z"
+  "mis_a_jour": "2026-12-22T00:24:38.727Z"
  },
  {
   "uid": "oa-27109634",
@@ -237,7 +237,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.166Z"
+  "mis_a_jour": "2026-12-22T00:24:38.727Z"
  },
  {
   "uid": "oa-20083274",
@@ -257,7 +257,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.166Z"
+  "mis_a_jour": "2026-12-22T00:24:38.727Z"
  },
  {
   "uid": "oa-54081034",
@@ -277,7 +277,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.166Z"
+  "mis_a_jour": "2026-12-22T00:24:38.727Z"
  },
  {
   "uid": "oa-71267865",
@@ -297,7 +297,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.166Z"
+  "mis_a_jour": "2026-12-22T00:24:38.727Z"
  },
  {
   "uid": "oa-2788614",
@@ -317,7 +317,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.166Z"
+  "mis_a_jour": "2026-12-22T00:24:38.728Z"
  },
  {
   "uid": "oa-87335275",
@@ -337,7 +337,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.170Z"
+  "mis_a_jour": "2026-12-22T00:24:38.732Z"
  },
  {
   "uid": "oa-12750141",
@@ -357,7 +357,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.166Z"
+  "mis_a_jour": "2026-12-22T00:24:38.728Z"
  },
  {
   "uid": "oa-85758032",
@@ -377,7 +377,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.167Z"
+  "mis_a_jour": "2026-12-22T00:24:38.728Z"
  },
  {
   "uid": "oa-28629156",
@@ -397,7 +397,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.167Z"
+  "mis_a_jour": "2026-12-22T00:24:38.728Z"
  },
  {
   "uid": "oa-16973851",
@@ -417,7 +417,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.167Z"
+  "mis_a_jour": "2026-12-22T00:24:38.728Z"
  },
  {
   "uid": "oa-82561220",
@@ -437,7 +437,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.167Z"
+  "mis_a_jour": "2026-12-22T00:24:38.728Z"
  },
  {
   "uid": "oa-3000187",
@@ -457,7 +457,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.167Z"
+  "mis_a_jour": "2026-12-22T00:24:38.728Z"
  },
  {
   "uid": "oa-33506645",
@@ -477,7 +477,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.167Z"
+  "mis_a_jour": "2026-12-22T00:24:38.729Z"
  },
  {
   "uid": "oa-72859525",
@@ -497,7 +497,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.167Z"
+  "mis_a_jour": "2026-12-22T00:24:38.729Z"
  },
  {
   "uid": "oa-53576568",
@@ -517,7 +517,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.167Z"
+  "mis_a_jour": "2026-12-22T00:24:38.729Z"
  },
  {
   "uid": "oa-34190511",
@@ -537,7 +537,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.167Z"
+  "mis_a_jour": "2026-12-22T00:24:38.729Z"
  },
  {
   "uid": "oa-76714563",
@@ -557,7 +557,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.167Z"
+  "mis_a_jour": "2026-12-22T00:24:38.729Z"
  },
  {
   "uid": "oa-41879964",
@@ -577,7 +577,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.167Z"
+  "mis_a_jour": "2026-12-22T00:24:38.729Z"
  },
  {
   "uid": "oa-72042717",
@@ -597,7 +597,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.167Z"
+  "mis_a_jour": "2026-12-22T00:24:38.729Z"
  },
  {
   "uid": "oa-91454640",
@@ -617,7 +617,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.167Z"
+  "mis_a_jour": "2026-12-22T00:24:38.729Z"
  },
  {
   "uid": "oa-86297152",
@@ -637,7 +637,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.167Z"
+  "mis_a_jour": "2026-12-22T00:24:38.729Z"
  },
  {
   "uid": "oa-47316906",
@@ -657,7 +657,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.167Z"
+  "mis_a_jour": "2026-12-22T00:24:38.729Z"
  },
  {
   "uid": "oa-10093877",
@@ -677,7 +677,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.168Z"
+  "mis_a_jour": "2026-12-22T00:24:38.729Z"
  },
  {
   "uid": "oa-94226853",
@@ -697,7 +697,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.168Z"
+  "mis_a_jour": "2026-12-22T00:24:38.729Z"
  },
  {
   "uid": "oa-10984218",
@@ -717,7 +717,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.168Z"
+  "mis_a_jour": "2026-12-22T00:24:38.729Z"
  },
  {
   "uid": "oa-13270277",
@@ -737,7 +737,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.168Z"
+  "mis_a_jour": "2026-12-22T00:24:38.729Z"
  },
  {
   "uid": "oa-1479090",
@@ -757,7 +757,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.170Z"
+  "mis_a_jour": "2026-12-22T00:24:38.732Z"
  },
  {
   "uid": "oa-17318138",
@@ -777,7 +777,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.168Z"
+  "mis_a_jour": "2026-12-22T00:24:38.730Z"
  },
  {
   "uid": "oa-3826415",
@@ -797,7 +797,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.168Z"
+  "mis_a_jour": "2026-12-22T00:24:38.730Z"
  },
  {
   "uid": "oa-92081965",
@@ -817,7 +817,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.168Z"
+  "mis_a_jour": "2026-12-22T00:24:38.730Z"
  },
  {
   "uid": "oa-628313",
@@ -837,7 +837,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.168Z"
+  "mis_a_jour": "2026-12-22T00:24:38.730Z"
  },
  {
   "uid": "oa-51679844",
@@ -857,7 +857,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.168Z"
+  "mis_a_jour": "2026-12-22T00:24:38.730Z"
  },
  {
   "uid": "oa-22129611",
@@ -877,7 +877,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.168Z"
+  "mis_a_jour": "2026-12-22T00:24:38.730Z"
  },
  {
   "uid": "oa-42415523",
@@ -897,7 +897,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.168Z"
+  "mis_a_jour": "2026-12-22T00:24:38.730Z"
  },
  {
   "uid": "oa-70413118",
@@ -917,7 +917,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.168Z"
+  "mis_a_jour": "2026-12-22T00:24:38.730Z"
  },
  {
   "uid": "oa-44558091",
@@ -937,7 +937,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.168Z"
+  "mis_a_jour": "2026-12-22T00:24:38.730Z"
  },
  {
   "uid": "oa-15308984",
@@ -957,7 +957,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.168Z"
+  "mis_a_jour": "2026-12-22T00:24:38.730Z"
  },
  {
   "uid": "oa-79226076",
@@ -977,7 +977,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.168Z"
+  "mis_a_jour": "2026-12-22T00:24:38.730Z"
  },
  {
   "uid": "oa-21342268",
@@ -997,7 +997,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.168Z"
+  "mis_a_jour": "2026-12-22T00:24:38.730Z"
  },
  {
   "uid": "oa-77443133",
@@ -1017,7 +1017,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.168Z"
+  "mis_a_jour": "2026-12-22T00:24:38.730Z"
  },
  {
   "uid": "oa-65759567",
@@ -1037,7 +1037,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.169Z"
+  "mis_a_jour": "2026-12-22T00:24:38.730Z"
  },
  {
   "uid": "oa-99487432",
@@ -1057,7 +1057,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.169Z"
+  "mis_a_jour": "2026-12-22T00:24:38.730Z"
  },
  {
   "uid": "oa-8131626",
@@ -1077,7 +1077,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.169Z"
+  "mis_a_jour": "2026-12-22T00:24:38.730Z"
  },
  {
   "uid": "oa-35316981",
@@ -1097,7 +1097,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.169Z"
+  "mis_a_jour": "2026-12-22T00:24:38.731Z"
  },
  {
   "uid": "oa-71362235",
@@ -1117,7 +1117,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.169Z"
+  "mis_a_jour": "2026-12-22T00:24:38.731Z"
  },
  {
   "uid": "oa-72585866",
@@ -1137,7 +1137,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.169Z"
+  "mis_a_jour": "2026-12-22T00:24:38.731Z"
  },
  {
   "uid": "oa-86887629",
@@ -1157,7 +1157,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.169Z"
+  "mis_a_jour": "2026-12-22T00:24:38.731Z"
  },
  {
   "uid": "oa-46310204",
@@ -1177,7 +1177,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.169Z"
+  "mis_a_jour": "2026-12-22T00:24:38.731Z"
  },
  {
   "uid": "oa-95119010",
@@ -1197,7 +1197,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.169Z"
+  "mis_a_jour": "2026-12-22T00:24:38.731Z"
  },
  {
   "uid": "oa-8094752",
@@ -1217,6 +1217,26 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T17:51:48.169Z"
+  "mis_a_jour": "2026-12-22T00:24:38.731Z"
+ },
+ {
+  "uid": "oa-55675767",
+  "titre": "Etienne Daho - Joue Pop Satori et Eden",
+  "categorie": "autre",
+  "debut": "2027-01-04T19:00:00.000Z",
+  "fin": "2027-01-04T21:00:00.000Z",
+  "lieu": "Radiant-Bellevue",
+  "adresse": "1, rue Jean Moulin, 69300, CALUIRE ET CUIRE, CALUIRE ET CUIRE",
+  "lat": 45.797254,
+  "lon": 4.843351,
+  "prix": "Tarif : 65,00 € - 85,00 €",
+  "gratuit": false,
+  "description": "en accord avec TS3 – RIVAJ GROUP",
+  "image": "https://img.openagenda.com/main/ba39a26e20da4e98be2bfe1313eee4e0.base.image.jpg",
+  "lien": "https://www.fnacspectacles.com/artist/etienne-daho/etienne-daho-joue-pop-satori-et-eden-4246847/",
+  "source": "OpenAgenda",
+  "style": "",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-22T00:24:38.731Z"
  }
 ]
