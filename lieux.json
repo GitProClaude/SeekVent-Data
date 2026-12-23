@@ -883,5 +883,16 @@
   "lon": 4.83514,
   "jours": 20,
   "actif": true
+ },
+ {
+  "nom": "Manneken Pis",
+  "instagram": "mannekenpis.lyon",
+  "type_lieu": "bar",
+  "style": "bar à bières, dj sets, blind test, karaoké",
+  "adresse": "7 rue Sainte-Catherine, 69001 Lyon",
+  "lat": 45.76819,
+  "lon": 4.83284,
+  "jours": 20,
+  "actif": true
  }
 ]
