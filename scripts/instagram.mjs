@@ -22,7 +22,7 @@ const erreurs = [];
 
 // ---------- 1. Lire les derniers posts ----------
 const DATE = /(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|\b(lun|mar|mer|jeu|ven|sam|dim)\.|janv|f[ée]vr|mars|avril|mai\b|juin|juil|ao[uû]t|sept|oct|nov|d[ée]c|ce soir|demain|r[ée]veillon|nouvel an|new year|\bnye\b|saint[- ]sylvestre|no[ëe]l|christmas|x-?mas|\b(le|du|au) \d{1,2}\b|this (fri|sat)|tonight|\b\d{1,2}[\/.]\d{1,2}\b|\b\d{1,2} ?[h:]\d{0,2}\b)/i;
-const limite = Date.now() - JOURS * 864e5;
+const limite = l => Date.now() - Math.min(l.jours || JOURS, 20) * 864e5; // « jours » dans lieux.json : remonter plus loin pour un lieu (20 au plus, car les posts lus sont oubliés après 21 jours)
 const posts = [];
 const legendes = {}; // texte de chaque post lu, pour écrire un vrai résumé (resume.mjs)
 for (const l of lieux) {
@@ -30,14 +30,15 @@ for (const l of lieux) {
   const fields = `business_discovery.username(${u}){media.limit(25){id,caption,media_url,thumbnail_url,permalink,timestamp,media_type}}`;
   try {
     const r = await getJSON(`https://graph.facebook.com/v25.0/${IG_ID}?fields=${encodeURIComponent(fields)}&access_token=${encodeURIComponent(META)}`, { timeout: 20000 }, 2);
+    if (l.jours) console.log(`@${u}, derniers posts :`, (((r.business_discovery || {}).media || {}).data || []).slice(0, 6).map(m => `${String(m.timestamp).slice(0, 10)} ${m.media_type} ${m.permalink || ''}`).join(' | ') || 'aucun');
     for (const m of (((r.business_discovery || {}).media || {}).data || [])) {
       if (m && m.id && m.caption) legendes['ig-' + m.id] = String(m.caption).slice(0, 2000);
       if (!m || !m.id || vus['ig-' + m.id]) continue;
-      if (!(new Date(m.timestamp).getTime() > limite)) continue;
+      if (!(new Date(m.timestamp).getTime() > limite(l))) continue;
       const cap = String(m.caption || '');
       if (cap.length > 40 && !DATE.test(cap)) { vus['ig-' + m.id] = Date.now(); console.log(`sans date, écarté : @${u} ${m.permalink || ''}`); continue; }
       const image = m.media_type === 'VIDEO' ? (m.thumbnail_url || '') : (m.media_url || '');
-      if (!image) continue;
+      if (!image) { console.log(`sans image, écarté : @${u} ${m.permalink || ''}`); continue; }
       posts.push({ uid: 'ig-' + m.id, caption: cap.slice(0, 2000), image, lien: m.permalink || '', publie_le: m.timestamp, lieu: l });
     }
   } catch (e) {
