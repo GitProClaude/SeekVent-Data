@@ -218,6 +218,7 @@
   "adresse": "8 place des Terreaux, 69001 Lyon",
   "lat": 45.7675,
   "lon": 4.834,
+  "adresse_partagee": true,
   "actif": true
  },
  {
@@ -838,6 +839,7 @@
   "lat": 45.76775,
   "lon": 4.8331,
   "jours": 20,
+  "adresse_partagee": true,
   "actif": true
  },
  {
@@ -871,6 +873,7 @@
   "lat": 45.76818,
   "lon": 4.83368,
   "jours": 20,
+  "adresse_partagee": true,
   "actif": true
  },
  {
@@ -915,6 +918,18 @@
   "lat": 45.76553,
   "lon": 4.82767,
   "jours": 20,
+  "actif": true
+ },
+ {
+  "nom": "L'Abreuvoir",
+  "instagram": "abreuvoir_lyon",
+  "type_lieu": "bar",
+  "style": "bar rock, metal",
+  "adresse": "18 rue Sainte-Catherine, 69001 Lyon",
+  "lat": 45.76818,
+  "lon": 4.83368,
+  "jours": 20,
+  "adresse_partagee": true,
   "actif": true
  }
 ]
