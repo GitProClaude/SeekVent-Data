@@ -838,5 +838,16 @@
   "lon": 4.8331,
   "jours": 20,
   "actif": true
+ },
+ {
+  "nom": "Les Poupées",
+  "instagram": "lespoupeeslyon",
+  "type_lieu": "bar",
+  "style": "bar festif, soirées étudiantes",
+  "adresse": "19 rue Désirée, 69001 Lyon",
+  "lat": 45.76844,
+  "lon": 4.83585,
+  "jours": 20,
+  "actif": true
  }
 ]
