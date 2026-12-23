@@ -783,5 +783,16 @@
   "lon": 4.88742,
   "jours": 20,
   "actif": true
+ },
+ {
+  "nom": "Techno Tank",
+  "instagram": "technotank_lyon",
+  "type_lieu": "club",
+  "style": "techno, hard techno",
+  "adresse": "45 rue de Gerland, 69007 Lyon",
+  "lat": 45.73986,
+  "lon": 4.84057,
+  "jours": 20,
+  "actif": true
  }
 ]
