@@ -19,6 +19,13 @@ const MODELES = ['gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-flash
 const lieux = readJSON('lieux.json', []).filter(l => l.actif && l.instagram);
 const vus = readJSON('data/ig_vus.json', {});
 const erreurs = [];
+const etat = readJSON('data/ig_erreurs.json', {});
+// L'horaire GitHub n'est qu'un secours de cron-job.org : il ne lit rien si un passage a eu lieu il y a moins de 4 h, sinon les deux se cumulent et Meta bloque.
+if (process.env.GITHUB_EVENT_NAME === 'schedule' && Date.now() - new Date(etat.quand || 0).getTime() < 4 * 3600e3) { console.log('passage récent, rien à faire'); process.exit(0); }
+// Passage précédent coupé par la limite de Meta : on reprend au compte où il s'est arrêté.
+const iReprise = lieux.findIndex(l => l.instagram === etat.reprise);
+if (iReprise > 0) lieux.push(...lieux.splice(0, iReprise));
+let reprise = '';
 
 // ---------- 1. Lire les derniers posts ----------
 const DATE = /(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|\b(lun|mar|mer|jeu|ven|sam|dim)\.|janv|f[ée]vr|mars|avril|mai\b|juin|juil|ao[uû]t|sept|oct|nov|d[ée]c|ce soir|demain|r[ée]veillon|nouvel an|new year|\bnye\b|saint[- ]sylvestre|no[ëe]l|christmas|x-?mas|\b(le|du|au) \d{1,2}\b|this (fri|sat)|tonight|\b\d{1,2}[\/.]\d{1,2}\b|\b\d{1,2} ?[h:]\d{0,2}\b)/i;
@@ -45,7 +52,7 @@ for (const l of lieux) {
     const msg = String(e.message || e);
     erreurs.push(`@${u} : ${msg.slice(0, 160)}`);
     // Codes 4, 17, 32, 613 : limite horaire de Meta. Insister ne sert à rien et prolonge le blocage, la suite au prochain passage.
-    if ([4, 17, 32, 613].includes(((e.body || {}).error || {}).code)) { console.error('Limite horaire de Meta atteinte : arrêt de la lecture, la suite au prochain passage.'); break; }
+    if ([4, 17, 32, 613].includes(((e.body || {}).error || {}).code)) { reprise = l.instagram; console.error('Limite horaire de Meta atteinte : arrêt de la lecture, la suite au prochain passage.'); break; }
     // Seul le code 190 veut dire « jeton mort ». Un compte introuvable (code 110) est aussi une OAuthException : on passe au lieu suivant.
     if (((e.body || {}).error || {}).code === 190 || /Session has expired/i.test(msg)) { console.error('Le jeton Meta ne marche plus : à renouveler.'); break; }
   }
@@ -207,7 +214,7 @@ for (const e of ig) { const t = legendes[e.uid] || legendes[e.uid.replace(/-\d{1
 writeJSON('data/ig.json', ig.sort((a, b) => a.debut.localeCompare(b.debut)));
 const garde = Date.now() - 50 * 864e5;
 writeJSON('data/ig_vus.json', Object.fromEntries(Object.entries(vus).filter(([, t]) => t > garde)));
-writeJSON('data/ig_erreurs.json', { quand: new Date().toISOString(), erreurs });
+writeJSON('data/ig_erreurs.json', { quand: new Date().toISOString(), reprise, erreurs });
 console.log(`OK : ${aLire.length} posts lus, ${nouvelles.length} soirées trouvées, ${ajout} nouvelles. Erreurs : ${erreurs.length}`);
 if (claude) console.log(`Claude : ${jetons.e} jetons lus, ${jetons.s} écrits (environ ${((jetons.e * 2 + jetons.s * 10) / 1e6).toFixed(3)} $ au tarif Sonnet)`);
 erreurs.slice(0, 10).forEach(e => console.log(' -', e));
