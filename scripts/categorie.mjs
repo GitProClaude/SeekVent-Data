@@ -19,7 +19,7 @@ export function categorie(r, typeLieu = '') {
   if (c === 'sport' || SPORT.test(titre)) return 'sport';
   // Choix de Max (22/12) : une soirée dansante (salsa, kizomba…) dans un bar ou une boîte reste une sortie bar/boîte, même avec un cours d'initiation.
   if (DANSE_SOIREE.test(titre) && (typeLieu === 'bar' || typeLieu === 'club')) return typeLieu;
-  if (ACTIVITE.test(titre)) return 'activite';
+  if (ACTIVITE.test(titre) && !(c === 'spectacle' && W('compagnie|cie|spectacle').test(titre))) return 'activite';
   if (c === 'spectacle' && W('concert|gospel|orchestre|symphon|philharmon|recital|chorale').test(titre)) return 'concert';
   if (c === 'spectacle' || SCENE.test(titre)) return 'spectacle';
   if (c === 'concert') return 'concert';
@@ -37,6 +37,7 @@ export function categorie(r, typeLieu = '') {
   if (typeLieu === 'club') return 'club';
   if (typeLieu === 'theatre') return 'spectacle';
   if (typeLieu === 'danse') return 'activite';
+  if ((typeLieu === 'concert' || typeLieu === 'salle') && !ACTIVITE.test(texte) && !SCENE.test(texte)) return 'concert';
   if (ACTIVITE.test(texte)) return 'activite';
   if (SCENE.test(texte)) return 'spectacle';
   return 'autre';

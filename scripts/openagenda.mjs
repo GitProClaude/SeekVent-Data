@@ -184,7 +184,7 @@ const t0 = Date.now();
 const liste = await agendas();
 console.log('agendas', liste.length);
 const brut = await evenements(liste);
-console.log('événements lus', brut.length);
+console.log('événements lus', brut.length, '| dont Shotgun', brut.filter(e => /\/shotgun\//.test(e?.canonicalUrl || '')).length);
 const rows = formater(brut);
 const cache = readJSON('data/geocache.json', {});
 await positions(rows, cache);

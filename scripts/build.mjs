@@ -24,17 +24,49 @@ function titrePropre(titre = '', lieu = '') {
 // Remet l'espace manquant entre deux phrases collées (« ThéâtrePlongez », « duCœur »).
 const texteAere = (s = '') => String(s).replace(/([a-zà-ÿ.!?»”)])([A-ZÀ-ÖØ-ÞŒ])(?=[a-zà-ÿœæ])/g, '$1 $2');
 
+// Erreurs repérées à la main (audit du 23/12) : horaires précisés, ou sorties à ne pas montrer.
+const CORRECTIONS = { 'Night Club 23:59 Nouvel An - 12H Marathon': { debut: '2026-12-31T22:59:00.000Z', fin: '2027-01-01T10:59:00.000Z' } };
+const MASQUES = /^(Amandine Lourdel . Renversée|JACKPOT . Pop-up vintage)/; // L'Olympia est à Paris ; publicité pour une friperie
+const H = 3600e3;
+function corriger(r) {
+  r = { ...r, ...(CORRECTIONS[r.titre] || {}) };
+  // Fin inconnue sur Instagram : le robot mettait 5 h partout. Un spectacle dure plutôt 2 h, un concert 3 h.
+  const duree = new Date(r.fin) - new Date(r.debut);
+  if (/^ig-/.test(r.uid) && duree === 5 * H && (r.categorie === 'spectacle' || r.categorie === 'concert')) r.fin = new Date(new Date(r.debut).getTime() + (r.categorie === 'spectacle' ? 2 : 3) * H).toISOString();
+  // Entrée gratuite écrite dans le post mais pas dans le prix.
+  if (!r.prix && /entr[ée]e (gratuite|libre) (toute la (nuit|soir[ée]e)|pour tous)/i.test((r.texte_long || '') + ' ' + (r.resume_brut || ''))) r.prix = 'Gratuit';
+  return r;
+}
+// Une exposition ouverte en journée n'est pas une sortie du soir.
+const expo = r => /\bexposition\b/i.test(r.texte_long || '') && /^oa-/.test(r.uid) && heureParis(r.debut) < 12;
+// « THEATRE A L'OUEST - LYON » -> « Théâtre à l'Ouest », « 69005, LYON, LYON » -> « 69005 Lyon ».
+const ACCENTS = { theatre: 'théâtre', releve: 'relève', cathedrale: 'cathédrale', mutualite: 'mutualité', montee: 'montée', decines: 'décines', hopital: 'hôpital' };
+const PETITS = new Set(['le', 'la', 'les', 'de', 'du', 'des', 'et', 'en', 'sur', 'au', 'aux', 'a', 'd', 'l', 'mont']);
+const casse = s => String(s).toLowerCase().replace(/[a-zà-ÿœ]+/g, (m, i) => m === 'a' && i ? 'à' : PETITS.has(m) && i ? m : (w => w[0].toUpperCase() + w.slice(1))(ACCENTS[m] || m));
+const minuscules = s => /[A-ZÀ-Þ]{4}/.test(s) && !/[a-zà-ÿ]/.test(s) ? casse(s) : s;
+const lieuPropre = (s = '') => minuscules(s.replace(/\s+-\s+LYON$/i, '')).replace(/^La Releve$/, 'La Relève');
+function adressePropre(s = '') {
+  const p = [];
+  for (const x of String(s).split(',').map(y => minuscules(y.trim())).filter(Boolean)) {
+    const fin = p.length ? sansAcc(p[p.length - 1]) : '';
+    if (fin && (fin === sansAcc(x) || fin.endsWith(' ' + sansAcc(x)))) continue; // ville répétée
+    if (/^\d{5}$/.test(p[p.length - 1] || '')) p[p.length - 1] += ' ' + x; else p.push(x);
+  }
+  return p.join(', ');
+}
+
+const heureParis = d => +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: 'numeric', hourCycle: 'h23' }).format(new Date(d));
 const now = Date.now(), max = now + 32 * 864e5;
 const rows = [...readJSON('data/oa.json', []), ...readJSON('data/ig.json', [])]
   .filter(r => r && r.uid && r.debut && r.fin && isFinite(+r.lat) && isFinite(+r.lon) && +r.lat !== 0)
+  .map(corriger)
   .filter(r => new Date(r.fin).getTime() > now && new Date(r.debut).getTime() < max)
-  .filter(r => !CULTE.test(sansAcc(r.titre)))
+  .filter(r => !CULTE.test(sansAcc(r.titre)) && !MASQUES.test(r.titre) && !expo(r))
   .sort((a, b) => a.debut.localeCompare(b.debut));
 
-let ev = rows.map(r => [r.uid, categorie(r, typeLieu.get(sansAcc(r.lieu || '')) || ''), titrePropre(r.titre, r.lieu), r.debut, r.fin, r.lieu || '', r.adresse || '',
+let ev = rows.map(r => [r.uid, categorie(r, typeLieu.get(sansAcc(r.lieu || '')) || ''), titrePropre(r.titre, r.lieu), r.debut, r.fin, lieuPropre(r.lieu), adressePropre(r.adresse),
   +(+r.lat).toFixed(6), +(+r.lon).toFixed(6), r.prix || '', texteAere(r.description), r.lien || '', r.source || '', r.style || '', r.image || '', 'Lyon']);
 // Choix de Max (22/12) : pas de spectacles en journée (avant 17 h, surtout jeune public), le théâtre du soir reste.
-const heureParis = d => +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: 'numeric', hourCycle: 'h23' }).format(new Date(d));
 for (let i = ev.length - 1; i >= 0; i--) if (ev[i][1] === 'spectacle' && heureParis(ev[i][3]) < 17) ev.splice(i, 1);
 writeJSON('events.json', { v: 2, ville: 'lyon', maj: new Date().toISOString(), n: ev.length, ev });
 

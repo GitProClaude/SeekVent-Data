@@ -24,7 +24,7 @@
   "instagram": "azarclub",
   "type_lieu": "club",
   "style": "house, commercial",
-  "adresse": "Quai Rambaud, 69002 Lyon",
+  "adresse": "52 quai Rambaud, 69002 Lyon",
   "lat": 45.73553,
   "lon": 4.81555,
   "actif": true
@@ -134,7 +134,7 @@
   "instagram": "laferialyon",
   "type_lieu": "bar",
   "style": "latino, reggaeton",
-  "adresse": "Quai Romain Rolland, 69005 Lyon",
+  "adresse": "13 quai Romain Rolland, 69005 Lyon",
   "lat": 45.76353,
   "lon": 4.82891,
   "actif": true
@@ -174,7 +174,7 @@
   "instagram": "callelatino",
   "type_lieu": "bar",
   "style": "latino, salsa",
-  "adresse": "Cours de Verdun Gensoul, 69002 Lyon",
+  "adresse": "3 cours de Verdun Gensoul, 69002 Lyon",
   "lat": 45.7509,
   "lon": 4.82456,
   "actif": true
@@ -194,7 +194,7 @@
   "instagram": "lecoupdepelle",
   "type_lieu": "bar",
   "style": "bar à copains, dj",
-  "adresse": "Grande Rue des Feuillants, 69001 Lyon",
+  "adresse": "5 petite rue des Feuillants, 69001 Lyon",
   "lat": 45.7695,
   "lon": 4.83684,
   "actif": true

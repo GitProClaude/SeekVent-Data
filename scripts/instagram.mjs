@@ -62,7 +62,7 @@ const consigneMedia = p => `Tu aides l'appli de sorties Seekvent à Lyon. Voici 
 Texte du post :
 ${p.caption || '(aucun texte)'}
 
-Regarde l'image et le texte. Fais un tri strict : garde SEULEMENT les sorties précises à venir à Lyon ou dans la métropole, qui ont à la fois une date précise (un jour, pas « tout le mois » ni « jusqu'au… ») et un lieu nommé. Ignore : actualités, portraits, mode, ouvertures de restaurants ou de boutiques, expositions longues, concours et jeux-concours, publicités et partenariats sans événement daté, vidéos d'ambiance, événements hors de la métropole de Lyon, événements passés. Si le post est une sélection (ex. « les spectacles à voir en décembre »), garde chaque sortie qui a une date précise et un lieu, ignore les autres.
+Regarde l'image et le texte. Fais un tri strict : garde SEULEMENT les sorties précises à venir à Lyon ou dans la métropole, qui ont à la fois une date précise (un jour, pas « tout le mois » ni « jusqu'au… ») et un lieu nommé. Ignore : actualités, portraits, mode, ouvertures de restaurants ou de boutiques, expositions longues, concours et jeux-concours, publicités et partenariats commerciaux, friperies, ventes et pop-ups, spectacles dans une autre ville (attention : L'Olympia, 9e arr., est à Paris), vidéos d'ambiance, événements hors de la métropole de Lyon, événements passés. Si le post est une sélection (ex. « les spectacles à voir en décembre »), garde chaque sortie qui a une date précise et un lieu, ignore les autres.
 
 Réponds UNIQUEMENT avec ce JSON :
 {"soirees": [{ "titre": "nom court", "lieu": "nom du lieu", "adresse": "adresse si écrite, sinon vide", "debut": "2026-12-19T20:00:00+01:00", "fin": "2026-12-19T23:00:00+01:00", "style": "", "categorie": "concert", "prix": "", "gratuit": false, "resume": "2 ou 3 phrases qui donnent envie et disent ce qui se passe (artistes, programme, infos utiles)"}]}
@@ -78,7 +78,7 @@ Regarde l'image (souvent une affiche) et le texte. Dis si ce post annonce une ou
 Réponds UNIQUEMENT avec ce JSON :
 {"soirees": [{ "titre": "nom court de la soirée", "debut": "2026-12-19T23:00:00+01:00", "fin": "2026-12-20T05:00:00+01:00", "style": "techno, house, shatta, afro, rap, latino...", "categorie": "club", "prix": "15 €", "gratuit": false, "resume": "2 ou 3 phrases qui donnent envie et disent ce qui se passe (artistes, programme, infos utiles)"}]}
 Si ce n'est pas une soirée à venir, réponds {"soirees": []}.
-categorie parmi : club (boîte de nuit, soirée DJ), bar (soirée dans un bar), concert, spectacle (théâtre, humour, cabaret), activite (jeux, échecs, quiz, karaoké, cours, atelier), sport, autre. Si l'heure n'est pas écrite, mets 20:00 pour un concert ou un spectacle, 23:00 pour une soirée en club, 19:00 pour un bar, et mets la fin 5 heures plus tard (2 heures pour un match). Si une autre info manque, mets une chaîne vide. N'invente rien.`;
+categorie parmi : club (boîte de nuit, soirée DJ), bar (soirée dans un bar), concert, spectacle (théâtre, humour, cabaret), activite (jeux, échecs, quiz, karaoké, cours, atelier), sport, autre. Si l'heure n'est pas écrite, mets 20:00 pour un concert ou un spectacle, 23:00 pour une soirée en club, 19:00 pour un bar, et mets la fin 5 heures plus tard (2 heures pour un match ou un spectacle, 3 heures pour un concert). Si une autre info manque, mets une chaîne vide. N'invente rien.`;
 
 let modele = 0, quotaJour = false; const jetons = { e: 0, s: 0 };
 const DEBUT = Date.now(), BUDGET = 20 * 60e3; // on s'arrête de lire au bout de 20 minutes, le reste attend le prochain passage
