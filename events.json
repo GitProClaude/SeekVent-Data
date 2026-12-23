@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-23T19:09:12.336Z",
- "n": 129,
+ "maj": "2026-12-23T20:01:58.506Z",
+ "n": 131,
  "ev": [
   [
    "oa-20083274",
@@ -1748,6 +1748,42 @@
    "Instagram @kraspek_myzik",
    "jazz, neo soul, groove, fusion, jam",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18144245416528635.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-98347767",
+   "spectacle",
+   "Laura Domenge - Nouveau Spectacle",
+   "2027-01-06T19:30:00.000Z",
+   "2027-01-06T21:30:00.000Z",
+   "Espace Gerson",
+   "1, Place Gerson, 69005 Lyon",
+   45.766701,
+   4.826479,
+   "",
+   "Laura Domenge présente son nouveau spectacle, plus musical, où chansons et punchlines se répondent. Humoriste, autrice et comédienne, elle mêle stand-up, fond et forme.",
+   "https://www.fnacspectacles.com/artist/laura-domenge/laura-domenge-nouveau-spectacle-4199008/",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/22e5dd52f3d1435a96686a9319d9db4a.base.image.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-7470208",
+   "spectacle",
+   "L'Affaire de la Rue Lourcine - D'Eugène Labiche - Le Radiant - Caluire",
+   "2027-01-06T19:30:00.000Z",
+   "2027-01-06T21:30:00.000Z",
+   "Radiant-Bellevue",
+   "1, rue Jean Moulin, 69300 Caluire et Cuire",
+   45.797254,
+   4.843351,
+   "Tarif : 38,00 €",
+   "Le Radiant-Bellevue accueille L'Affaire de la rue de Lourcine, vaudeville cauchemardesque d'Eugène Labiche inspiré d'une nouvelle d'Edgar Allan Poe, mis en scène par Jean-Christophe Hembert.",
+   "https://www.fnacspectacles.com/artist/affaire-rue-lourcine/laffaire-de-la-rue-lourcine-deugene-labiche-le-radiant-caluire-4172162/",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/eccb16e41af643a0b3e8f7f54660e39c.base.image.jpg",
    "Lyon"
   ],
   [
