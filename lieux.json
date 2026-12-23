@@ -772,5 +772,16 @@
   "lon": 4.86025,
   "jours": 20,
   "actif": true
+ },
+ {
+  "nom": "L'Avenue 45",
+  "instagram": "lavenue45",
+  "type_lieu": "club",
+  "style": "généraliste",
+  "adresse": "45 avenue Albert Einstein, 69100 Villeurbanne",
+  "lat": 45.78445,
+  "lon": 4.88742,
+  "jours": 20,
+  "actif": true
  }
 ]
