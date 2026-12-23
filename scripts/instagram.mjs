@@ -14,7 +14,7 @@ if (CLAUDE) { ({ default: Anthropic } = await import('@anthropic-ai/sdk')); clau
 else console.log('lecteur : Gemini');
 const IG_ID = '17841433752336257';           // compte pro @seekvent
 const RAW = 'https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main';
-const JOURS = 7, MAX_POSTS = 15; // 15 affiches au plus par passage (8 passages par jour), pour rester discret avec Gemini
+const JOURS = 7, MAX_POSTS = 40; // affiches lues au plus par passage (8 passages par jour) ; le reste attend le passage suivant
 const MODELES = ['gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-flash-lite-latest', 'gemini-3-flash-preview']; // modèles gratuits ouverts à la clé de Max (essai du 21/12)
 const lieux = readJSON('lieux.json', []).filter(l => l.actif && l.instagram);
 const vus = readJSON('data/ig_vus.json', {});
