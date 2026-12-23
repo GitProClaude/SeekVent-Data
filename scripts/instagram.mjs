@@ -22,7 +22,7 @@ const erreurs = [];
 
 // ---------- 1. Lire les derniers posts ----------
 const DATE = /(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|\b(lun|mar|mer|jeu|ven|sam|dim)\.|janv|f[ée]vr|mars|avril|mai\b|juin|juil|ao[uû]t|sept|oct|nov|d[ée]c|ce soir|demain|r[ée]veillon|nouvel an|new year|\bnye\b|saint[- ]sylvestre|no[ëe]l|christmas|x-?mas|\b(le|du|au) \d{1,2}\b|this (fri|sat)|tonight|\b\d{1,2}[\/.]\d{1,2}\b|\b\d{1,2} ?[h:]\d{0,2}\b)/i;
-const limite = l => Date.now() - Math.min(l.jours || JOURS, 20) * 864e5; // « jours » dans lieux.json : remonter plus loin pour un lieu (20 au plus, car les posts lus sont oubliés après 21 jours)
+const limite = l => Date.now() - Math.min(l.jours || JOURS, 45) * 864e5; // « jours » dans lieux.json : remonter plus loin pour un lieu (45 au plus, car les posts lus sont oubliés après 50 jours)
 const posts = [];
 const legendes = {}; // texte de chaque post lu, pour écrire un vrai résumé (resume.mjs)
 for (const l of lieux) {
@@ -176,7 +176,7 @@ const normN = s => sansAcc(s).replace(/^(le|la|les|l')\s*/, '').replace(/[^a-z0-
 const jourP = d => new Date(new Date(d).getTime() + 3600e3 - 6 * 3600e3).toISOString().slice(0, 10);
 const dateP = d => new Date(new Date(d).getTime() + 3600e3).toISOString().slice(0, 10);
 const VIDES = new Set(['club', 'soiree', 'soirees', 'night', 'concert', 'party', 'live', 'release', 'fete', 'avec', 'lyon', 'presente', 'edition', 'special', 'nouvel', 'reveillon', 'year', 'noel', 'christmas', 'decembre']);
-const motsT = s => new Set(sansAcc(s).split(/[^a-z0-9]+/).filter(w => w.length >= 4 && !VIDES.has(w)));
+const motsT = s => new Set(sansAcc(s).split(/[^a-z0-9]+/).filter(w => w.length >= 4 && !/^\d+$/.test(w) && !VIDES.has(w)));
 const motCommun = (a, b) => { const A = motsT(a); for (const w of motsT(b)) if (A.has(w)) return true; return false; };
 const ig = readJSON('data/ig.json', []).filter(r => new Date(r.fin).getTime() > Date.now() - 6 * 3600e3);
 const connus = readJSON('data/oa.json', []).concat(ig);
@@ -205,7 +205,7 @@ for (const e of nouvelles) {
 }
 for (const e of ig) { const t = legendes[e.uid] || legendes[e.uid.replace(/-\d{1,2}$/, '')]; if (t) e.texte_long = t; }
 writeJSON('data/ig.json', ig.sort((a, b) => a.debut.localeCompare(b.debut)));
-const garde = Date.now() - 21 * 864e5;
+const garde = Date.now() - 50 * 864e5;
 writeJSON('data/ig_vus.json', Object.fromEntries(Object.entries(vus).filter(([, t]) => t > garde)));
 writeJSON('data/ig_erreurs.json', { quand: new Date().toISOString(), erreurs });
 console.log(`OK : ${aLire.length} posts lus, ${nouvelles.length} soirées trouvées, ${ajout} nouvelles. Erreurs : ${erreurs.length}`);
