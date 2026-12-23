@@ -902,6 +902,28 @@
   "resume_brut": "Terminez l'année en riant avec la comédie culte Le Dîner de cons au Repaire de la Comédie."
  },
  {
+  "uid": "ig-18135898090806721",
+  "titre": "New Year's Eve 2027 au Flan'",
+  "categorie": "bar",
+  "style": "open format",
+  "debut": "2026-12-31T19:00:00.000Z",
+  "fin": "2027-01-01T04:00:00.000Z",
+  "lieu": "Le Flan'",
+  "adresse": "12 rue du Griffon, 69001 Lyon",
+  "lat": 45.76867,
+  "lon": 4.83624,
+  "prix": "Entrée gratuite, buffet réveillon 34 €",
+  "gratuit": true,
+  "description": "Réveillon de la Saint-Sylvestre au Flan' avec bar, restauration à la carte ou buffet spécial sur réservation, DJ set open format de Malko Ross, surprises et goodies toute la soirée. Entrée libre.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18135898090806721.jpg",
+  "lien": "https://www.instagram.com/p/DgnjTOFgPUn/",
+  "source": "Instagram @flan_ruin_pub",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-23T19:04:12.205Z",
+  "texte_long": "🪩 **NEW YEAR’S EVE 2027 — FLAN’**\n\nDéjà la dernière d l'année 🤪\n\nLe jeudi 31 décembre, on vous donne rendez-vous dès 20h pour finir 2026 en beauté et faire la fête jusqu’à 5h du matin !\n\n🔥 ENTRÉE GRATUITE\n\n🍔 Dès 20h : bar & restauration, avec notre carte habituelle et un buffet spécial réveillon à 34 € par personne.\n\n🎧 Dès 23h : DJ set by Malko Ross — Open Format.\n\n🎉 Surprises & goodies toute la soirée !\n\nPas de formule imposée, pas de réservation obligatoire pour faire la fête.\n\nVous souhaitez dîner entre amis ? Notre buffet spécial réveillon est disponible à partir de 4 personnes et pour les groupes, uniquement sur réservation.\n\n🔗 Réservation via le lien en bio\n📞 07 56 97 17 92\n\n**ENTRÉE LIBRE. RÉVEILLON À LA CARTE.**\n\n📍 Flan’ Ruin Pub — 12 rue du Griffon, Lyon 1er\n\n#FlanLyon #ReveillonLyon #NouvelAnLyon #NYE2027 #LyonByNight #SortirALyon #Lyon1",
+  "resume_brut": "Le Flan' fête le réveillon de la Saint-Sylvestre dès 20h, avec bar et restauration (carte habituelle ou buffet spécial réveillon à 34 € par personne, dès 4 personnes et sur réservation). À partir de 23h, DJ set open format de Malko Ross jusqu'à 5h du matin, avec surprises et goodies toute la soirée. Entrée libre, sans réservation obligatoire pour faire la fête."
+ },
+ {
   "uid": "ig-18135523538486870",
   "titre": "New Year's Party",
   "categorie": "bar",

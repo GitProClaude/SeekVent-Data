@@ -1,6 +1,4 @@
 {
- "quand": "2026-12-23T17:15:14.911Z",
- "erreurs": [
-  "@maisondeladanse_lyon : HTTP 403 https://graph.facebook.com/v25.0/17841433752336257 {\"error\":{\"message\":\"(#4) Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"is_tr"
- ]
+ "quand": "2026-12-23T19:04:28.607Z",
+ "erreurs": []
 }

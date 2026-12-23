@@ -1,27 +1,9 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-23T18:59:08.484Z",
- "n": 125,
+ "maj": "2026-12-23T19:04:31.419Z",
+ "n": 126,
  "ev": [
-  [
-   "oa-43704764",
-   "spectacle",
-   "La Relève Comedy Club: Les Canuts",
-   "2026-12-23T17:00:00.000Z",
-   "2026-12-23T19:00:00.000Z",
-   "La Relève",
-   "5 rue octavio mey, 69005 Lyon",
-   45.765992,
-   4.827998,
-   "",
-   "Des artistes de La Relève testent, affinent et bousculent leurs sketchs devant le public. Séances de 4 à 6 humoristes. Déconseillé aux moins de 14 ans.",
-   "https://www.fnacspectacles.com/eventseries/la-releve-comedy-club-les-canuts-4207820/",
-   "OpenAgenda",
-   "",
-   "https://img.openagenda.com/main/1af3343ae7284d04aa09f4c05cdcc8a2.base.image.jpg",
-   "Lyon"
-  ],
   [
    "oa-20083274",
    "spectacle",
@@ -1337,6 +1319,24 @@
    "Lyon"
   ],
   [
+   "ig-18135898090806721",
+   "bar",
+   "New Year's Eve 2027 au Flan'",
+   "2026-12-31T19:00:00.000Z",
+   "2027-01-01T04:00:00.000Z",
+   "Le Flan'",
+   "12 rue du Griffon, 69001 Lyon",
+   45.76867,
+   4.83624,
+   "Entrée gratuite, buffet réveillon 34 €",
+   "Réveillon de la Saint-Sylvestre au Flan' avec bar, restauration à la carte ou buffet spécial sur réservation, DJ set open format de Malko Ross, surprises et goodies toute la soirée. Entrée libre.",
+   "https://www.instagram.com/p/DgnjTOFgPUn/",
+   "Instagram @flan_ruin_pub",
+   "open format",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18135898090806721.jpg",
+   "Lyon"
+  ],
+  [
    "oa-65759567",
    "spectacle",
    "Le Mari de ma Femme",
@@ -2252,6 +2252,24 @@
    "Instagram @larayonne_",
    "raï, musiques du maghreb, pop arabe",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18140880154799033.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18243207694317608",
+   "concert",
+   "Demented Are Go + Jay Poïson & The Bat People",
+   "2027-01-24T19:00:00.000Z",
+   "2027-01-24T22:00:00.000Z",
+   "Rock'n Eat",
+   "32 quai Arloing, 69009 Lyon",
+   45.77098,
+   4.81149,
+   "16 € en prévente, 20 € sur place",
+   "Les légendes du psychobilly Demented Are Go, avec Jay Poïson & The Bat People en première partie.",
+   "https://www.instagram.com/p/DhAx0b6tnfi/",
+   "Instagram @rockneat",
+   "psychobilly, rock",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18243207694317608.jpg",
    "Lyon"
   ]
  ]
