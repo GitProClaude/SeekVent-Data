@@ -729,5 +729,15 @@
   "lat": 45.73986,
   "lon": 4.84057,
   "actif": true
+ },
+ {
+  "nom": "Millenium",
+  "instagram": "millenium_lyon",
+  "type_lieu": "media",
+  "style": "latino, shatta, r&b",
+  "adresse": "",
+  "jours": 20,
+  "actif": true,
+  "note": "organisateur de soirées (ajout de Max 23/12) : le lieu est lu dans chaque post"
  }
 ]
