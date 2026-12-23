@@ -44,6 +44,8 @@ for (const l of lieux) {
   } catch (e) {
     const msg = String(e.message || e);
     erreurs.push(`@${u} : ${msg.slice(0, 160)}`);
+    // Codes 4, 17, 32, 613 : limite horaire de Meta. Insister ne sert à rien et prolonge le blocage, la suite au prochain passage.
+    if ([4, 17, 32, 613].includes(((e.body || {}).error || {}).code)) { console.error('Limite horaire de Meta atteinte : arrêt de la lecture, la suite au prochain passage.'); break; }
     // Seul le code 190 veut dire « jeton mort ». Un compte introuvable (code 110) est aussi une OAuthException : on passe au lieu suivant.
     if (((e.body || {}).error || {}).code === 190 || /Session has expired/i.test(msg)) { console.error('Le jeton Meta ne marche plus : à renouveler.'); break; }
   }
