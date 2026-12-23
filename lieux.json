@@ -894,5 +894,27 @@
   "lon": 4.83284,
   "jours": 20,
   "actif": true
+ },
+ {
+  "nom": "Le Flan'",
+  "instagram": "flan_ruin_pub",
+  "type_lieu": "bar",
+  "style": "bar festif, dj sets, blind test, comedy club",
+  "adresse": "12 rue du Griffon, 69001 Lyon",
+  "lat": 45.76867,
+  "lon": 4.83624,
+  "jours": 20,
+  "actif": true
+ },
+ {
+  "nom": "Brolala Saint-Paul",
+  "instagram": "brolala.saintpaul",
+  "type_lieu": "bar",
+  "style": "cocktails, bières craft",
+  "adresse": "3 place Saint-Paul, 69005 Lyon",
+  "lat": 45.76553,
+  "lon": 4.82767,
+  "jours": 20,
+  "actif": true
  }
 ]
