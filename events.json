@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-23T13:27:40.113Z",
- "n": 106,
+ "maj": "2026-12-23T13:31:52.329Z",
+ "n": 110,
  "ev": [
   [
    "ig-18194100877417515",
@@ -146,6 +146,24 @@
    "Instagram @maisonmlyon",
    "variés",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18509633533096931.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-17907489924609718",
+   "club",
+   "Roue Libre",
+   "2026-12-23T22:00:00.000Z",
+   "2026-12-24T03:00:00.000Z",
+   "Loft Club",
+   "7 rue Renan, 69007 Lyon",
+   45.74844,
+   4.84191,
+   "",
+   "Soirée Roue Libre au Loft Club avec entrée gratuite toute la nuit. Le texte annonce une soirée sans prise de tête où tout peut arriver.",
+   "https://www.instagram.com/p/DhN-tV8gios/",
+   "Instagram @loft_club_lyon_",
+   "généraliste",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17907489924609718.jpg",
    "Lyon"
   ],
   [
@@ -365,6 +383,24 @@
    "Lyon"
   ],
   [
+   "ig-18101297144153208",
+   "club",
+   "Super7 – hyht99__ x sakusahara x sibel_btn",
+   "2026-12-26T21:30:00.000Z",
+   "2026-12-27T04:00:00.000Z",
+   "Super7",
+   "40 rue Saint-Jérôme, 69007 Lyon",
+   45.74837,
+   4.84231,
+   "15 €",
+   "Soirée avec hyht99__, sakusahara et sibel_btn aux platines. Le post mentionne aussi une entrée gratuite, sans plus de précisions.",
+   "https://www.instagram.com/p/DhPyc3Dodl_/",
+   "Instagram @super7_lyon",
+   "électro, bar et club",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18101297144153208.jpg",
+   "Lyon"
+  ],
+  [
    "ig-17988422738902054",
    "club",
    "Soirée 100% lyonnaise",
@@ -488,6 +524,24 @@
    "Instagram @culturel_lyon",
    "mapping vidéo",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18078766415507944.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18101297144153208-1",
+   "club",
+   "Super7 – 2sides______ : calli.prct & lily heatz + heartikal_youths & selecta_spirit_mukantabana",
+   "2026-12-27T21:30:00.000Z",
+   "2026-12-28T04:00:00.000Z",
+   "Super7",
+   "40 rue Saint-Jérôme, 69007 Lyon",
+   45.74837,
+   4.84231,
+   "15 €",
+   "Plateau 2sides______ (calli.prct, lily heatz) et heartikal_youths avec selecta_spirit_mukantabana. Le post mentionne aussi une entrée gratuite.",
+   "https://www.instagram.com/p/DhPyc3Dodl_/",
+   "Instagram @super7_lyon",
+   "électro, bar et club",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18101297144153208.jpg",
    "Lyon"
   ],
   [
@@ -1262,6 +1316,24 @@
    "OpenAgenda",
    "",
    "https://img.openagenda.com/main/acd809706551415bbbf07de5b95729ef.base.image.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18101297144153208-2",
+   "club",
+   "Super7 – Réveillon du 31 : maggy_smiss x pedrobertho",
+   "2026-12-31T21:30:00.000Z",
+   "2027-01-01T04:00:00.000Z",
+   "Super7",
+   "40 rue Saint-Jérôme, 69007 Lyon",
+   45.74837,
+   4.84231,
+   "15 €",
+   "Réveillon au Super7 avec maggy_smiss et pedrobertho. Le post mentionne aussi une entrée gratuite, sans plus de précisions.",
+   "https://www.instagram.com/p/DhPyc3Dodl_/",
+   "Instagram @super7_lyon",
+   "électro, bar et club",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18101297144153208.jpg",
    "Lyon"
   ],
   [
