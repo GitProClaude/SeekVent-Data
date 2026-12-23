@@ -677,5 +677,15 @@
   "adresse": "",
   "actif": true,
   "note": "média (choix de Max 22/12) : le lieu est lu dans chaque post, tri strict"
+ },
+ {
+  "nom": "Ayers Rock",
+  "instagram": "ayersrocklyon",
+  "type_lieu": "bar",
+  "style": "bar australien, soirées à thème",
+  "adresse": "4 rue Désirée, 69001 Lyon",
+  "lat": 45.76843,
+  "lon": 4.8349,
+  "actif": true
  }
 ]
