@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-23T17:01:50.705Z",
- "n": 123,
+ "maj": "2026-12-23T17:08:38.375Z",
+ "n": 129,
  "ev": [
   [
    "oa-43704764",
@@ -167,6 +167,24 @@
    "Lyon"
   ],
   [
+   "ig-18149923756592209",
+   "spectacle",
+   "L'Emmerdeur",
+   "2026-12-24T18:45:00.000Z",
+   "2026-12-24T23:45:00.000Z",
+   "Le Repaire de la Comédie",
+   "2 Place des Capucins 69001 Lyon",
+   45.76871,
+   4.83234,
+   "",
+   "Ralph Milan avait un plan bien précis, mais c'était sans compter sur François Pignon. Une comédie jouée sur la scène du Repaire de la Comédie.",
+   "https://www.instagram.com/reel/DhTHZa_gUmO/",
+   "Instagram @repairedelacomedie",
+   "comédie",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18149923756592209.jpg",
+   "Lyon"
+  ],
+  [
    "ig-17992371533878766-2",
    "bar",
    "Calendrier de l'Avent Lokace",
@@ -218,6 +236,24 @@
    "Instagram @laferialyon",
    "latino, reggaeton",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17915390271306806.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18149923756592209-1",
+   "spectacle",
+   "L'Emmerdeur",
+   "2026-12-25T18:45:00.000Z",
+   "2026-12-25T23:45:00.000Z",
+   "Le Repaire de la Comédie",
+   "2 Place des Capucins 69001 Lyon",
+   45.76871,
+   4.83234,
+   "",
+   "Ralph Milan avait un plan bien précis, mais c'était sans compter sur François Pignon. Une comédie jouée sur la scène du Repaire de la Comédie.",
+   "https://www.instagram.com/reel/DhTHZa_gUmO/",
+   "Instagram @repairedelacomedie",
+   "comédie",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18149923756592209.jpg",
    "Lyon"
   ],
   [
@@ -398,6 +434,24 @@
    "OpenAgenda",
    "",
    "https://img.openagenda.com/main/adb499c98ac1480481d73a4f65082e4e.base.image.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18149923756592209-2",
+   "spectacle",
+   "L'Emmerdeur",
+   "2026-12-26T20:30:00.000Z",
+   "2026-12-27T01:30:00.000Z",
+   "Le Repaire de la Comédie",
+   "2 Place des Capucins 69001 Lyon",
+   45.76871,
+   4.83234,
+   "",
+   "Ralph Milan avait un plan bien précis, mais c'était sans compter sur François Pignon. Une comédie jouée sur la scène du Repaire de la Comédie.",
+   "https://www.instagram.com/reel/DhTHZa_gUmO/",
+   "Instagram @repairedelacomedie",
+   "comédie",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18149923756592209.jpg",
    "Lyon"
   ],
   [
@@ -1211,6 +1265,24 @@
    "Lyon"
   ],
   [
+   "ig-18124188763954559",
+   "bar",
+   "La Nuit des Flibustiers – Édition Nouvel An",
+   "2026-12-31T18:00:00.000Z",
+   "2026-12-31T23:00:00.000Z",
+   "La Taverne du Perroquet",
+   "18 rue Sainte-Catherine, 69001 Lyon",
+   45.76818,
+   4.83368,
+   "",
+   "Pour le réveillon, les flibustiers reprennent La Taverne du Perroquet avec des barmans déguisés, des cocktails spéciaux et des shooters offerts à ceux qui viennent en pirate. Musique et déguisements au programme.",
+   "https://www.instagram.com/p/DhQioGHTPLt/",
+   "Instagram @la_taverne_du_perroquet",
+   "bar à rhums, soirées à thème",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18124188763954559.jpg",
+   "Lyon"
+  ],
+  [
    "oa-21342268",
    "spectacle",
    "Yvain dans Pas Courageux - Le Boui-Boui, Lyon",
@@ -1424,6 +1496,24 @@
    "Instagram @ayersrocklyon",
    "commerciale",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18111551315527993.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18111580721353899",
+   "club",
+   "Nouvel An au Plouf",
+   "2026-12-31T21:00:00.000Z",
+   "2027-01-01T04:00:00.000Z",
+   "Le Plouf (bateau)",
+   "21 quai Victor Augagneur, 69003 Lyon",
+   45.758296,
+   4.840981,
+   "",
+   "Le Plouf fête la dernière nuit de 2026 sur son bateau, sur les quais du Rhône.",
+   "https://www.instagram.com/reel/DhTBH0uIETV/",
+   "Instagram @leplouf_lyon",
+   "club",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18111580721353899.jpg",
    "Lyon"
   ],
   [
@@ -2180,6 +2270,24 @@
    "Instagram @transbolyon",
    "punk, new wave",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18080266547773453.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-17993337221878049",
+   "spectacle",
+   "Amandine Lourdel – Renversée",
+   "2027-01-23T19:00:00.000Z",
+   "2027-01-23T22:00:00.000Z",
+   "L'Olympia",
+   "9e arrondissement, Lyon",
+   45.783852,
+   4.80956,
+   "De 29 € à 49 €",
+   "Dernière représentation du spectacle Renversée d'Amandine Lourdel à L'Olympia. Un stand-up sans filtre sur les questionnements d'une trentenaire en quête de soi, entre amour, addictions et confidences.",
+   "https://www.instagram.com/p/DhTAbnyiLjb/",
+   "Instagram @culturel_lyon",
+   "stand-up",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17993337221878049.jpg",
    "Lyon"
   ],
   [
