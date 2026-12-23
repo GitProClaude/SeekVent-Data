@@ -185,12 +185,15 @@ const liste = await agendas();
 console.log('agendas', liste.length);
 const brut = await evenements(liste);
 console.log('événements lus', brut.length, '| dont Shotgun', brut.filter(e => /\/shotgun\//.test(e?.canonicalUrl || '')).length);
-// Suivi de l'agenda Shotgun : sans nouveauté depuis plusieurs jours, la source est coupée chez OpenAgenda.
+// Suivi des grandes billetteries dans le journal du robot : combien de sorties en France et à Lyon.
 for (const [uid, slug] of NATION) {
   try {
     const v = async q => (await getJSON(`${OA}/agendas/${uid}/events?${q}&size=1`, { ...H, timeout: 20000 })) || {};
-    const [avenir, dernier] = [await v('relative[]=current&relative[]=upcoming'), await v('sort=updatedAt.desc')];
-    console.log(`source ${slug} : ${avenir.total ?? '?'} à venir en France, dernière mise à jour ${((dernier.events || [])[0] || {}).updatedAt || '?'}`);
+    const base = 'relative[]=current&relative[]=upcoming';
+    const zone = `geo[northEast][lat]=${BB[2]}&geo[northEast][lng]=${BB[3]}&geo[southWest][lat]=${BB[0]}&geo[southWest][lng]=${BB[1]}`;
+    const [france, lyon, texte] = [await v(base), await v(base + '&' + zone), await v(base + '&search=Lyon&detailed=1')];
+    const x = (texte.events || [])[0], l = x?.location || {};
+    console.log(`source ${slug} : ${france.total ?? '?'} à venir en France, ${lyon.total ?? '?'} dans la zone de Lyon, ${texte.total ?? '?'} avec le mot Lyon`, x ? `(ex. ${pick(x.title)} | ${l.city} ${l.latitude},${l.longitude} | ${x.nextTiming?.begin || x.timings?.[0]?.begin})` : '');
   } catch (e) { console.log(`source ${slug} : illisible`, String(e.message).slice(0, 120)); }
 }
 const rows = formater(brut);
