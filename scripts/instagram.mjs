@@ -21,7 +21,7 @@ const vus = readJSON('data/ig_vus.json', {});
 const erreurs = [];
 
 // ---------- 1. Lire les derniers posts ----------
-const DATE = /(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|\b(lun|mar|mer|jeu|ven|sam|dim)\.|janv|f[ée]vr|mars|avril|mai\b|juin|juil|ao[uû]t|sept|oct|nov|d[ée]c|ce soir|demain|this (fri|sat)|tonight|\b\d{1,2}[\/.]\d{1,2}\b|\b\d{1,2} ?[h:]\d{0,2}\b)/i;
+const DATE = /(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|\b(lun|mar|mer|jeu|ven|sam|dim)\.|janv|f[ée]vr|mars|avril|mai\b|juin|juil|ao[uû]t|sept|oct|nov|d[ée]c|ce soir|demain|r[ée]veillon|nouvel an|new year|\bnye\b|saint[- ]sylvestre|no[ëe]l|christmas|x-?mas|\b(le|du|au) \d{1,2}\b|this (fri|sat)|tonight|\b\d{1,2}[\/.]\d{1,2}\b|\b\d{1,2} ?[h:]\d{0,2}\b)/i;
 const limite = Date.now() - JOURS * 864e5;
 const posts = [];
 const legendes = {}; // texte de chaque post lu, pour écrire un vrai résumé (resume.mjs)
@@ -35,7 +35,7 @@ for (const l of lieux) {
       if (!m || !m.id || vus['ig-' + m.id]) continue;
       if (!(new Date(m.timestamp).getTime() > limite)) continue;
       const cap = String(m.caption || '');
-      if (cap.length > 40 && !DATE.test(cap)) { vus['ig-' + m.id] = Date.now(); continue; }
+      if (cap.length > 40 && !DATE.test(cap)) { vus['ig-' + m.id] = Date.now(); console.log(`sans date, écarté : @${u} ${m.permalink || ''}`); continue; }
       const image = m.media_type === 'VIDEO' ? (m.thumbnail_url || '') : (m.media_url || '');
       if (!image) continue;
       posts.push({ uid: 'ig-' + m.id, caption: cap.slice(0, 2000), image, lien: m.permalink || '', publie_le: m.timestamp, lieu: l });
@@ -43,7 +43,8 @@ for (const l of lieux) {
   } catch (e) {
     const msg = String(e.message || e);
     erreurs.push(`@${u} : ${msg.slice(0, 160)}`);
-    if (/OAuthException|code\":190|expired|Session has expired/i.test(msg)) { console.error('Le jeton Meta ne marche plus : à renouveler.'); break; }
+    // Seul le code 190 veut dire « jeton mort ». Un compte introuvable (code 110) est aussi une OAuthException : on passe au lieu suivant.
+    if (((e.body || {}).error || {}).code === 190 || /Session has expired/i.test(msg)) { console.error('Le jeton Meta ne marche plus : à renouveler.'); break; }
   }
   await sleep(1500);
 }

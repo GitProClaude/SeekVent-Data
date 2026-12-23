@@ -696,7 +696,8 @@
   "adresse": "45 quai Rambaud, 69002 Lyon",
   "lat": 45.73826,
   "lon": 4.815,
-  "actif": true
+  "actif": false,
+  "note": "Meta ne trouve pas ce compte (sans doute pas un compte pro), 23/12"
  },
  {
   "nom": "Super7",
