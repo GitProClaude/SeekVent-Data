@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-23T20:01:58.506Z",
- "n": 131,
+ "maj": "2026-12-23T20:05:21.941Z",
+ "n": 130,
  "ev": [
   [
    "oa-20083274",
@@ -1622,6 +1622,24 @@
    "Instagram @larayonne_",
    "électro, concerts",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18083956823740906.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-17971110569984339",
+   "club",
+   "After d'After du Nouvel An – MOE b2b AEZR",
+   "2027-01-01T21:00:00.000Z",
+   "2027-01-02T03:00:00.000Z",
+   "Techno Tank",
+   "45 rue de Gerland, 69007 Lyon",
+   45.73986,
+   4.84057,
+   "6,99 €",
+   "After d'after du Nouvel An : MOE et AEZR en B2B toute la nuit au Tank East, hard-techno, indus, schranz et hard-rave. Happy hour, 50 places gratuites avant minuit sur Shotgun.",
+   "https://www.instagram.com/p/DhTYYUelYE8/",
+   "Instagram @technotank_lyon",
+   "hard-techno, indus, hard-indus, hard-bounce, schranz, hard-rave",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17971110569984339.jpg",
    "Lyon"
   ],
   [
