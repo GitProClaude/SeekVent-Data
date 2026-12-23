@@ -188,7 +188,12 @@ for (const e of nouvelles) {
     const proche = Math.abs(new Date(r.debut).getTime() - t) <= 3600e3 || ((jourP(r.debut) === jourP(e.debut) || dateP(r.debut) === dateP(e.debut)) && motCommun(r.titre, e.titre));
     if (!proche) return false;
     const memeNom = nl && normN(r.lieu) && (normN(r.lieu).includes(nl) || nl.includes(normN(r.lieu)));
-    return memeNom || (r.lat && e.lat && km(r.lat, r.lon, e.lat, e.lon) < 0.15);
+    if (memeNom) return true;
+    if (!r.lat || !e.lat) return false;
+    const d = km(r.lat, r.lon, e.lat, e.lon);
+    // Deux lieux suivis peuvent être voisins (F&K et Barrio Club, Super7 et Loft Club) : même heure ne suffit pas, il faut la même adresse ou un mot commun dans le titre.
+    const deuxComptes = /^Instagram @/.test(r.source || '') && r.source !== e.source;
+    return deuxComptes ? d < 0.01 || (d < 0.15 && motCommun(r.titre, e.titre)) : d < 0.15;
   });
   if (doublon) continue;
   const i = ig.findIndex(r => r.uid === e.uid);
