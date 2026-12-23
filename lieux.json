@@ -816,5 +816,16 @@
   "lon": 4.80734,
   "jours": 20,
   "actif": true
+ },
+ {
+  "nom": "N Klub",
+  "instagram": "nklub_lyon",
+  "type_lieu": "club",
+  "style": "soirées étudiantes du jeudi, open format",
+  "adresse": "1 rue du Président Carnot, 69002 Lyon",
+  "lat": 45.76306,
+  "lon": 4.8379,
+  "jours": 20,
+  "actif": true
  }
 ]
