@@ -827,5 +827,16 @@
   "lon": 4.8379,
   "jours": 20,
   "actif": true
+ },
+ {
+  "nom": "Boston Café",
+  "instagram": "bostoncafelyon",
+  "type_lieu": "club",
+  "style": "pub discothèque, dj sets, soirées Erasmus",
+  "adresse": "8 place des Terreaux, 69001 Lyon",
+  "lat": 45.76775,
+  "lon": 4.8331,
+  "jours": 20,
+  "actif": true
  }
 ]
