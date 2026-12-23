@@ -861,5 +861,16 @@
   "lon": 4.83726,
   "jours": 20,
   "actif": true
+ },
+ {
+  "nom": "La Taverne du Perroquet",
+  "instagram": "la_taverne_du_perroquet",
+  "type_lieu": "bar",
+  "style": "bar à rhums, soirées à thème",
+  "adresse": "18 rue Sainte-Catherine, 69001 Lyon",
+  "lat": 45.76818,
+  "lon": 4.83368,
+  "jours": 20,
+  "actif": true
  }
 ]
