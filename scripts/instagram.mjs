@@ -180,6 +180,8 @@ const motsT = s => new Set(sansAcc(s).split(/[^a-z0-9]+/).filter(w => w.length >
 const motCommun = (a, b) => { const A = motsT(a); for (const w of motsT(b)) if (A.has(w)) return true; return false; };
 const ig = readJSON('data/ig.json', []).filter(r => new Date(r.fin).getTime() > Date.now() - 6 * 3600e3);
 const connus = readJSON('data/oa.json', []).concat(ig);
+// Bars différents installés à la même adresse (L'Abreuvoir et La Taverne du Perroquet) : `adresse_partagee` dans lieux.json.
+const partage = new Set(readJSON('lieux.json', []).filter(l => l.adresse_partagee).map(l => 'Instagram @' + l.instagram));
 let ajout = 0;
 for (const e of nouvelles) {
   const t = new Date(e.debut).getTime(), nl = normN(e.lieu);
@@ -193,7 +195,7 @@ for (const e of nouvelles) {
     const d = km(r.lat, r.lon, e.lat, e.lon);
     // Deux lieux suivis peuvent être voisins (F&K et Barrio Club, Super7 et Loft Club) : même heure ne suffit pas, il faut la même adresse ou un mot commun dans le titre.
     const deuxComptes = /^Instagram @/.test(r.source || '') && r.source !== e.source;
-    return deuxComptes ? d < 0.01 || (d < 0.15 && motCommun(r.titre, e.titre)) : d < 0.15;
+    return deuxComptes ? (d < 0.01 && !(partage.has(r.source) && partage.has(e.source))) || (d < 0.15 && motCommun(r.titre, e.titre)) : d < 0.15;
   });
   if (doublon) continue;
   const i = ig.findIndex(r => r.uid === e.uid);
