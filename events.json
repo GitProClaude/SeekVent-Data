@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-23T21:01:56.095Z",
- "n": 129,
+ "maj": "2026-12-23T22:01:52.200Z",
+ "n": 128,
  "ev": [
   [
    "ig-17992371533878766-1",
@@ -20,42 +20,6 @@
    "Instagram @lokacebar",
    "happy hour, tirage au sort",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17992371533878766.jpg",
-   "Lyon"
-  ],
-  [
-   "oa-71267865",
-   "spectacle",
-   "Les Colocs",
-   "2026-12-23T19:30:00.000Z",
-   "2026-12-23T21:30:00.000Z",
-   "Théâtre à l'Ouest",
-   "2 Avenue Simone Veil, 69150 Décines Charpieu",
-   45.76826,
-   4.979795,
-   "",
-   "Depuis 20 ans à l'affiche, comédie de café-théâtre : deux amis méridionaux montés à Paris cherchent une coloc, mais c'est un Parisien du Marais qui débarque. Quiproquos et surprises au programme.",
-   "https://www.fnacspectacles.com/artist/colocs/",
-   "OpenAgenda",
-   "",
-   "https://img.openagenda.com/main/1b1d7473610646c78460c89011de91a3.base.image.jpg",
-   "Lyon"
-  ],
-  [
-   "oa-43704764",
-   "spectacle",
-   "La Relève Comedy Club: Les Canuts",
-   "2026-12-23T19:45:00.000Z",
-   "2026-12-23T21:45:00.000Z",
-   "La Relève",
-   "5 rue octavio mey, 69005 Lyon",
-   45.765992,
-   4.827998,
-   "",
-   "Des artistes de La Relève testent, affinent et bousculent leurs sketchs devant le public. Séances de 4 à 6 humoristes. Déconseillé aux moins de 14 ans.",
-   "https://www.fnacspectacles.com/eventseries/la-releve-comedy-club-les-canuts-4207820/",
-   "OpenAgenda",
-   "",
-   "https://img.openagenda.com/main/1af3343ae7284d04aa09f4c05cdcc8a2.base.image.jpg",
    "Lyon"
   ],
   [
@@ -254,6 +218,24 @@
    "OpenAgenda",
    "",
    "",
+   "Lyon"
+  ],
+  [
+   "oa-43704764",
+   "spectacle",
+   "La Relève Comedy Club: Les Canuts",
+   "2026-12-26T17:00:00.000Z",
+   "2026-12-26T19:00:00.000Z",
+   "La Relève",
+   "5 rue octavio mey, 69005 Lyon",
+   45.765992,
+   4.827998,
+   "",
+   "Des artistes de La Relève testent, affinent et bousculent leurs sketchs devant le public. Séances de 4 à 6 humoristes. Déconseillé aux moins de 14 ans.",
+   "https://www.fnacspectacles.com/eventseries/la-releve-comedy-club-les-canuts-4207820/",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/1af3343ae7284d04aa09f4c05cdcc8a2.base.image.jpg",
    "Lyon"
   ],
   [
