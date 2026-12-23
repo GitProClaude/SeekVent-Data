@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-23T22:50:50.102Z",
- "n": 128,
+ "maj": "2026-12-23T23:05:44.196Z",
+ "n": 130,
  "ev": [
   [
    "ig-17992371533878766-1",
@@ -56,6 +56,24 @@
    "Instagram @loft_club_lyon_",
    "généraliste",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17907489924609718.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-17882472075636787",
+   "bar",
+   "Réveillon de Noël au Florian",
+   "2026-12-24T16:00:00.000Z",
+   "2026-12-24T21:00:00.000Z",
+   "Le Florian",
+   "Rue Saint-Jean, 69005 Lyon",
+   45.76325,
+   4.8285,
+   "",
+   "Le Florian ouvre ses portes pour le réveillon de Noël, dans un décor baroque très cosy avec velours rouge et lumière tamisée. L'endroit est idéal pour trinquer avant le réveillon.",
+   "https://www.instagram.com/p/DhTdG15RtN8/",
+   "Instagram @leflorian_lyon",
+   "bar à cocktails",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17882472075636787.jpg",
    "Lyon"
   ],
   [
@@ -128,6 +146,24 @@
    "Instagram @technotank_lyon",
    "techno, hard techno",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18122001274821730.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-17882472075636787-1",
+   "bar",
+   "Le Florian ouvert le jour de Noël",
+   "2026-12-25T09:00:00.000Z",
+   "2026-12-25T23:30:00.000Z",
+   "Le Florian",
+   "Rue Saint-Jean, 69005 Lyon",
+   45.76325,
+   4.8285,
+   "",
+   "Le bar Le Florian reste ouvert toute la journée de Noël, dans un décor de bar historique. L'ambiance y est chaleureuse.",
+   "https://www.instagram.com/p/DhTdG15RtN8/",
+   "Instagram @leflorian_lyon",
+   "bar à cocktails",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17882472075636787.jpg",
    "Lyon"
   ],
   [
