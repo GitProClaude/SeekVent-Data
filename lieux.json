@@ -794,5 +794,16 @@
   "lon": 4.84057,
   "jours": 20,
   "actif": true
+ },
+ {
+  "nom": "Barrio Club",
+  "instagram": "barrioclub",
+  "type_lieu": "club",
+  "style": "latino, reggaeton",
+  "adresse": "13 bis place Jules Ferry, 69006 Lyon",
+  "lat": 45.76695,
+  "lon": 4.85973,
+  "jours": 20,
+  "actif": true
  }
 ]
