@@ -185,6 +185,14 @@ const liste = await agendas();
 console.log('agendas', liste.length);
 const brut = await evenements(liste);
 console.log('événements lus', brut.length, '| dont Shotgun', brut.filter(e => /\/shotgun\//.test(e?.canonicalUrl || '')).length);
+// Suivi de l'agenda Shotgun : sans nouveauté depuis plusieurs jours, la source est coupée chez OpenAgenda.
+for (const [uid, slug] of NATION) {
+  try {
+    const v = async q => (await getJSON(`${OA}/agendas/${uid}/events?${q}&size=1`, { ...H, timeout: 20000 })) || {};
+    const [avenir, dernier] = [await v('relative[]=current&relative[]=upcoming'), await v('sort=updatedAt.desc')];
+    console.log(`source ${slug} : ${avenir.total ?? '?'} à venir en France, dernière mise à jour ${((dernier.events || [])[0] || {}).updatedAt || '?'}`);
+  } catch (e) { console.log(`source ${slug} : illisible`, String(e.message).slice(0, 120)); }
+}
 const rows = formater(brut);
 const cache = readJSON('data/geocache.json', {});
 await positions(rows, cache);
