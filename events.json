@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-23T13:31:52.329Z",
- "n": 110,
+ "maj": "2026-12-23T13:35:43.747Z",
+ "n": 111,
  "ev": [
   [
    "ig-18194100877417515",
@@ -1298,6 +1298,24 @@
    "Instagram @rockneat",
    "rock, metal",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18118463126219641.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18111551315527993",
+   "club",
+   "Une dernière avant 2027 – Réveillon",
+   "2026-12-31T21:00:00.000Z",
+   "2027-01-01T04:30:00.000Z",
+   "Ayers Rock",
+   "4 rue Désirée, 69001 Lyon",
+   45.76843,
+   4.8349,
+   "15 €",
+   "Réveillon du Nouvel An à l'Ayers Rock avec de la musique commerciale. Une coupe de champagne est offerte à tous pendant la soirée.",
+   "https://www.instagram.com/reel/Dg8DC_tw35A/",
+   "Instagram @ayersrocklyon",
+   "commerciale",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18111551315527993.jpg",
    "Lyon"
   ],
   [

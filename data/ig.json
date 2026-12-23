@@ -704,6 +704,28 @@
   "resume_brut": "Une longue nuit de réveillon au Rock'n Eat avec Sunset Giftt, de 22h à 6h, pour conclure 2026."
  },
  {
+  "uid": "ig-18111551315527993",
+  "titre": "Une dernière avant 2027 – Réveillon",
+  "categorie": "club",
+  "style": "commerciale",
+  "debut": "2026-12-31T21:00:00.000Z",
+  "fin": "2027-01-01T04:30:00.000Z",
+  "lieu": "Ayers Rock",
+  "adresse": "4 rue Désirée, 69001 Lyon",
+  "lat": 45.76843,
+  "lon": 4.8349,
+  "prix": "15 €",
+  "gratuit": false,
+  "description": "Réveillon du Nouvel An à l'Ayers Rock avec de la musique commerciale. Une coupe de champagne est offerte à tous pendant la soirée.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18111551315527993.jpg",
+  "lien": "https://www.instagram.com/reel/Dg8DC_tw35A/",
+  "source": "Instagram @ayersrocklyon",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-23T13:35:32.401Z",
+  "texte_long": "LA DER DE L’ANNÉE !\nOn t’attend pour fêter le réveillon à l’Ayers Rock !\n\nInfos 👇🏻\n🎟️ : 15€ l’entrée \n⏰ : À partir de 22h\n🍾 : Une coupe de champagne offerte à tous de 22h à 23h30\n🎶 : Commerciale \n\nT’es prêt à danser toute la nuit ?\nOn t’attend !",
+  "resume_brut": "Fête le réveillon du Nouvel An à l'Ayers Rock, avec une ambiance commerciale pour danser toute la nuit jusqu'à 5h30. Une coupe de champagne est offerte à tous de 22h à 23h30. Entrée à 15 € à partir de 22h."
+ },
+ {
   "uid": "ig-18101297144153208-2",
   "titre": "Super7 – Réveillon du 31 : maggy_smiss x pedrobertho",
   "categorie": "club",
