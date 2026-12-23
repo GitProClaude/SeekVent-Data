@@ -1,4 +1,6 @@
 {
- "quand": "2026-12-23T11:03:35.894Z",
- "erreurs": []
+ "quand": "2026-12-23T13:26:57.868Z",
+ "erreurs": [
+  "@obe.lyon : HTTP 400 https://graph.facebook.com/v25.0/17841433752336257 {\"error\":{\"message\":\"Invalid user id\",\"code\":110,\"type\":\"OAuthException\",\"error_subcode\":2207013,\"is"
+ ]
 }

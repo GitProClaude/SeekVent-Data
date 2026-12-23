@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-23T13:06:11.549Z",
- "n": 105,
+ "maj": "2026-12-23T13:27:40.113Z",
+ "n": 106,
  "ev": [
   [
    "ig-18194100877417515",
@@ -488,6 +488,24 @@
    "Instagram @culturel_lyon",
    "mapping vidéo",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18078766415507944.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18183764587381842",
+   "autre",
+   "JACKPOT – Pop-up vintage à 7 €",
+   "2026-12-28T11:00:00.000Z",
+   "2026-12-28T18:00:00.000Z",
+   "Boomrang",
+   "Lyon",
+   45.767476,
+   4.824436,
+   "Entrée gratuite, pièces à 7 €",
+   "Pop-up vintage JACKPOT de yufrip_lyon avec plus de 2 000 pièces des années 50 à 2000, réassort toute la semaine. Exposants lyonnais en fripes et vêtements upcyclés à la main. Entrée gratuite.",
+   "https://www.instagram.com/p/DhSr1eCiFpU/",
+   "Instagram @culturel_lyon",
+   "friperie vintage, upcycling",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18183764587381842.jpg",
    "Lyon"
   ],
   [
