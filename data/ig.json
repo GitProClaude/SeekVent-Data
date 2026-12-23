@@ -968,28 +968,6 @@
   "resume_brut": "Le Barrio Club fête le dernier jour de 2026 et l'arrivée de la nouvelle année en musique. Au programme : un mix de Khrys Ka, des cocktails et une ambiance de fiesta. Rendez-vous dès 23h au 13 bis place Jules Ferry, Lyon 6e."
  },
  {
-  "uid": "ig-18132725798514194",
-  "titre": "Nouvel An au Boston",
-  "categorie": "club",
-  "style": "pub discothèque, dj sets, soirées erasmus",
-  "debut": "2026-12-31T22:00:00.000Z",
-  "fin": "2027-01-01T03:00:00.000Z",
-  "lieu": "Boston Café",
-  "adresse": "8 place des Terreaux, 69001 Lyon",
-  "lat": 45.76775,
-  "lon": 4.8331,
-  "prix": "",
-  "gratuit": false,
-  "description": "Réveillon du Nouvel An au Boston Pub & Club, dans une ambiance festive.",
-  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18132725798514194.jpg",
-  "lien": "https://www.instagram.com/reel/Dg4G4XdR4yO/",
-  "source": "Instagram @bostoncafelyon",
-  "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T15:12:20.048Z",
-  "texte_long": "Le nouvel an au Boston…",
-  "resume_brut": "Le Boston Pub & Club fête le réveillon du Nouvel An le 31 décembre, place des Terreaux à Lyon. L'affiche mêle boule à facettes, résille et talons rouges pour une ambiance festive. Le programme, les artistes et les tarifs ne sont pas précisés dans le post."
- },
- {
   "uid": "ig-18107724860662474-1",
   "titre": "Grand Espace (spectacle jeunesse)",
   "categorie": "spectacle",

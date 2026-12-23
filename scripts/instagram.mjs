@@ -175,29 +175,30 @@ for (const p of aLire) {
 const normN = s => sansAcc(s).replace(/^(le|la|les|l')\s*/, '').replace(/[^a-z0-9]/g, '');
 const jourP = d => new Date(new Date(d).getTime() + 3600e3 - 6 * 3600e3).toISOString().slice(0, 10);
 const dateP = d => new Date(new Date(d).getTime() + 3600e3).toISOString().slice(0, 10);
-const VIDES = new Set(['club', 'soiree', 'soirees', 'night', 'concert', 'party', 'live', 'release', 'fete', 'avec', 'lyon', 'presente', 'edition', 'special', 'nouvel']);
+const VIDES = new Set(['club', 'soiree', 'soirees', 'night', 'concert', 'party', 'live', 'release', 'fete', 'avec', 'lyon', 'presente', 'edition', 'special', 'nouvel', 'reveillon', 'year', 'noel', 'christmas', 'decembre']);
 const motsT = s => new Set(sansAcc(s).split(/[^a-z0-9]+/).filter(w => w.length >= 4 && !VIDES.has(w)));
 const motCommun = (a, b) => { const A = motsT(a); for (const w of motsT(b)) if (A.has(w)) return true; return false; };
 const ig = readJSON('data/ig.json', []).filter(r => new Date(r.fin).getTime() > Date.now() - 6 * 3600e3);
 const connus = readJSON('data/oa.json', []).concat(ig);
 // Bars différents installés à la même adresse (L'Abreuvoir et La Taverne du Perroquet) : `adresse_partagee` dans lieux.json.
 const partage = new Set(readJSON('lieux.json', []).filter(l => l.adresse_partagee).map(l => 'Instagram @' + l.instagram));
+const NOUVEL_AN = /new year|nouvel an|reveillon|\bnye\b/; // un même compte annonce souvent son réveillon dans plusieurs posts
 let ajout = 0;
 for (const e of nouvelles) {
   const t = new Date(e.debut).getTime(), nl = normN(e.lieu);
   const doublon = connus.some(r => {
     if (r.uid === e.uid) return false;
-    const proche = Math.abs(new Date(r.debut).getTime() - t) <= 3600e3 || ((jourP(r.debut) === jourP(e.debut) || dateP(r.debut) === dateP(e.debut)) && motCommun(r.titre, e.titre));
+    const proche = Math.abs(new Date(r.debut).getTime() - t) <= 3600e3 || ((jourP(r.debut) === jourP(e.debut) || dateP(r.debut) === dateP(e.debut)) && (motCommun(r.titre, e.titre) || (r.source === e.source && NOUVEL_AN.test(sansAcc(r.titre)) && NOUVEL_AN.test(sansAcc(e.titre)))));
     if (!proche) return false;
     const memeNom = nl && normN(r.lieu) && (normN(r.lieu).includes(nl) || nl.includes(normN(r.lieu)));
     if (memeNom) return true;
     if (!r.lat || !e.lat) return false;
     const d = km(r.lat, r.lon, e.lat, e.lon);
-    // Deux lieux suivis peuvent être voisins (F&K et Barrio Club, Super7 et Loft Club) : même heure ne suffit pas, il faut la même adresse ou un mot commun dans le titre.
+    // Deux lieux suivis peuvent être voisins (F&K et Barrio Club, Super7 et Loft Club) : même heure ne suffit pas, il faut la même adresse ou un mot commun dans le titre. Pareil face à OpenAgenda (La Taverne du Perroquet et Le Complexe).
     const deuxComptes = /^Instagram @/.test(r.source || '') && r.source !== e.source;
-    return deuxComptes ? (d < 0.01 && !(partage.has(r.source) && partage.has(e.source))) || (d < 0.15 && motCommun(r.titre, e.titre)) : d < 0.15;
+    return deuxComptes ? (d < 0.01 && !(partage.has(r.source) && partage.has(e.source))) || (d < 0.15 && motCommun(r.titre, e.titre)) : d < 0.03 || (d < 0.15 && motCommun(r.titre, e.titre));
   });
-  if (doublon) continue;
+  if (doublon) { console.log('  doublon, écarté :', e.titre, '@', e.lieu, e.debut); continue; }
   const i = ig.findIndex(r => r.uid === e.uid);
   if (i >= 0) ig[i] = e; else { ig.push(e); ajout++; }
   connus.push(e);
