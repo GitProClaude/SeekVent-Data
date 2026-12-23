@@ -1,27 +1,9 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-23T15:14:24.775Z",
- "n": 124,
+ "maj": "2026-12-23T16:01:52.038Z",
+ "n": 123,
  "ev": [
-  [
-   "ig-18194100877417515",
-   "concert",
-   "Concert spécial Noël – Jane Cockell Trio (15h00)",
-   "2026-12-23T14:00:00.000Z",
-   "2026-12-23T15:30:00.000Z",
-   "Hot Club de Lyon",
-   "26 rue Lanterne, 69001 Lyon",
-   45.765641,
-   4.831986,
-   "10 € (5 € enfant -12 ans)",
-   "Concert de jazz de Noël avec le Jane Cockell Trio, accompagné de Jean-Louis Almosnino à la guitare et Héliodore Perrot à la contrebasse, pour petits et grands. Standards, compositions et chansons du monde.",
-   "https://www.instagram.com/p/DhP5PtTFqhp/",
-   "Instagram @hotclubdelyon",
-   "jazz, soul, pop",
-   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18194100877417515.jpg",
-   "Lyon"
-  ],
   [
    "oa-43704764",
    "spectacle",
