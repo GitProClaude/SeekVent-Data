@@ -22,6 +22,11 @@ jobs:
         env:
           OPENAGENDA_KEY: ${{ secrets.OPENAGENDA_KEY }}
         run: node scripts/openagenda.mjs
+      - run: npm install --no-audit --no-fund
+      - name: Résumés courts (Claude Haiku)
+        env:
+          ANTHROPIC_KEY: ${{ secrets.ANTHROPIC_KEY }}
+        run: node scripts/resume.mjs
       - name: Fabriquer events.json
         run: node scripts/build.mjs
       - name: Enregistrer
