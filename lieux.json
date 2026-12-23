@@ -931,5 +931,49 @@
   "jours": 20,
   "adresse_partagee": true,
   "actif": true
+ },
+ {
+  "nom": "Disco Glitz",
+  "instagram": "discoglitz.events",
+  "type_lieu": "media",
+  "style": "disco",
+  "adresse": "",
+  "jours": 20,
+  "actif": true,
+  "note": "organisateur du réveillon de La Boum chez Tintin"
+ },
+ {
+  "nom": "MAD",
+  "instagram": "mad.lyon_",
+  "type_lieu": "media",
+  "style": "afro, dj sets",
+  "adresse": "",
+  "jours": 20,
+  "actif": true,
+  "note": "organisateur de soirées à La Boum chez Tintin"
+ },
+ {
+  "nom": "Poissonchat",
+  "instagram": "miamiabypoissonchat",
+  "type_lieu": "club",
+  "style": "dj sets",
+  "adresse": "55 ter avenue René Cassin, 69009 Lyon",
+  "lat": 45.76852,
+  "lon": 4.80734,
+  "jours": 45,
+  "actif": true,
+  "note": "compte des soirées du Poissonchat"
+ },
+ {
+  "nom": "Poissonchat",
+  "instagram": "thmbypoissonchat",
+  "type_lieu": "club",
+  "style": "house",
+  "adresse": "55 ter avenue René Cassin, 69009 Lyon",
+  "lat": 45.76852,
+  "lon": 4.80734,
+  "jours": 20,
+  "actif": true,
+  "note": "compte des soirées du Poissonchat"
  }
 ]
