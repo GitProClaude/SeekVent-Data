@@ -109,7 +109,9 @@ function formater(events) {
     const desc = String(pick(e.description));
     // Demande de Max (22/12) : texte complet dans la fiche (« Lire plus ») : on prend la description longue si elle existe.
     const longue = String(pick(e.longDescription) || '').replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/<[^>]+>/g, ' ').replace(/[*_#>`]+/g, '').replace(/[ \t]+/g, ' ').replace(/\n{3,}/g, '\n\n').trim();
-    const texte = longue.length > desc.length ? longue : desc;
+    // 23/12 : Max trouve le texte complet trop long : on garde au plus ~450 caractères, coupés à la fin d'une phrase.
+    const court = t => { t = t.replace(/\s*\n+\s*/g, ' ').trim(); if (t.length <= 450) return t; const c = t.slice(0, 450); const f = Math.max(c.lastIndexOf('. '), c.lastIndexOf('! '), c.lastIndexOf('? ')); return f > 180 ? c.slice(0, f + 1) : c.slice(0, c.lastIndexOf(' ')) + '…'; };
+    const texte = court(longue.length > desc.length ? longue : desc);
     if (CULTE.test(sansAcc(titre)) || /\b(liturgies?|messe suivie)\b/.test(sansAcc(desc.slice(0, 120)))) continue;
     const kw = Object.values(e.keywords || {}).flat().join(' ');
     if (ENFANTS.test(titre + ' ' + desc + ' ' + kw) && !ADULTE.test(titre)) continue;
@@ -133,7 +135,7 @@ function formater(events) {
       debut: t.b.toISOString(), fin: t.f.toISOString(),
       lieu: loc.name || '', adresse: [loc.address, loc.city].filter(Boolean).join(', '),
       lat, lon, prix: cond.slice(0, 120) || (gratuit ? 'Gratuit' : ''), gratuit,
-      description: ((complet && !/complet/i.test(desc.slice(0, 160)) ? 'COMPLET. ' : '') + texte).slice(0, 1500), image: img, lien: e.canonicalUrl || '',
+      description: ((complet && !/complet/i.test(desc.slice(0, 160)) ? 'COMPLET. ' : '') + texte).slice(0, 500), image: img, lien: e.canonicalUrl || '',
       source: /\/shotgun\//.test(e.canonicalUrl || '') ? 'Shotgun via OpenAgenda' : 'OpenAgenda', style: '', ville: VILLE, mis_a_jour: new Date().toISOString()
     };
     const k = norm(row.titre) + '|' + Math.round(t.b.getTime() / 36e5);
