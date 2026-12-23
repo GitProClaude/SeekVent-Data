@@ -739,5 +739,16 @@
   "jours": 20,
   "actif": true,
   "note": "organisateur de soirées (ajout de Max 23/12) : le lieu est lu dans chaque post"
+ },
+ {
+  "nom": "Room45",
+  "instagram": "room45_techno",
+  "type_lieu": "club",
+  "style": "techno, hard techno",
+  "adresse": "45 avenue Albert Einstein, 69100 Villeurbanne",
+  "lat": 45.78445,
+  "lon": 4.88742,
+  "jours": 20,
+  "actif": true
  }
 ]
