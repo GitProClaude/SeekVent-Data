@@ -26,6 +26,10 @@ jobs:
           ANTHROPIC_KEY: ${{ secrets.ANTHROPIC_KEY }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
         run: node scripts/instagram.mjs
+      - name: Résumés courts (Claude Haiku)
+        env:
+          ANTHROPIC_KEY: ${{ secrets.ANTHROPIC_KEY }}
+        run: node scripts/resume.mjs
       - name: Fabriquer events.json
         run: node scripts/build.mjs
       - name: Enregistrer

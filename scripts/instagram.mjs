@@ -24,12 +24,14 @@ const erreurs = [];
 const DATE = /(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|\b(lun|mar|mer|jeu|ven|sam|dim)\.|janv|f[ée]vr|mars|avril|mai\b|juin|juil|ao[uû]t|sept|oct|nov|d[ée]c|ce soir|demain|this (fri|sat)|tonight|\b\d{1,2}[\/.]\d{1,2}\b|\b\d{1,2} ?[h:]\d{0,2}\b)/i;
 const limite = Date.now() - JOURS * 864e5;
 const posts = [];
+const legendes = {}; // texte de chaque post lu, pour écrire un vrai résumé (resume.mjs)
 for (const l of lieux) {
   const u = l.instagram.replace(/^@/, '').trim();
-  const fields = `business_discovery.username(${u}){media.limit(8){id,caption,media_url,thumbnail_url,permalink,timestamp,media_type}}`;
+  const fields = `business_discovery.username(${u}){media.limit(25){id,caption,media_url,thumbnail_url,permalink,timestamp,media_type}}`;
   try {
     const r = await getJSON(`https://graph.facebook.com/v25.0/${IG_ID}?fields=${encodeURIComponent(fields)}&access_token=${encodeURIComponent(META)}`, { timeout: 20000 }, 2);
     for (const m of (((r.business_discovery || {}).media || {}).data || [])) {
+      if (m && m.id && m.caption) legendes['ig-' + m.id] = String(m.caption).slice(0, 2000);
       if (!m || !m.id || vus['ig-' + m.id]) continue;
       if (!(new Date(m.timestamp).getTime() > limite)) continue;
       const cap = String(m.caption || '');
@@ -189,6 +191,7 @@ for (const e of nouvelles) {
   if (i >= 0) ig[i] = e; else { ig.push(e); ajout++; }
   connus.push(e);
 }
+for (const e of ig) { const t = legendes[e.uid] || legendes[e.uid.replace(/-\d{1,2}$/, '')]; if (t) e.texte_long = t; }
 writeJSON('data/ig.json', ig.sort((a, b) => a.debut.localeCompare(b.debut)));
 const garde = Date.now() - 21 * 864e5;
 writeJSON('data/ig_vus.json', Object.fromEntries(Object.entries(vus).filter(([, t]) => t > garde)));
