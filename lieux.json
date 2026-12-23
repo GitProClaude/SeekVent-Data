@@ -687,5 +687,45 @@
   "lat": 45.76843,
   "lon": 4.8349,
   "actif": true
+ },
+ {
+  "nom": "Obe",
+  "instagram": "obe.lyon",
+  "type_lieu": "club",
+  "style": "house, techno",
+  "adresse": "45 quai Rambaud, 69002 Lyon",
+  "lat": 45.73826,
+  "lon": 4.815,
+  "actif": true
+ },
+ {
+  "nom": "Super7",
+  "instagram": "super7_lyon",
+  "type_lieu": "club",
+  "style": "électro, bar et club",
+  "adresse": "40 rue Saint-Jérôme, 69007 Lyon",
+  "lat": 45.74837,
+  "lon": 4.84231,
+  "actif": true
+ },
+ {
+  "nom": "Loft Club",
+  "instagram": "loft_club_lyon_",
+  "type_lieu": "club",
+  "style": "généraliste",
+  "adresse": "7 rue Renan, 69007 Lyon",
+  "lat": 45.74844,
+  "lon": 4.84191,
+  "actif": true
+ },
+ {
+  "nom": "Tank",
+  "instagram": "tank.lyon",
+  "type_lieu": "bar",
+  "style": "bières, techno",
+  "adresse": "45 rue de Gerland, 69007 Lyon",
+  "lat": 45.73986,
+  "lon": 4.84057,
+  "actif": true
  }
 ]
