@@ -750,5 +750,16 @@
   "lon": 4.88742,
   "jours": 20,
   "actif": true
+ },
+ {
+  "nom": "MacBar",
+  "instagram": "macbarlyon",
+  "type_lieu": "bar",
+  "style": "dj sets, house, électro",
+  "adresse": "81 quai Charles de Gaulle, 69006 Lyon",
+  "lat": 45.78406,
+  "lon": 4.85259,
+  "jours": 20,
+  "actif": true
  }
 ]
