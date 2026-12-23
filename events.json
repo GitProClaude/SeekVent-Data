@@ -1,27 +1,9 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-22T23:04:17.255Z",
- "n": 99,
+ "maj": "2026-12-23T00:01:59.286Z",
+ "n": 98,
  "ev": [
-  [
-   "ig-17992371533878766",
-   "bar",
-   "Calendrier de l'Avent Lokace",
-   "2026-12-22T19:00:00.000Z",
-   "2026-12-23T00:00:00.000Z",
-   "Lokace",
-   "35 Avenue Jean Jaurès 69007 Lyon",
-   45.7509,
-   4.84554,
-   "",
-   "Happy hour de 16h à 20h (pinte à 5,50 €, cocktails à 8 €) puis tirage au sort à 20h pour gagner un cadeau.",
-   "https://www.instagram.com/p/DhAnkAURVbp/",
-   "Instagram @lokacebar",
-   "happy hour, tirage au sort",
-   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17992371533878766.jpg",
-   "Lyon"
-  ],
   [
    "ig-18194100877417515",
    "concert",
