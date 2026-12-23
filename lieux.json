@@ -872,5 +872,16 @@
   "lon": 4.83368,
   "jours": 20,
   "actif": true
+ },
+ {
+  "nom": "La Boum chez Tintin",
+  "instagram": "laboumcheztintin",
+  "type_lieu": "club",
+  "style": "bar dansant, dj sets, disco, afro",
+  "adresse": "5 rue Pizay, 69001 Lyon",
+  "lat": 45.76692,
+  "lon": 4.83514,
+  "jours": 20,
+  "actif": true
  }
 ]
