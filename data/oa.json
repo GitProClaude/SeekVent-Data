@@ -1,26 +1,5 @@
 [
  {
-  "uid": "oa-43704764",
-  "titre": "La Relève Comedy Club: Les Canuts",
-  "categorie": "spectacle",
-  "debut": "2026-12-23T17:00:00.000Z",
-  "fin": "2026-12-23T19:00:00.000Z",
-  "lieu": "La Releve",
-  "adresse": "5 rue octavio mey, 69005, LYON, LYON",
-  "lat": 45.765992,
-  "lon": 4.827998,
-  "prix": "",
-  "gratuit": false,
-  "description": "Des artistes de La Relève testent, affinent et bousculent leurs sketchs devant le public. Séances de 4 à 6 humoristes. Déconseillé aux moins de 14 ans.",
-  "texte_long": "Découvrez nos artistes talentueux qui viennent tester, affiner et bousculer leurs sketchs. Sortie au chapeau pour les artistes. Arrivée 30 minutes avant le début du spectacle. Bar / food sur place (pas de restauration en salle, vous pouvez vous restaurer avant ou après le spectacle côté bar) Les séances proposent de 4 à 6 humoristes par séance. Les organisateurs se réservent le droit de placer les retardataires sur la session suivante ou de refuser toute personne n'étant pas arrivée au minimum 10 minutes avant l'heure indiquée. Déconseillé aux moins de 14 ans.",
-  "image": "https://img.openagenda.com/main/1af3343ae7284d04aa09f4c05cdcc8a2.base.image.jpg",
-  "lien": "https://www.fnacspectacles.com/eventseries/la-releve-comedy-club-les-canuts-4207820/",
-  "source": "OpenAgenda",
-  "style": "",
-  "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.103Z"
- },
- {
   "uid": "oa-20083274",
   "titre": "La Relève Comedy Club: Trouve le thème !",
   "categorie": "spectacle",
@@ -39,7 +18,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.104Z"
+  "mis_a_jour": "2026-12-23T19:05:19.931Z"
  },
  {
   "uid": "oa-54081034",
@@ -60,7 +39,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.107Z"
+  "mis_a_jour": "2026-12-23T19:05:19.932Z"
  },
  {
   "uid": "oa-71267865",
@@ -81,7 +60,28 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.108Z"
+  "mis_a_jour": "2026-12-23T19:05:19.933Z"
+ },
+ {
+  "uid": "oa-43704764",
+  "titre": "La Relève Comedy Club: Les Canuts",
+  "categorie": "spectacle",
+  "debut": "2026-12-23T19:45:00.000Z",
+  "fin": "2026-12-23T21:45:00.000Z",
+  "lieu": "La Releve",
+  "adresse": "5 rue octavio mey, 69005, LYON, LYON",
+  "lat": 45.765992,
+  "lon": 4.827998,
+  "prix": "",
+  "gratuit": false,
+  "description": "Des artistes de La Relève testent, affinent et bousculent leurs sketchs devant le public. Séances de 4 à 6 humoristes. Déconseillé aux moins de 14 ans.",
+  "texte_long": "Découvrez nos artistes talentueux qui viennent tester, affiner et bousculer leurs sketchs. Sortie au chapeau pour les artistes. Arrivée 30 minutes avant le début du spectacle. Bar / food sur place (pas de restauration en salle, vous pouvez vous restaurer avant ou après le spectacle côté bar) Les séances proposent de 4 à 6 humoristes par séance. Les organisateurs se réservent le droit de placer les retardataires sur la session suivante ou de refuser toute personne n'étant pas arrivée au minimum 10 minutes avant l'heure indiquée. Déconseillé aux moins de 14 ans.",
+  "image": "https://img.openagenda.com/main/1af3343ae7284d04aa09f4c05cdcc8a2.base.image.jpg",
+  "lien": "https://www.fnacspectacles.com/eventseries/la-releve-comedy-club-les-canuts-4207820/",
+  "source": "OpenAgenda",
+  "style": "",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-23T19:05:19.933Z"
  },
  {
   "uid": "oa-39898555",
@@ -102,7 +102,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.108Z"
+  "mis_a_jour": "2026-12-23T19:05:19.933Z"
  },
  {
   "uid": "oa-55976604",
@@ -123,7 +123,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.108Z"
+  "mis_a_jour": "2026-12-23T19:05:19.933Z"
  },
  {
   "uid": "oa-2788614",
@@ -144,7 +144,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.109Z"
+  "mis_a_jour": "2026-12-23T19:05:19.933Z"
  },
  {
   "uid": "oa-52224968",
@@ -165,7 +165,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.109Z"
+  "mis_a_jour": "2026-12-23T19:05:19.933Z"
  },
  {
   "uid": "oa-93531186",
@@ -186,7 +186,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.109Z"
+  "mis_a_jour": "2026-12-23T19:05:19.933Z"
  },
  {
   "uid": "oa-87335275",
@@ -207,7 +207,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.114Z"
+  "mis_a_jour": "2026-12-23T19:05:19.937Z"
  },
  {
   "uid": "oa-12750141",
@@ -228,7 +228,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.109Z"
+  "mis_a_jour": "2026-12-23T19:05:19.934Z"
  },
  {
   "uid": "oa-85758032",
@@ -249,7 +249,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.109Z"
+  "mis_a_jour": "2026-12-23T19:05:19.934Z"
  },
  {
   "uid": "oa-31594036",
@@ -270,7 +270,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.114Z"
+  "mis_a_jour": "2026-12-23T19:05:19.937Z"
  },
  {
   "uid": "oa-28629156",
@@ -291,7 +291,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.109Z"
+  "mis_a_jour": "2026-12-23T19:05:19.934Z"
  },
  {
   "uid": "oa-7216942",
@@ -312,7 +312,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.110Z"
+  "mis_a_jour": "2026-12-23T19:05:19.934Z"
  },
  {
   "uid": "oa-16973851",
@@ -333,7 +333,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.110Z"
+  "mis_a_jour": "2026-12-23T19:05:19.934Z"
  },
  {
   "uid": "oa-82561220",
@@ -354,7 +354,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.110Z"
+  "mis_a_jour": "2026-12-23T19:05:19.934Z"
  },
  {
   "uid": "oa-3000187",
@@ -375,7 +375,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.110Z"
+  "mis_a_jour": "2026-12-23T19:05:19.934Z"
  },
  {
   "uid": "oa-33506645",
@@ -396,7 +396,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.110Z"
+  "mis_a_jour": "2026-12-23T19:05:19.935Z"
  },
  {
   "uid": "oa-72859525",
@@ -417,7 +417,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.110Z"
+  "mis_a_jour": "2026-12-23T19:05:19.935Z"
  },
  {
   "uid": "oa-53576568",
@@ -438,7 +438,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.110Z"
+  "mis_a_jour": "2026-12-23T19:05:19.935Z"
  },
  {
   "uid": "oa-34190511",
@@ -459,7 +459,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.111Z"
+  "mis_a_jour": "2026-12-23T19:05:19.935Z"
  },
  {
   "uid": "oa-76714563",
@@ -480,7 +480,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.111Z"
+  "mis_a_jour": "2026-12-23T19:05:19.935Z"
  },
  {
   "uid": "oa-41879964",
@@ -501,7 +501,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.111Z"
+  "mis_a_jour": "2026-12-23T19:05:19.935Z"
  },
  {
   "uid": "oa-72042717",
@@ -522,7 +522,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.111Z"
+  "mis_a_jour": "2026-12-23T19:05:19.935Z"
  },
  {
   "uid": "oa-91454640",
@@ -543,7 +543,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.111Z"
+  "mis_a_jour": "2026-12-23T19:05:19.935Z"
  },
  {
   "uid": "oa-86297152",
@@ -564,7 +564,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.111Z"
+  "mis_a_jour": "2026-12-23T19:05:19.935Z"
  },
  {
   "uid": "oa-47316906",
@@ -585,7 +585,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.111Z"
+  "mis_a_jour": "2026-12-23T19:05:19.935Z"
  },
  {
   "uid": "oa-10093877",
@@ -606,7 +606,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.111Z"
+  "mis_a_jour": "2026-12-23T19:05:19.935Z"
  },
  {
   "uid": "oa-94226853",
@@ -627,7 +627,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.111Z"
+  "mis_a_jour": "2026-12-23T19:05:19.935Z"
  },
  {
   "uid": "oa-10984218",
@@ -648,7 +648,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.111Z"
+  "mis_a_jour": "2026-12-23T19:05:19.935Z"
  },
  {
   "uid": "oa-13270277",
@@ -669,7 +669,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.111Z"
+  "mis_a_jour": "2026-12-23T19:05:19.935Z"
  },
  {
   "uid": "oa-1479090",
@@ -690,7 +690,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.114Z"
+  "mis_a_jour": "2026-12-23T19:05:19.938Z"
  },
  {
   "uid": "oa-17318138",
@@ -711,7 +711,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.111Z"
+  "mis_a_jour": "2026-12-23T19:05:19.935Z"
  },
  {
   "uid": "oa-3826415",
@@ -732,7 +732,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.111Z"
+  "mis_a_jour": "2026-12-23T19:05:19.935Z"
  },
  {
   "uid": "oa-92081965",
@@ -753,7 +753,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.111Z"
+  "mis_a_jour": "2026-12-23T19:05:19.935Z"
  },
  {
   "uid": "oa-628313",
@@ -774,7 +774,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.111Z"
+  "mis_a_jour": "2026-12-23T19:05:19.935Z"
  },
  {
   "uid": "oa-51679844",
@@ -795,7 +795,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.112Z"
+  "mis_a_jour": "2026-12-23T19:05:19.935Z"
  },
  {
   "uid": "oa-22129611",
@@ -816,7 +816,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.112Z"
+  "mis_a_jour": "2026-12-23T19:05:19.936Z"
  },
  {
   "uid": "oa-42415523",
@@ -837,7 +837,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.112Z"
+  "mis_a_jour": "2026-12-23T19:05:19.936Z"
  },
  {
   "uid": "oa-70413118",
@@ -858,7 +858,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.112Z"
+  "mis_a_jour": "2026-12-23T19:05:19.936Z"
  },
  {
   "uid": "oa-44558091",
@@ -879,7 +879,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.112Z"
+  "mis_a_jour": "2026-12-23T19:05:19.936Z"
  },
  {
   "uid": "oa-15308984",
@@ -900,7 +900,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.112Z"
+  "mis_a_jour": "2026-12-23T19:05:19.936Z"
  },
  {
   "uid": "oa-79226076",
@@ -921,7 +921,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.112Z"
+  "mis_a_jour": "2026-12-23T19:05:19.936Z"
  },
  {
   "uid": "oa-21342268",
@@ -942,7 +942,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.112Z"
+  "mis_a_jour": "2026-12-23T19:05:19.936Z"
  },
  {
   "uid": "oa-77443133",
@@ -963,7 +963,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.112Z"
+  "mis_a_jour": "2026-12-23T19:05:19.936Z"
  },
  {
   "uid": "oa-65759567",
@@ -984,7 +984,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.112Z"
+  "mis_a_jour": "2026-12-23T19:05:19.936Z"
  },
  {
   "uid": "oa-99487432",
@@ -1005,7 +1005,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.112Z"
+  "mis_a_jour": "2026-12-23T19:05:19.936Z"
  },
  {
   "uid": "oa-8131626",
@@ -1026,7 +1026,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.112Z"
+  "mis_a_jour": "2026-12-23T19:05:19.936Z"
  },
  {
   "uid": "oa-35316981",
@@ -1047,7 +1047,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.113Z"
+  "mis_a_jour": "2026-12-23T19:05:19.936Z"
  },
  {
   "uid": "oa-71362235",
@@ -1068,7 +1068,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.113Z"
+  "mis_a_jour": "2026-12-23T19:05:19.936Z"
  },
  {
   "uid": "oa-72585866",
@@ -1089,7 +1089,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.113Z"
+  "mis_a_jour": "2026-12-23T19:05:19.936Z"
  },
  {
   "uid": "oa-86887629",
@@ -1110,7 +1110,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.113Z"
+  "mis_a_jour": "2026-12-23T19:05:19.936Z"
  },
  {
   "uid": "oa-46310204",
@@ -1131,7 +1131,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.113Z"
+  "mis_a_jour": "2026-12-23T19:05:19.936Z"
  },
  {
   "uid": "oa-95119010",
@@ -1152,7 +1152,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.113Z"
+  "mis_a_jour": "2026-12-23T19:05:19.936Z"
  },
  {
   "uid": "oa-8094752",
@@ -1173,7 +1173,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.113Z"
+  "mis_a_jour": "2026-12-23T19:05:19.937Z"
  },
  {
   "uid": "oa-55675767",
@@ -1194,7 +1194,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.113Z"
+  "mis_a_jour": "2026-12-23T19:05:19.937Z"
  },
  {
   "uid": "oa-85321307",
@@ -1215,7 +1215,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.115Z"
+  "mis_a_jour": "2026-12-23T19:05:19.938Z"
  },
  {
   "uid": "oa-98359919",
@@ -1236,6 +1236,48 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T18:59:05.115Z"
+  "mis_a_jour": "2026-12-23T19:05:19.938Z"
+ },
+ {
+  "uid": "oa-25665450",
+  "titre": "LA JAMALAZZ | MER. 06.01",
+  "categorie": "concert",
+  "debut": "2027-01-06T19:00:00.000Z",
+  "fin": "2027-01-06T22:00:00.000Z",
+  "lieu": "Kraspek Myzik",
+  "adresse": "20 Mnt Saint-Sébastien, 69001 Lyon, France, Lyon",
+  "lat": 45.771287,
+  "lon": 4.835777,
+  "prix": "Gratuit",
+  "gratuit": true,
+  "description": "Première édition de la jam LA JAMALAZZ organisée par Lazzman : jazz moderne, effets à la J Dilla et Terrade Martin, beaucoup d'impro, et musiciens et musiciennes bienvenus pour jouer. Entrée libre.",
+  "texte_long": "LA JAMALAZZ 🔥\nViens profiter de la toute première édition de la nouvelle jam organisée par Lazzman au Kraspek Myzik !\n\nTu aimes la liberté ? Le groove ? Le jazz ? Les effets à foison ? 🥵\nTu vas te régaler avec LA JAMALAZZ.\n\nAu programme : une jam orientée jazz moderne avec full FX à la J Dilla et Terrade Martin et surtout de l’impro. Le tout dans une ambiance festive avec des musicien•nes qui ne demandent qu’à être accompagné•e•s de TON talent.\n\nLaisse place à l’impro ! ⭐️\n\n————————————————————————————————————\n𝗜𝗡𝗙𝗢𝗦 𝗣𝗥𝗔𝗧𝗜𝗤𝗨𝗘𝗦\n\n⇨ 𝗞𝗥𝗔𝗦𝗣𝗘𝗞 𝗠𝗬𝗭𝗜𝗞\n🏘 20 Montée St-Sébastien, 69001 Lyon\n⏰ Ouverture des portes à 20:00\n🪙 Entrée libre + 2€ Adhésion à l'association Lerockepamort\n\n⇨ 𝗣𝗢𝗨𝗥 𝗩𝗘𝗡𝗜𝗥 𝗔𝗨 𝗖𝗢𝗡𝗖𝗘𝗥𝗧\n🚟 Métro A - arrêt Hôtel de Ville Louis Pradel\nMétro C - arrêt X-Paquet\n🚌 Bus S6, S12 - arrêt Table Claudienne\nC3, C4, C5, C6, C13, C14, C18 - Arrêt Hôtel de Ville Louis Pradel\n🚲 Velo'v - Place Tolozan & Quai Lassagne",
+  "image": "https://img.openagenda.com/main/29c62fd158924d75a540790d7203d36b.base.image.jpg",
+  "lien": "https://openagenda.com/shotgun/events/25665450_la-jamalazz-or-mer-0601",
+  "source": "Shotgun via OpenAgenda",
+  "style": "",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-23T19:05:19.929Z"
+ },
+ {
+  "uid": "oa-23051606",
+  "titre": "Toï-Toï le Quiz",
+  "categorie": "soiree",
+  "debut": "2027-01-06T19:00:00.000Z",
+  "fin": "2027-01-06T21:00:00.000Z",
+  "lieu": "Toï Toï Le Zinc",
+  "adresse": "17-19 rue Marcel Dutartre, 69100, Villeurbanne, Villeurbanne",
+  "lat": 45.779746,
+  "lon": 4.877212,
+  "prix": "Entrée libre (prix conseillé 5€)",
+  "gratuit": false,
+  "description": "Nouveau rendez-vous mensuel du Toï-Toï : un quiz avec plein de minis jeux, des questions absurdes ou de connaissances improbables et des quizos à gagner. Entrée libre, quiz fait sans IA.",
+  "texte_long": "Toï-Toï le Quiz c'est le nouveau rendez-vous mensuel du Toï-Toï ! Si tu es amateur.ice de questions, de culture générale ou alors pas du tout mais que tu veux rigoler et passer un bon moment c'est une soirée faite pour toi ! Au programme, plein de minis jeux où tout le monde pourra briller, des questions absurdes ou de connaissances improbables. Gagne le plus de quizos et remporte la soirée !!\n\n05 Janvier, 20h \nEntrée libre (prix conseillé 5€) \nQuiz fait sans IA",
+  "image": "https://img.openagenda.com/main/5ac9a1c2b79a4fa1b014a1b3c6ccffcb.base.image.jpg",
+  "lien": "https://openagenda.com/villeurbanne2022/events/23051606_toi-toi-le-quiz-9879129",
+  "source": "OpenAgenda",
+  "style": "",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-23T19:05:19.937Z"
  }
 ]

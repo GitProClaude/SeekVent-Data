@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-23T19:04:31.419Z",
- "n": 126,
+ "maj": "2026-12-23T19:05:28.188Z",
+ "n": 128,
  "ev": [
   [
    "oa-20083274",
@@ -92,6 +92,24 @@
    "Instagram @callelatino",
    "salsa, latino",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18205945564386085.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-43704764",
+   "spectacle",
+   "La Relève Comedy Club: Les Canuts",
+   "2026-12-23T19:45:00.000Z",
+   "2026-12-23T21:45:00.000Z",
+   "La Relève",
+   "5 rue octavio mey, 69005 Lyon",
+   45.765992,
+   4.827998,
+   "",
+   "Des artistes de La Relève testent, affinent et bousculent leurs sketchs devant le public. Séances de 4 à 6 humoristes. Déconseillé aux moins de 14 ans.",
+   "https://www.fnacspectacles.com/eventseries/la-releve-comedy-club-les-canuts-4207820/",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/1af3343ae7284d04aa09f4c05cdcc8a2.base.image.jpg",
    "Lyon"
   ],
   [
@@ -1676,6 +1694,42 @@
    "OpenAgenda",
    "",
    "https://img.openagenda.com/main/ba39a26e20da4e98be2bfe1313eee4e0.base.image.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-25665450",
+   "concert",
+   "LA JAMALAZZ | MER. 06.01",
+   "2027-01-06T19:00:00.000Z",
+   "2027-01-06T22:00:00.000Z",
+   "Kraspek Myzik",
+   "20 Mnt Saint-Sébastien, 69001 Lyon, France, Lyon",
+   45.771287,
+   4.835777,
+   "Gratuit",
+   "Première édition de la jam LA JAMALAZZ organisée par Lazzman : jazz moderne, effets à la J Dilla et Terrade Martin, beaucoup d'impro, et musiciens et musiciennes bienvenus pour jouer. Entrée libre.",
+   "https://openagenda.com/shotgun/events/25665450_la-jamalazz-or-mer-0601",
+   "Shotgun via OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/29c62fd158924d75a540790d7203d36b.base.image.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-23051606",
+   "activite",
+   "Toï-Toï le Quiz",
+   "2027-01-06T19:00:00.000Z",
+   "2027-01-06T21:00:00.000Z",
+   "Toï Toï Le Zinc",
+   "17-19 rue Marcel Dutartre, 69100 Villeurbanne",
+   45.779746,
+   4.877212,
+   "Entrée libre (prix conseillé 5€)",
+   "Nouveau rendez-vous mensuel du Toï-Toï : un quiz avec plein de minis jeux, des questions absurdes ou de connaissances improbables et des quizos à gagner. Entrée libre, quiz fait sans IA.",
+   "https://openagenda.com/villeurbanne2022/events/23051606_toi-toi-le-quiz-9879129",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/5ac9a1c2b79a4fa1b014a1b3c6ccffcb.base.image.jpg",
    "Lyon"
   ],
   [
