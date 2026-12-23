@@ -850,5 +850,16 @@
   "lon": 4.83585,
   "jours": 20,
   "actif": true
+ },
+ {
+  "nom": "Espit Chupitos",
+  "instagram": "espitchupitoslyon",
+  "type_lieu": "bar",
+  "style": "bar à shooters, bar dansant",
+  "adresse": "22 rue Joseph Serlin, 69001 Lyon",
+  "lat": 45.76765,
+  "lon": 4.83726,
+  "jours": 20,
+  "actif": true
  }
 ]
