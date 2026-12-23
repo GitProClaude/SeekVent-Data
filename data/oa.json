@@ -1,45 +1,5 @@
 [
  {
-  "uid": "oa-57820657",
-  "titre": "Embrasse ta mère",
-  "categorie": "autre",
-  "debut": "2026-12-22T19:30:00.000Z",
-  "fin": "2026-12-22T21:30:00.000Z",
-  "lieu": "Espace Gerson",
-  "adresse": "1, Place Gerson, 69005, LYON, LYON",
-  "lat": 45.766701,
-  "lon": 4.826479,
-  "prix": "",
-  "gratuit": false,
-  "description": "Présenté par l'Espace GersonAlors qu’elles prennent la route pour enterrer un membre de la famille, Nina et sa mère profitent du voyage pour déterrer quelques haches de guerre bien tranchantes.Une chose est certaine : il n’y a pas que les pneus de la voiture qui vont crever ! Yolande, c’est cette mère envahissante et limite abusive, que l’on n’aurait pas voulu avoir. Celle qui vous pompe votre énergie, qui met le doigt pile là où il ne faudrait pas. Et ce talent, Yolande l’exerce avec un malin plaisir sur sa fille un peu empotée, Nina.La mère et la fille vont devoir parcourir ensemble quelques kilomètres parsemés d’étapes, de joutes verbales et autres échanges musclés, qui finalement cachent un amour profond qu’aucune des deux n’arrive à exprimer. De déclarations en révélations, Yolande et Nina arriveront-elles à effacer leurs différends avant qu’il ne soit trop tard ?Une pièce de Karine Dubernet Avec Sophie Belvisi et Valérie Lepape-Helly Mise en scène : Delphine Delepaut",
-  "image": "https://img.openagenda.com/main/7c298563c14a4840a636443e15e225ce.base.image.jpg",
-  "lien": "https://www.fnacspectacles.com/artist/embrasse-ta-mere/",
-  "source": "OpenAgenda",
-  "style": "",
-  "ville": "Lyon",
-  "mis_a_jour": "2026-12-22T21:24:34.654Z"
- },
- {
-  "uid": "oa-27109634",
-  "titre": "Comment Draguer Après 50 Ans - Tournée",
-  "categorie": "spectacle",
-  "debut": "2026-12-22T19:30:00.000Z",
-  "fin": "2026-12-22T21:30:00.000Z",
-  "lieu": "THEATRE A L'OUEST - LYON",
-  "adresse": "2 AVENUE SIMONE VEIL, 69150, DECINES CHARPIEU, DECINES CHARPIEU",
-  "lat": 45.76826,
-  "lon": 4.979795,
-  "prix": "",
-  "gratuit": false,
-  "description": "Une comédie pleine d'autodérision sur les rendez-vous amoureux... où tout peut basculer sur un malentendu ! Ici, pas de recettes miracles ni de leçons de drague, juste des personnages attachants et des situations plus loufoques les unes que les autres.Des coachs perchés, des conseils foireux, des rencards qui dérapent... et des fous rires garantis. Parce qu'au fond, quand on lâche prise, c'est souvent là que le miracle arrive !Avec énergie et fantaisie, 2 comédiens endossent 14 rôles dans un enchaînement de situations tendres, parfois absurdes qui nous rappelle qu'en amour, rien n'est écrit.Une comédie pétillante qui célèbre l'amour, les ratés... et le plaisir de recommencer, à tout âge.Le saviez-vous ?- Séverine et Frédéric ont fait plus de 30 millions de vues sur tous les réseaux sociaux avec le sketch Révélation Magique diffusé sur France 2 dans l'émission Bel et Bien.- On a pu voir Séverine en 2026 sur France 3 dans le rôle principal de l'intrigue dans l'épisode \"En Chiens de faïence\" de la série La doc et le véto.- Frédéric a été révélé dans les années 2000 par Philippe Bouvard à la télévision. On peut le retrouver dans le film de Nicolas Bedos La Belle Epoque où il incarne le serveur Jean-Claude aux côtés de Daniel Auteuil.",
-  "image": "https://img.openagenda.com/main/7d32260371884da191f6d7b159565ddb.base.image.jpg",
-  "lien": "https://www.fnacspectacles.com/artist/severine-warneys/comment-draguer-apres-50-ans-tournee-3731575/",
-  "source": "OpenAgenda",
-  "style": "",
-  "ville": "Lyon",
-  "mis_a_jour": "2026-12-22T21:24:34.652Z"
- },
- {
   "uid": "oa-39898555",
   "titre": "Les Cadeaux du Cœur - Acte 2 Théâtre, Lyon",
   "categorie": "spectacle",
@@ -57,7 +17,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.441Z"
+  "mis_a_jour": "2026-12-23T04:01:49.459Z"
  },
  {
   "uid": "oa-52224968",
@@ -77,7 +37,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.441Z"
+  "mis_a_jour": "2026-12-23T04:01:49.460Z"
  },
  {
   "uid": "oa-55976604",
@@ -97,7 +57,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.443Z"
+  "mis_a_jour": "2026-12-23T04:01:49.461Z"
  },
  {
   "uid": "oa-93531186",
@@ -117,7 +77,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.445Z"
+  "mis_a_jour": "2026-12-23T04:01:49.462Z"
  },
  {
   "uid": "oa-43704764",
@@ -137,7 +97,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.445Z"
+  "mis_a_jour": "2026-12-23T04:01:49.462Z"
  },
  {
   "uid": "oa-20083274",
@@ -157,7 +117,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.445Z"
+  "mis_a_jour": "2026-12-23T04:01:49.462Z"
  },
  {
   "uid": "oa-54081034",
@@ -177,7 +137,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.446Z"
+  "mis_a_jour": "2026-12-23T04:01:49.463Z"
  },
  {
   "uid": "oa-71267865",
@@ -197,7 +157,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.446Z"
+  "mis_a_jour": "2026-12-23T04:01:49.464Z"
  },
  {
   "uid": "oa-2788614",
@@ -217,7 +177,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.448Z"
+  "mis_a_jour": "2026-12-23T04:01:49.464Z"
  },
  {
   "uid": "oa-87335275",
@@ -237,7 +197,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.453Z"
+  "mis_a_jour": "2026-12-23T04:01:49.468Z"
  },
  {
   "uid": "oa-12750141",
@@ -257,7 +217,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.448Z"
+  "mis_a_jour": "2026-12-23T04:01:49.464Z"
  },
  {
   "uid": "oa-85758032",
@@ -277,7 +237,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.448Z"
+  "mis_a_jour": "2026-12-23T04:01:49.465Z"
  },
  {
   "uid": "oa-31594036",
@@ -297,7 +257,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.452Z"
+  "mis_a_jour": "2026-12-23T04:01:49.468Z"
  },
  {
   "uid": "oa-28629156",
@@ -317,7 +277,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.448Z"
+  "mis_a_jour": "2026-12-23T04:01:49.465Z"
  },
  {
   "uid": "oa-7216942",
@@ -337,7 +297,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.448Z"
+  "mis_a_jour": "2026-12-23T04:01:49.465Z"
  },
  {
   "uid": "oa-16973851",
@@ -357,7 +317,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.448Z"
+  "mis_a_jour": "2026-12-23T04:01:49.465Z"
  },
  {
   "uid": "oa-82561220",
@@ -377,7 +337,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.448Z"
+  "mis_a_jour": "2026-12-23T04:01:49.465Z"
  },
  {
   "uid": "oa-3000187",
@@ -397,7 +357,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.448Z"
+  "mis_a_jour": "2026-12-23T04:01:49.465Z"
  },
  {
   "uid": "oa-33506645",
@@ -417,7 +377,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.448Z"
+  "mis_a_jour": "2026-12-23T04:01:49.465Z"
  },
  {
   "uid": "oa-72859525",
@@ -437,7 +397,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.448Z"
+  "mis_a_jour": "2026-12-23T04:01:49.465Z"
  },
  {
   "uid": "oa-53576568",
@@ -457,7 +417,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.449Z"
+  "mis_a_jour": "2026-12-23T04:01:49.465Z"
  },
  {
   "uid": "oa-34190511",
@@ -477,7 +437,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.449Z"
+  "mis_a_jour": "2026-12-23T04:01:49.465Z"
  },
  {
   "uid": "oa-76714563",
@@ -497,7 +457,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.449Z"
+  "mis_a_jour": "2026-12-23T04:01:49.465Z"
  },
  {
   "uid": "oa-41879964",
@@ -517,7 +477,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.449Z"
+  "mis_a_jour": "2026-12-23T04:01:49.465Z"
  },
  {
   "uid": "oa-72042717",
@@ -537,7 +497,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.449Z"
+  "mis_a_jour": "2026-12-23T04:01:49.465Z"
  },
  {
   "uid": "oa-91454640",
@@ -557,7 +517,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.449Z"
+  "mis_a_jour": "2026-12-23T04:01:49.465Z"
  },
  {
   "uid": "oa-86297152",
@@ -577,7 +537,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.449Z"
+  "mis_a_jour": "2026-12-23T04:01:49.465Z"
  },
  {
   "uid": "oa-47316906",
@@ -597,7 +557,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.449Z"
+  "mis_a_jour": "2026-12-23T04:01:49.465Z"
  },
  {
   "uid": "oa-10093877",
@@ -617,7 +577,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.449Z"
+  "mis_a_jour": "2026-12-23T04:01:49.466Z"
  },
  {
   "uid": "oa-94226853",
@@ -637,7 +597,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.449Z"
+  "mis_a_jour": "2026-12-23T04:01:49.466Z"
  },
  {
   "uid": "oa-10984218",
@@ -657,7 +617,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.449Z"
+  "mis_a_jour": "2026-12-23T04:01:49.466Z"
  },
  {
   "uid": "oa-13270277",
@@ -677,7 +637,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.449Z"
+  "mis_a_jour": "2026-12-23T04:01:49.466Z"
  },
  {
   "uid": "oa-1479090",
@@ -697,7 +657,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.453Z"
+  "mis_a_jour": "2026-12-23T04:01:49.469Z"
  },
  {
   "uid": "oa-17318138",
@@ -717,7 +677,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.450Z"
+  "mis_a_jour": "2026-12-23T04:01:49.466Z"
  },
  {
   "uid": "oa-3826415",
@@ -737,7 +697,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.450Z"
+  "mis_a_jour": "2026-12-23T04:01:49.466Z"
  },
  {
   "uid": "oa-92081965",
@@ -757,7 +717,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.450Z"
+  "mis_a_jour": "2026-12-23T04:01:49.466Z"
  },
  {
   "uid": "oa-628313",
@@ -777,7 +737,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.450Z"
+  "mis_a_jour": "2026-12-23T04:01:49.466Z"
  },
  {
   "uid": "oa-51679844",
@@ -797,7 +757,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.450Z"
+  "mis_a_jour": "2026-12-23T04:01:49.466Z"
  },
  {
   "uid": "oa-22129611",
@@ -817,7 +777,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.450Z"
+  "mis_a_jour": "2026-12-23T04:01:49.466Z"
  },
  {
   "uid": "oa-42415523",
@@ -837,7 +797,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.450Z"
+  "mis_a_jour": "2026-12-23T04:01:49.466Z"
  },
  {
   "uid": "oa-70413118",
@@ -857,7 +817,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.450Z"
+  "mis_a_jour": "2026-12-23T04:01:49.466Z"
  },
  {
   "uid": "oa-44558091",
@@ -877,7 +837,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.450Z"
+  "mis_a_jour": "2026-12-23T04:01:49.466Z"
  },
  {
   "uid": "oa-15308984",
@@ -897,7 +857,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.450Z"
+  "mis_a_jour": "2026-12-23T04:01:49.466Z"
  },
  {
   "uid": "oa-79226076",
@@ -917,7 +877,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.450Z"
+  "mis_a_jour": "2026-12-23T04:01:49.467Z"
  },
  {
   "uid": "oa-21342268",
@@ -937,7 +897,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.451Z"
+  "mis_a_jour": "2026-12-23T04:01:49.467Z"
  },
  {
   "uid": "oa-77443133",
@@ -957,7 +917,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.451Z"
+  "mis_a_jour": "2026-12-23T04:01:49.467Z"
  },
  {
   "uid": "oa-65759567",
@@ -977,7 +937,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.451Z"
+  "mis_a_jour": "2026-12-23T04:01:49.467Z"
  },
  {
   "uid": "oa-99487432",
@@ -997,7 +957,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.451Z"
+  "mis_a_jour": "2026-12-23T04:01:49.467Z"
  },
  {
   "uid": "oa-8131626",
@@ -1017,7 +977,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.451Z"
+  "mis_a_jour": "2026-12-23T04:01:49.467Z"
  },
  {
   "uid": "oa-35316981",
@@ -1037,7 +997,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.451Z"
+  "mis_a_jour": "2026-12-23T04:01:49.467Z"
  },
  {
   "uid": "oa-71362235",
@@ -1057,7 +1017,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.451Z"
+  "mis_a_jour": "2026-12-23T04:01:49.467Z"
  },
  {
   "uid": "oa-72585866",
@@ -1077,7 +1037,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.451Z"
+  "mis_a_jour": "2026-12-23T04:01:49.467Z"
  },
  {
   "uid": "oa-86887629",
@@ -1097,7 +1057,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.451Z"
+  "mis_a_jour": "2026-12-23T04:01:49.467Z"
  },
  {
   "uid": "oa-46310204",
@@ -1117,7 +1077,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.451Z"
+  "mis_a_jour": "2026-12-23T04:01:49.467Z"
  },
  {
   "uid": "oa-95119010",
@@ -1137,7 +1097,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.451Z"
+  "mis_a_jour": "2026-12-23T04:01:49.467Z"
  },
  {
   "uid": "oa-8094752",
@@ -1157,7 +1117,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.452Z"
+  "mis_a_jour": "2026-12-23T04:01:49.468Z"
  },
  {
   "uid": "oa-55675767",
@@ -1177,7 +1137,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.452Z"
+  "mis_a_jour": "2026-12-23T04:01:49.468Z"
  },
  {
   "uid": "oa-85321307",
@@ -1197,7 +1157,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.453Z"
+  "mis_a_jour": "2026-12-23T04:01:49.469Z"
  },
  {
   "uid": "oa-98359919",
@@ -1217,6 +1177,6 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T03:01:51.453Z"
+  "mis_a_jour": "2026-12-23T04:01:49.469Z"
  }
 ]
