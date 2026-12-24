@@ -190,11 +190,14 @@ const connus = readJSON('data/oa.json', []).concat(ig);
 // Bars différents installés à la même adresse (L'Abreuvoir et La Taverne du Perroquet) : `adresse_partagee` dans lieux.json.
 const partage = new Set(readJSON('lieux.json', []).filter(l => l.adresse_partagee).map(l => 'Instagram @' + l.instagram));
 const NOUVEL_AN = /new year|nouvel an|reveillon|\bnye\b/; // un même compte annonce souvent son réveillon dans plusieurs posts
+const postDe = u => u.replace(/^(ig-\d+)-\d{1,2}$/, '$1');
 let ajout = 0;
 for (const e of nouvelles) {
   const t = new Date(e.debut).getTime(), nl = normN(e.lieu);
   const doublon = connus.some(r => {
     if (r.uid === e.uid) return false;
+    // Un même post peut annoncer un dîner puis une soirée (Poissonchat le 31) : à plus de 2 h d'écart, ce sont deux sorties.
+    if (postDe(r.uid) === postDe(e.uid) && Math.abs(new Date(r.debut).getTime() - t) > 2 * 3600e3) return false;
     const proche = Math.abs(new Date(r.debut).getTime() - t) <= 3600e3 || ((jourP(r.debut) === jourP(e.debut) || dateP(r.debut) === dateP(e.debut)) && (motCommun(r.titre, e.titre) || (r.source === e.source && NOUVEL_AN.test(sansAcc(r.titre)) && NOUVEL_AN.test(sansAcc(e.titre)))));
     if (!proche) return false;
     const memeNom = nl && normN(r.lieu) && (normN(r.lieu).includes(nl) || nl.includes(normN(r.lieu)));
