@@ -550,6 +550,28 @@
   "resume_brut": "La façade de la basilique s'illumine avec la version intégrale de 12 minutes du spectacle des Allumeurs de Rêves. Animations 3D, effets spéciaux et univers musicaux célèbrent l'audace des bâtisseurs, des Lyonnais et des artistes."
  },
  {
+  "uid": "ig-18141877405628753",
+  "titre": "Icare & Friends",
+  "categorie": "bar",
+  "style": "trance, bounce, hard house",
+  "debut": "2026-12-28T18:00:00.000Z",
+  "fin": "2026-12-29T00:00:00.000Z",
+  "lieu": "MacBar",
+  "adresse": "81 quai Charles de Gaulle, 69006 Lyon",
+  "lat": 45.78406,
+  "lon": 4.85259,
+  "prix": "Prix libre",
+  "gratuit": false,
+  "description": "Icare, de retour de sa tournée en Amérique du Sud, réunit ses friends derrière les platines pour une soirée trance, bounce et hard house, dans l'ambiance du Nouvel An en avance.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18141877405628753.jpg",
+  "lien": "https://www.instagram.com/p/DhVINE3Kkpy/",
+  "source": "Instagram @macbarlyon",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-24T14:05:47.050Z",
+  "texte_long": "ICARE & FRIENDS 🪩\n\nLes festivités de fin d’année se poursuivent au Macbar avec une programmation spéciale !\n\nLe 28 décembre, on invite Icare, tout juste de retour de sa tournée en Amérique du Sud, qui réunira ses friends derrière les platines pour une soirée entre trance, bounce et hard house 🔊\n\nDe quoi se mettre dans l’ambiance du Nouvel An quelques jours avant l’heure !\n\nOn se retrouve sur le dancefloor ❤️‍🔥\n\n░░░░░░ INFOS PRATIQUES ░░░░░░\n📍 Macbar | 81 quai Charles de Gaulle, 69006 Lyon\n📅 28.12\n🕦 19h00 — 01h00\n🎫 Prix libre — sur place",
+  "resume_brut": "Icare, tout juste revenu de sa tournée en Amérique du Sud, réunit ses friends derrière les platines au Macbar. Au programme : une soirée entre trance, bounce et hard house pour se mettre dans l'ambiance du Nouvel An avant l'heure. Entrée à prix libre, sur place."
+ },
+ {
   "uid": "ig-18078766415507944-3",
   "titre": "Région des Lumières à Fourvière",
   "categorie": "spectacle",

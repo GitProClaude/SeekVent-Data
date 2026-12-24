@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-24T14:01:49.219Z",
- "n": 132,
+ "maj": "2026-12-24T14:05:52.629Z",
+ "n": 133,
  "ev": [
   [
    "ig-17882472075636787",
@@ -632,6 +632,24 @@
    "OpenAgenda",
    "",
    "https://img.openagenda.com/main/73eda1537e12446790713088c71c848d.base.image.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18141877405628753",
+   "bar",
+   "Icare & Friends",
+   "2026-12-28T18:00:00.000Z",
+   "2026-12-29T00:00:00.000Z",
+   "MacBar",
+   "81 quai Charles de Gaulle, 69006 Lyon",
+   45.78406,
+   4.85259,
+   "Prix libre",
+   "Icare, de retour de sa tournée en Amérique du Sud, réunit ses friends derrière les platines pour une soirée trance, bounce et hard house, dans l'ambiance du Nouvel An en avance.",
+   "https://www.instagram.com/p/DhVINE3Kkpy/",
+   "Instagram @macbarlyon",
+   "trance, bounce, hard house",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18141877405628753.jpg",
    "Lyon"
   ],
   [
