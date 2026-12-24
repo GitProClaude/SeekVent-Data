@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-24T17:05:39.714Z",
- "n": 133,
+ "maj": "2026-12-24T18:01:53.398Z",
+ "n": 134,
  "ev": [
   [
    "ig-17882472075636787",
@@ -1820,6 +1820,24 @@
    "OpenAgenda",
    "",
    "https://img.openagenda.com/main/eccb16e41af643a0b3e8f7f54660e39c.base.image.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-69015176",
+   "club",
+   "Acid Arab live @ Transbordeur",
+   "2027-01-07T18:00:00.000Z",
+   "2027-01-07T22:00:00.000Z",
+   "Transbordeur",
+   "3 Boulevard de Stalingrad, 69100 Villeurbanne, France, Villeurbanne",
+   45.783843,
+   4.860246,
+   "À partir de 30.59 €",
+   "Le collectif électronique français Acid Arab présente en live son nouvel album Resonance, au Transbordeur.",
+   "https://openagenda.com/shotgun/events/69015176_acid-arab-live-transbordeur",
+   "Shotgun via OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/2aff6b955b4841ca88b2e3376c0ab1b0.base.image.jpg",
    "Lyon"
   ],
   [
