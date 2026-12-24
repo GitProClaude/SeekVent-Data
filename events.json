@@ -1,27 +1,9 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-23T23:06:40.977Z",
- "n": 128,
+ "maj": "2026-12-24T00:02:02.778Z",
+ "n": 129,
  "ev": [
-  [
-   "ig-17992371533878766-1",
-   "bar",
-   "Calendrier de l'Avent Lokace",
-   "2026-12-23T19:00:00.000Z",
-   "2026-12-24T00:00:00.000Z",
-   "Lokace",
-   "35 Avenue Jean Jaurès 69007 Lyon",
-   45.7509,
-   4.84554,
-   "",
-   "Happy hour de Noël au comptoir de Lokace avec bières pression, cocktails Spritz, Gin Tonic et Mule, et mocktails. Un tirage au sort chaque soir pour gagner un cadeau du calendrier de l'Avent.",
-   "https://www.instagram.com/p/DhAnkAURVbp/",
-   "Instagram @lokacebar",
-   "happy hour, tirage au sort",
-   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17992371533878766.jpg",
-   "Lyon"
-  ],
   [
    "ig-18509633533096931",
    "club",
