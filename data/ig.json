@@ -22,28 +22,6 @@
   "resume_brut": "Happy hour de 16h à 20h (pinte à 5,50 €, cocktails à 8 €) puis tirage au sort à 20h pour gagner un cadeau."
  },
  {
-  "uid": "ig-18205945564386085",
-  "titre": "Salsa Night – Cours initiation débutant",
-  "categorie": "soiree",
-  "style": "salsa, latino",
-  "debut": "2026-12-23T19:30:00.000Z",
-  "fin": "2026-12-23T20:30:00.000Z",
-  "lieu": "Calle Latino",
-  "adresse": "3 cours de Verdun Gensoul, 69002 Lyon",
-  "lat": 45.7509,
-  "lon": 4.82456,
-  "prix": "10 € + une boisson offerte au choix",
-  "gratuit": false,
-  "description": "Cours d'initiation à la salsa pour débutants avec Nathanael et Monika à la Calle Latino, dans une ambiance conviviale. Une boisson offerte est comprise.",
-  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18205945564386085.jpg",
-  "lien": "https://www.instagram.com/p/Dg8gAb9IEk2/",
-  "source": "Instagram @callelatino",
-  "ville": "Lyon",
-  "mis_a_jour": "2026-12-21T11:44:49.168Z",
-  "texte_long": "🚨 NOUVEAUTÉ À LA CALLE LATINO ! 🔥\nLa salsa arrive avec Nathanael & Monika ! 💃\n\nUn nouveau cours pour apprendre, danser et partager un moment latino dans une ambiance conviviale.\nCours initiation Débutant.\n\n📅 Mercredi 23 décembre\n⏰ 20h30 – 21h30\n🎟️ 10 € + une boisson offerte au choix\n\n📍 3 Cours de Verdun Gensoul - Calle Latino – Lyon 2\n\n on vous attend ! ❤️‍🔥\n1 mercredi sur 2.",
-  "resume_brut": "Un cours d'initiation à la salsa pour débutants avec Nathanael et Monika, dans une ambiance conviviale à la Calle Latino, boisson offerte comprise."
- },
- {
   "uid": "ig-18509633533096931",
   "titre": "International Social Club",
   "categorie": "club",
