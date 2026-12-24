@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-24T02:01:47.853Z",
- "n": 129,
+ "maj": "2026-12-24T02:06:26.423Z",
+ "n": 132,
  "ev": [
   [
    "ig-18509633533096931",
@@ -1211,6 +1211,24 @@
    "Lyon"
   ],
   [
+   "ig-18138010078680204",
+   "club",
+   "New Year by MiaMia – Dinner Experience",
+   "2026-12-31T18:30:00.000Z",
+   "2026-12-31T21:30:00.000Z",
+   "Poissonchat",
+   "55 ter avenue René Cassin, 69009 Lyon",
+   45.76852,
+   4.80734,
+   "",
+   "Dîner du réveillon au Poissonchat, avec dress code chic, suivi d'une soirée clubbing. Réservation uniquement par téléphone pour le repas et le clubbing.",
+   "https://www.instagram.com/p/DgGC1K3EuqT/",
+   "Instagram @miamiabypoissonchat",
+   "dîner",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18138010078680204.jpg",
+   "Lyon"
+  ],
+  [
    "oa-21342268",
    "spectacle",
    "Yvain dans Pas Courageux - Le Boui-Boui, Lyon",
@@ -1460,6 +1478,42 @@
    "Instagram @leplouf_lyon",
    "club",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18111580721353899.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18006488277033340",
+   "bar",
+   "New Year Party 2027",
+   "2026-12-31T21:00:00.000Z",
+   "2027-01-01T03:00:00.000Z",
+   "Espit Chupitos",
+   "22 rue Joseph Serlin, 69001 Lyon",
+   45.76765,
+   4.83726,
+   "",
+   "Passage à la nouvelle année avec un DJ set à l'Espit Chupitos. Entrée gratuite.",
+   "https://www.instagram.com/p/DhTYWzJh3Rn/",
+   "Instagram @espitchupitoslyon",
+   "bar à shooters, bar dansant",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18006488277033340.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18029675975718607",
+   "club",
+   "Disco Glitz × La Boum – New Year's Eve",
+   "2026-12-31T21:00:00.000Z",
+   "2027-01-01T04:00:00.000Z",
+   "La Boum",
+   "5 rue Pizay, 69001 Lyon",
+   45.766922,
+   4.835145,
+   "Entrée gratuite, bouteilles classiques à 69 € avant minuit",
+   "Réveillon à La Boum avec Disco Glitz : disco international, variété française et dancefloor, avec le DJ set de naxho.loco. Entrée gratuite et bouteilles classiques proposées.",
+   "https://www.instagram.com/reel/DhQs8wQxFRu/",
+   "Instagram @discoglitz.events",
+   "disco international, variété française, french edits & remixes",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18029675975718607.jpg",
    "Lyon"
   ],
   [
