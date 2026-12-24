@@ -1,7 +1,7 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-24T19:01:55.365Z",
+ "maj": "2026-12-24T20:04:41.749Z",
  "n": 134,
  "ev": [
   [
@@ -20,24 +20,6 @@
    "Instagram @leflorian_lyon",
    "bar à cocktails",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17882472075636787.jpg",
-   "Lyon"
-  ],
-  [
-   "oa-2788614",
-   "spectacle",
-   "Le Divan",
-   "2026-12-24T18:00:00.000Z",
-   "2026-12-24T20:00:00.000Z",
-   "Acte 2 Théâtre",
-   "32, quai Arloing, 69009 Lyon",
-   45.77106,
-   4.811561,
-   "",
-   "Clara, dont le mari Marc la trompe avec la femme fatale Élyse, pousse la porte du cabinet du docteur Rachid Belkacem, psy réputé pour remettre les âmes cabossées sur pied.",
-   "https://www.fnacspectacles.com/artist/le-divan/",
-   "OpenAgenda",
-   "",
-   "https://img.openagenda.com/main/349ba229b61a4215a4ba6039f837fc9b.base.image.jpg",
    "Lyon"
   ],
   [
@@ -596,6 +578,24 @@
    "Instagram @super7_lyon",
    "électro, bar et club",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18101297144153208.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18215121316320173",
+   "club",
+   "THM x La Nuit Dorée",
+   "2026-12-27T22:00:00.000Z",
+   "2026-12-28T03:00:00.000Z",
+   "Poissonchat",
+   "55 ter avenue René Cassin, 69009 Lyon",
+   45.76852,
+   4.80734,
+   "",
+   "THM et La Nuit Dorée reviennent au Poissonchat pour un nouveau chapitre dédié à la House Music, après une précédente édition qui a réuni plus de 300 personnes de plusieurs générations.",
+   "https://www.instagram.com/reel/DhV2ao-h-0G/",
+   "Instagram @thmbypoissonchat",
+   "house",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18215121316320173.jpg",
    "Lyon"
   ],
   [

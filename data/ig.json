@@ -506,6 +506,28 @@
   "resume_brut": "Soirée 2sides du dimanche 27 décembre avec calli.prct, lily heatz, heartikal_youths et selecta_spirit_mukantabana. Ouverture des portes à 22h30, dernières entrées à 01h45. Billetterie sur place uniquement."
  },
  {
+  "uid": "ig-18215121316320173",
+  "titre": "THM x La Nuit Dorée",
+  "categorie": "club",
+  "style": "house",
+  "debut": "2026-12-27T22:00:00.000Z",
+  "fin": "2026-12-28T03:00:00.000Z",
+  "lieu": "Poissonchat",
+  "adresse": "55 ter avenue René Cassin, 69009 Lyon",
+  "lat": 45.76852,
+  "lon": 4.80734,
+  "prix": "",
+  "gratuit": false,
+  "description": "THM et La Nuit Dorée reviennent au Poissonchat pour un nouveau chapitre dédié à la House Music, après une précédente édition qui a réuni plus de 300 personnes de plusieurs générations.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18215121316320173.jpg",
+  "lien": "https://www.instagram.com/reel/DhV2ao-h-0G/",
+  "source": "Instagram @thmbypoissonchat",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-24T20:04:38.222Z",
+  "texte_long": "LA NUIT DORÉE — THROUGH OUR EYES.\n\nPlus de 300 personnes, plusieurs générations, une même passion : la House Music.\n\nDu dîner au dancefloor, une énergie collective qui nous a accompagnés jusqu’à 2h du matin.\n\nNous avons vécu cette expérience de l’intérieur et souhaitions la partager avec notre communauté.\n\nCe dimanche 27 décembre, écrivons ensemble le prochain chapitre au Poissonchat.\n\nTHM x La Nuit Dorée.\n\nOne music. One community.\n\n#THM #HouseCommunity #LaNuitDorée #HouseMusic #lyon",
+  "resume_brut": "THM et La Nuit Dorée reviennent au Poissonchat pour un nouveau chapitre dédié à la House Music. La précédente édition a réuni plus de 300 personnes de plusieurs générations, du dîner au dancefloor, jusqu'à 2h du matin. Une soirée placée sous le signe de la communauté : One music. One community."
+ },
+ {
   "uid": "ig-18183764587381842",
   "titre": "JACKPOT – Pop-up vintage à 7 €",
   "categorie": "autre",
