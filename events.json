@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-24T10:25:03.670Z",
- "n": 130,
+ "maj": "2026-12-24T11:05:06.887Z",
+ "n": 132,
  "ev": [
   [
    "ig-17882472075636787",
@@ -383,6 +383,24 @@
    "Lyon"
   ],
   [
+   "ig-18145956928733347",
+   "club",
+   "Spécial Noël – Le réveillon se prolonge",
+   "2026-12-26T21:00:00.000Z",
+   "2026-12-27T03:00:00.000Z",
+   "Maison M",
+   "21 place Gabriel Rambaud, 69001 Lyon",
+   45.7688,
+   4.8276,
+   "Gratuit",
+   "La Maison M prolonge le réveillon avec une soirée spéciale Noël pour retrouver la famille et faire la fête, le repas et les cadeaux étant terminés. Entrée gratuite.",
+   "https://www.instagram.com/p/DhUykeovSqR/",
+   "Instagram @maisonmlyon",
+   "house, électro",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18145956928733347.jpg",
+   "Lyon"
+  ],
+  [
    "ig-18101297144153208",
    "club",
    "Super7 – hyht99__ • sakusahara • sibel_btn",
@@ -434,6 +452,24 @@
    "Instagram @loft_club_lyon_",
    "généraliste",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18111659516569263.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18152725162567116",
+   "club",
+   "Soirée de reprise au Café Oz",
+   "2026-12-26T22:00:00.000Z",
+   "2026-12-27T03:00:00.000Z",
+   "Café Oz Lyon",
+   "4 quai Victor Augagneur, 69003 Lyon",
+   45.761683,
+   4.84136,
+   "",
+   "Le Café Oz rouvre après les fêtes avec une soirée dancefloor où l'on danse pour brûler les calories de la bûche.",
+   "https://www.instagram.com/p/DhU-b5wFDjR/",
+   "Instagram @cafeozlyon",
+   "dj, soirées à thème",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18152725162567116.jpg",
    "Lyon"
   ],
   [
@@ -1177,9 +1213,9 @@
   [
    "ig-18138010078680204",
    "club",
-   "New Year by MiaMia – Dinner Experience",
+   "New Year by MiaMia",
    "2026-12-31T18:30:00.000Z",
-   "2026-12-31T21:30:00.000Z",
+   "2027-01-01T04:00:00.000Z",
    "Poissonchat",
    "55 ter avenue René Cassin, 69009 Lyon",
    45.76852,
@@ -1188,7 +1224,7 @@
    "Dîner du réveillon au Poissonchat, avec dress code chic, suivi d'une soirée clubbing. Réservation uniquement par téléphone pour le repas et le clubbing.",
    "https://www.instagram.com/p/DgGC1K3EuqT/",
    "Instagram @miamiabypoissonchat",
-   "dîner",
+   "clubbing, dj set",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18138010078680204.jpg",
    "Lyon"
   ],
