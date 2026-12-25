@@ -1,27 +1,5 @@
 [
  {
-  "uid": "ig-18122001274821730",
-  "titre": "Tank East – Romance & Bromance",
-  "categorie": "club",
-  "style": "techno, hard techno",
-  "debut": "2026-12-24T21:00:00.000Z",
-  "fin": "2026-12-25T03:00:00.000Z",
-  "lieu": "Techno Tank",
-  "adresse": "45 rue de Gerland, 69007 Lyon",
-  "lat": 45.73986,
-  "lon": 4.84057,
-  "prix": "Gratuit sur Shotgun",
-  "gratuit": true,
-  "description": "Soirée hebdomadaire au Techno Tank avec happy hour, stand tattoo, photobooth, gros système son, light show et mapping. Tickets gratuits sur Shotgun.",
-  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18122001274821730.jpg",
-  "lien": "https://www.instagram.com/reel/DhLh0WvB3Fg/",
-  "source": "Instagram @technotank_lyon",
-  "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T15:10:39.712Z",
-  "texte_long": "La recette de la ROMANCE et la BROMANCE, et c’est au Tank 🗣️\n\nTon club préféré, t’attends comme d’habitude chaque jeudi :\n\nAvec une HAPPY HOUR de 22h à 23h30, donc viens tôt pour profiter des réductions 👀\n\nMais aussi un stand tattoo, un photobooth, un gros systeme son, un gros light show et du mapping... et bien sûr, on veillera à garder un espace SAFE et INCLUSIF pour tout le monde 🫶🏻\n\nDonc pour résumer :\n\n🗓️ RDV CHAQUE JEUDI\n🕒 DE : 22:00 à 04:00\n📍 AU : 45 rue de Gerland, 69007 Lyon\n\n🎫 TICKETS GRATUITS SUR SHOTGUN UNIQUEMENT\n🪩 VENTE DE TICKETS SUR PLACE\n\nOn tient à préciser que le Tank East est un espace d’expression, de respect et de liberté.\n\nTout comportement contraire à nos valeurs (homophobe, transphobe, raciste, misogyne, xénophobe, insultant...) entraînera une exclusion immédiate de tous nos événements.\n\nCarte d’identité physique obligatoire.",
-  "resume_brut": "Soirée hebdomadaire du jeudi au Techno Tank avec happy hour de 22h à 23h30, stand tattoo, photobooth, gros système son, light show et mapping. L'espace est safe et inclusif pour tout le monde. Tickets gratuits sur Shotgun, avec aussi une vente sur place. Carte d'identité physique obligatoire."
- },
- {
   "uid": "ig-17882472075636787-1",
   "titre": "Le Florian ouvert le jour de Noël",
   "categorie": "bar",
