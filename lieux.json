@@ -987,5 +987,29 @@
   "jours": 20,
   "actif": true,
   "note": "restaurant et club à Gerland (ajout de Max 25/12)"
+ },
+ {
+  "nom": "Six Brotteaux",
+  "instagram": "six.brotteaux",
+  "type_lieu": "club",
+  "style": "dj sets",
+  "adresse": "13 place Jules Ferry, 69006 Lyon",
+  "lat": 45.766609,
+  "lon": 4.859748,
+  "jours": 20,
+  "actif": true,
+  "note": "restaurant et club aux Brotteaux (ajout de Max 25/12)"
+ },
+ {
+  "nom": "La Maison",
+  "instagram": "club.bylamaison",
+  "type_lieu": "club",
+  "style": "house, électro",
+  "adresse": "4 rue Jonas Salk, 69007 Lyon",
+  "lat": 45.731362,
+  "lon": 4.823157,
+  "jours": 20,
+  "actif": true,
+  "note": "compte du club de La Maison (choix du coordinateur 25/12, à confirmer par Max)"
  }
 ]
