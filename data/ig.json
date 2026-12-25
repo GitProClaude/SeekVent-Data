@@ -1,27 +1,5 @@
 [
  {
-  "uid": "ig-17882472075636787",
-  "titre": "Réveillon de Noël au Florian",
-  "categorie": "bar",
-  "style": "bar à cocktails",
-  "debut": "2026-12-24T16:00:00.000Z",
-  "fin": "2026-12-24T21:00:00.000Z",
-  "lieu": "Le Florian",
-  "adresse": "Rue Saint-Jean, 69005 Lyon",
-  "lat": 45.76325,
-  "lon": 4.8285,
-  "prix": "",
-  "gratuit": false,
-  "description": "Le Florian ouvre ses portes pour le réveillon de Noël, dans un décor baroque très cosy avec velours rouge et lumière tamisée. L'endroit est idéal pour trinquer avant le réveillon.",
-  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17882472075636787.jpg",
-  "lien": "https://www.instagram.com/p/DhTdG15RtN8/",
-  "source": "Instagram @leflorian_lyon",
-  "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T23:05:39.708Z",
-  "texte_long": "Rendez-vous au Bar Le Florian de jeudi 24 décembre de 17h à 22h et vendredi 25 décembre de 17h à 00h30 🥂✨\n\nNous serons ravis de passer ce moment avec vous ! \n\n leflorian_lyon Place de la Baleine, Vieux Lyon \n\nL’abus d’alcool est dangereux pour la santé, à consommer avec modération \n\n📷 studio.carolane",
-  "resume_brut": "Le Florian ouvre ses portes le soir du 24 décembre, de 17h à 22h. Il est installé dans un décor baroque très cosy, avec velours rouge et lumière tamisée, au cœur du Vieux Lyon. L'endroit est idéal pour trinquer avant le réveillon."
- },
- {
   "uid": "ig-18149923756592209",
   "titre": "L'Emmerdeur",
   "categorie": "spectacle",
