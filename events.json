@@ -1,27 +1,9 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-24T23:26:02.315Z",
- "n": 132,
+ "maj": "2026-12-25T00:02:00.893Z",
+ "n": 131,
  "ev": [
-  [
-   "ig-17992371533878766-2",
-   "bar",
-   "Calendrier de l'Avent Lokace",
-   "2026-12-24T19:00:00.000Z",
-   "2026-12-25T00:00:00.000Z",
-   "Lokace",
-   "35 Avenue Jean Jaurès 69007 Lyon",
-   45.7509,
-   4.84554,
-   "",
-   "Dernier jour du calendrier de l'Avent chez Lokace avec happy hour, suivi d'un tirage au sort pour gagner un cadeau.",
-   "https://www.instagram.com/p/DhAnkAURVbp/",
-   "Instagram @lokacebar",
-   "happy hour, tirage au sort",
-   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17992371533878766.jpg",
-   "Lyon"
-  ],
   [
    "ig-18122001274821730",
    "club",
