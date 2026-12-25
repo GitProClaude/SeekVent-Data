@@ -792,6 +792,28 @@
   "resume_brut": "Pour le réveillon du Nouvel An, les flibustiers reprennent possession de La Taverne du Perroquet avec des barmans déguisés et des cocktails spéciaux. Musique et déguisements sont au programme, et les shooters sont offerts à tous ceux qui viennent déguisés en pirate."
  },
  {
+  "uid": "ig-18092359718334555",
+  "titre": "Réveillon du Nouvel An au Manneken Pis",
+  "categorie": "bar",
+  "style": "bar à bières, dj sets, blind test, karaoké",
+  "debut": "2026-12-31T18:00:00.000Z",
+  "fin": "2026-12-31T23:00:00.000Z",
+  "lieu": "Manneken Pis",
+  "adresse": "7 rue Sainte-Catherine, 69001 Lyon",
+  "lat": 45.76819,
+  "lon": 4.83284,
+  "prix": "",
+  "gratuit": false,
+  "description": "Le Manneken Pis fête la nouvelle année avec toute son équipe, avec une ambiance festive au bar et des shooters.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18092359718334555.jpg",
+  "lien": "https://www.instagram.com/p/DhXvvR6Gevi/",
+  "source": "Instagram @mannekenpis.lyon",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-25T14:06:05.355Z",
+  "texte_long": "Toute la team du Manneken Pis vous souhaite un joyeux Noël ! ❤️\n\nOn se retrouve dès le 28 et surtout le 31 pour fêter la nouvelle année !",
+  "resume_brut": "Le Manneken Pis fête la nouvelle année le 31 décembre avec toute son équipe. Ambiance festive au bar, avec shooters et bonne humeur. Les détails du programme et les tarifs ne sont pas précisés."
+ },
+ {
   "uid": "ig-18138010078680204",
   "titre": "New Year by MiaMia",
   "categorie": "club",

@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-25T14:01:50.833Z",
- "n": 130,
+ "maj": "2026-12-25T14:06:08.932Z",
+ "n": 131,
  "ev": [
   [
    "ig-17882472075636787-1",
@@ -1154,6 +1154,24 @@
    "Instagram @la_taverne_du_perroquet",
    "bar à rhums, soirées à thème",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18124188763954559.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18092359718334555",
+   "bar",
+   "Réveillon du Nouvel An au Manneken Pis",
+   "2026-12-31T18:00:00.000Z",
+   "2026-12-31T23:00:00.000Z",
+   "Manneken Pis",
+   "7 rue Sainte-Catherine, 69001 Lyon",
+   45.76819,
+   4.83284,
+   "",
+   "Le Manneken Pis fête la nouvelle année avec toute son équipe, avec une ambiance festive au bar et des shooters.",
+   "https://www.instagram.com/p/DhXvvR6Gevi/",
+   "Instagram @mannekenpis.lyon",
+   "bar à bières, dj sets, blind test, karaoké",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18092359718334555.jpg",
    "Lyon"
   ],
   [
