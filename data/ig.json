@@ -1166,6 +1166,28 @@
   "resume_brut": "Réveillon du Nouvel An à La Boum avec Disco Glitz : les incontournables du disco international, les refrains mythiques de la variété française et la folie du dancefloor jusqu'au petit matin. Le DJ set est signé naxho.loco. Entrée gratuite et bouteilles classiques à 69 € avant minuit. Infos et réservations au 06 62 10 26 90."
  },
  {
+  "uid": "ig-18197442484409499",
+  "titre": "Tank East – soirée du jeudi",
+  "categorie": "club",
+  "style": "techno",
+  "debut": "2026-12-31T21:00:00.000Z",
+  "fin": "2027-01-01T03:00:00.000Z",
+  "lieu": "Techno Tank",
+  "adresse": "45 rue de Gerland, 69007 Lyon",
+  "lat": 45.73986,
+  "lon": 4.84057,
+  "prix": "Gratuit sur Shotgun",
+  "gratuit": true,
+  "description": "Soirée du jeudi au Techno Tank dans un espace safe et inclusif : happy hour, stand tattoo, photobooth, gros système son, light show et mapping. Tickets gratuits sur Shotgun, vente sur place.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18197442484409499.jpg",
+  "lien": "https://www.instagram.com/p/DhYUPVWAIYS/",
+  "source": "Instagram @technotank_lyon",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-25T20:05:14.420Z",
+  "texte_long": "QUE DE L’AMOUR ICI 🗣️🗣️🗣️\n\nGros bisous à axellshots pour les photos de fou 😏\n\nEt comme toujours dans votre club préféré, plein de choses vous attendent comme d’habitude :\n\nDéjà l’HAPPY HOUR de 22h à 23h30, donc viens tôt pour profiter des réductions 👀\n\nMais aussi un stand tattoo, un photobooth, un gros système son, un gros light show et du mapping… et bien sûr, on veillera à garder un espace SAFE et INCLUSIF pour tout le monde 🫶🏻\n\nDonc pour résumer :\n\n🗓️ RDV CHAQUE JEUDI\n🕒 DE : 22:00 à 04:00\n📍 AU : 45 rue de Gerland, 69007 Lyon\n\n🎫 TICKETS GRATUITS SUR SHOTGUN UNIQUEMENT\n🪩 VENTE DE TICKETS SUR PLACE\n\nOn tient à préciser que le Tank East est un espace d’expression, de respect et de liberté.\n\nTout comportement contraire à nos valeurs (homophobe, transphobe, raciste, misogyne, xénophobe, insultant...) entraînera une exclusion immédiate de tous nos événements.\n\nCarte d’identité physique obligatoire.",
+  "resume_brut": "Rendez-vous chaque jeudi au Techno Tank pour une soirée dans un espace safe et inclusif. Happy hour de 22h à 23h30, stand tattoo, photobooth, gros système son, light show et mapping. Tickets gratuits sur Shotgun, vente de tickets aussi sur place. Carte d'identité physique obligatoire."
+ },
+ {
   "uid": "ig-18101297144153208-2",
   "titre": "Super7 – Réveillon avec maggy_smiss • pedrobertho",
   "categorie": "club",

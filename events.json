@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-25T20:01:48.010Z",
- "n": 148,
+ "maj": "2026-12-25T20:05:20.588Z",
+ "n": 149,
  "ev": [
   [
    "ig-17882472075636787-1",
@@ -1586,6 +1586,24 @@
    "Instagram @discoglitz.events",
    "disco international, variété française, french edits & remixes",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18029675975718607.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18197442484409499",
+   "club",
+   "Tank East – soirée du jeudi",
+   "2026-12-31T21:00:00.000Z",
+   "2027-01-01T03:00:00.000Z",
+   "Techno Tank",
+   "45 rue de Gerland, 69007 Lyon",
+   45.73986,
+   4.84057,
+   "Gratuit sur Shotgun",
+   "Soirée du jeudi au Techno Tank dans un espace safe et inclusif : happy hour, stand tattoo, photobooth, gros système son, light show et mapping. Tickets gratuits sur Shotgun, vente sur place.",
+   "https://www.instagram.com/p/DhYUPVWAIYS/",
+   "Instagram @technotank_lyon",
+   "techno",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18197442484409499.jpg",
    "Lyon"
   ],
   [
