@@ -1,27 +1,9 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-25T23:05:38.124Z",
- "n": 147,
+ "maj": "2026-12-25T23:53:11.584Z",
+ "n": 146,
  "ev": [
-  [
-   "ig-17882472075636787-1",
-   "bar",
-   "Le Florian ouvert le jour de Noël",
-   "2026-12-25T09:00:00.000Z",
-   "2026-12-25T23:30:00.000Z",
-   "Le Florian",
-   "Rue Saint-Jean, 69005 Lyon",
-   45.76325,
-   4.8285,
-   "",
-   "Le bar Le Florian reste ouvert toute la journée de Noël, dans un décor de bar historique. L'ambiance y est chaleureuse.",
-   "https://www.instagram.com/p/DhTdG15RtN8/",
-   "Instagram @leflorian_lyon",
-   "bar à cocktails",
-   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17882472075636787.jpg",
-   "Lyon"
-  ],
   [
    "ig-18104301593399934",
    "club",
