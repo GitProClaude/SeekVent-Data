@@ -214,5 +214,45 @@
   ],
   "t": "housenumber",
   "s": 0.6454082975261627
+ },
+ "20 Montée Saint-Sébastien, 69001 Lyon, France, Lyon|45.771|4.836": {
+  "c": [
+   4.835777,
+   45.771316
+  ],
+  "t": "housenumber",
+  "s": 0.6932806379516947
+ },
+ "33, rue Bossuet, 69006, LYON, LYON|45.768|4.850": {
+  "c": [
+   4.849616,
+   45.767795
+  ],
+  "t": "housenumber",
+  "s": 0.7628879840352378
+ },
+ "20, Place Docteurs Mérieux, 69007, LYON, LYON|45.730|4.825": {
+  "c": [
+   4.825486,
+   45.731366
+  ],
+  "t": "housenumber",
+  "s": 0.5577035537390873
+ },
+ "1  place Antonin Jutard 69003 LYON, LYON|45.758|4.855": {
+  "c": [
+   4.841261,
+   45.756531
+  ],
+  "t": "housenumber",
+  "s": 0.7811382785323655
+ },
+ "20 place docteurs Merieux 69007 LYON, LYON|45.730|4.840": {
+  "c": [
+   4.825486,
+   45.731366
+  ],
+  "t": "housenumber",
+  "s": 0.5576623533850048
  }
 }
