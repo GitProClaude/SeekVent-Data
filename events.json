@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-26T21:51:30.386Z",
- "n": 154,
+ "maj": "2026-12-26T22:02:05.040Z",
+ "n": 152,
  "ev": [
   [
    "ig-17982617073173687",
@@ -20,42 +20,6 @@
    "Instagram @espitchupitoslyon",
    "bar à shooters, bar dansant",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17982617073173687.jpg",
-   "Lyon"
-  ],
-  [
-   "ig-18118463126219641",
-   "concert",
-   "Roadcrew Tribute",
-   "2026-12-26T19:00:00.000Z",
-   "2026-12-26T22:00:00.000Z",
-   "Rock'n Eat",
-   "32 quai Arloing, 69009 Lyon",
-   45.77098,
-   4.81149,
-   "",
-   "Le groupe Roadcrew Tribute se produit en concert live au Rock'n Eat, pour l'avant-dernier concert de 2026.",
-   "https://www.instagram.com/p/DhNNugbjc1q/",
-   "Instagram @rockneat",
-   "metal, rock",
-   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18118463126219641.jpg",
-   "Lyon"
-  ],
-  [
-   "oa-28629156",
-   "spectacle",
-   "Mon Pire Cadeau Noel",
-   "2026-12-26T20:00:00.000Z",
-   "2026-12-26T22:00:00.000Z",
-   "Théâtre à l'Ouest",
-   "2 Avenue Simone Veil, 69150 Décines Charpieu",
-   45.76826,
-   4.979795,
-   "",
-   "Comédie de Noël où deux personnages hauts en couleur enchaînent les quiproquos autour d'un cadeau. Le vrai cadeau, selon la pièce, c'est l'esprit de Noël.",
-   "https://www.fnacspectacles.com/artist/mon-pire-cadeau-noel/",
-   "OpenAgenda",
-   "",
-   "https://img.openagenda.com/main/adb499c98ac1480481d73a4f65082e4e.base.image.jpg",
    "Lyon"
   ],
   [
