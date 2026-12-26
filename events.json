@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-26T23:04:37.933Z",
- "n": 149,
+ "maj": "2026-12-26T23:05:34.990Z",
+ "n": 150,
  "ev": [
   [
    "ig-18145956928733347",
@@ -434,6 +434,24 @@
    "Instagram @bar_le_lyons",
    "stand-up, humour",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17927893128226139.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-7216942",
+   "spectacle",
+   "Le Complexe Comedy Club",
+   "2026-12-29T19:30:00.000Z",
+   "2026-12-29T21:30:00.000Z",
+   "Le Complexe - Salle du Bas",
+   "7 Rue des Capucins, 69001 Lyon",
+   45.769297,
+   4.832914,
+   "",
+   "Soirée stand-up avec 4 artistes sélectionnés, entre humour décalé, observation sarcastique du quotidien et réflexions tournées en punchlines.",
+   "https://www.fnacspectacles.com/artist/complexe-comedy-club/",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/90028b4b1bc34c15935e11ce98299a52.base.image.jpg",
    "Lyon"
   ],
   [
