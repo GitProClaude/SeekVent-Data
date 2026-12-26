@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-26T13:01:45.885Z",
- "n": 144,
+ "maj": "2026-12-26T14:05:19.442Z",
+ "n": 151,
  "ev": [
   [
    "oa-87335275",
@@ -1715,6 +1715,24 @@
    "Lyon"
   ],
   [
+   "ig-18433583011153292",
+   "club",
+   "Dark Cruise",
+   "2027-01-02T22:00:00.000Z",
+   "2027-01-03T03:00:00.000Z",
+   "Rock'n Eat",
+   "32 quai Arloing, 69009 Lyon",
+   45.77098,
+   4.81149,
+   "Prix libre",
+   "Soirée Dark Cruise mixée par Error Line avec dark wave, post-punk, gothic rock et EBM pour danser dans l'obscurité. Entrée libre.",
+   "https://www.instagram.com/p/DhaSyxdDbmr/",
+   "Instagram @rockneat",
+   "goth, post-punk, new wave, dark wave, cold wave, ebm",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18433583011153292.jpg",
+   "Lyon"
+  ],
+  [
    "ig-18060904004807888-2",
    "club",
    "S.society",
@@ -2147,6 +2165,24 @@
    "Lyon"
   ],
   [
+   "ig-18094419008278587-1",
+   "concert",
+   "Cali",
+   "2027-01-09T19:00:00.000Z",
+   "2027-01-09T22:00:00.000Z",
+   "Le Toboggan",
+   "Cpe Lyon",
+   45.783901,
+   4.869017,
+   "dès 37,50€",
+   "Cali en concert au Toboggan, un rendez-vous intense de chanson française à partager en salle.",
+   "https://www.instagram.com/p/DhaTWwykilN/",
+   "Instagram @culturel_lyon",
+   "chanson française",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18094419008278587.jpg",
+   "Lyon"
+  ],
+  [
    "ig-18122397389587042-4",
    "club",
    "Passion Caisson",
@@ -2198,6 +2234,24 @@
    "Instagram @radiantbellevue",
    "punk, théâtre musical",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18096513752301721.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18094419008278587-2",
+   "concert",
+   "Claudio Capéo",
+   "2027-01-14T19:00:00.000Z",
+   "2027-01-14T22:00:00.000Z",
+   "LDLC Arena",
+   "5 avenue Simone Veil, 69150 Décines-Charpieu",
+   45.76861,
+   4.97833,
+   "30€-69€",
+   "Claudio Capéo se produit à la LDLC Arena, un concert populaire et chaleureux pour démarrer l'année en chansons.",
+   "https://www.instagram.com/p/DhaTWwykilN/",
+   "Instagram @culturel_lyon",
+   "chanson française",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18094419008278587.jpg",
    "Lyon"
   ],
   [
@@ -2291,6 +2345,24 @@
    "Lyon"
   ],
   [
+   "ig-18094419008278587-3",
+   "concert",
+   "MUSE",
+   "2027-01-16T19:00:00.000Z",
+   "2027-01-16T22:00:00.000Z",
+   "LDLC Arena",
+   "5 avenue Simone Veil, 69150 Décines-Charpieu",
+   45.76861,
+   4.97833,
+   "dès 78,50€",
+   "Muse fait escale à la LDLC Arena pour une première soirée de rock en grand format, un show spectaculaire à ne pas manquer.",
+   "https://www.instagram.com/p/DhaTWwykilN/",
+   "Instagram @culturel_lyon",
+   "rock",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18094419008278587.jpg",
+   "Lyon"
+  ],
+  [
    "ig-18088617629708213",
    "concert",
    "Mangoustine + Olga Bost",
@@ -2342,6 +2414,42 @@
    "Instagram @marche_gare",
    "chanson à textes, musique synthétique",
    "",
+   "Lyon"
+  ],
+  [
+   "ig-18094419008278587-4",
+   "concert",
+   "MUSE",
+   "2027-01-17T19:00:00.000Z",
+   "2027-01-17T22:00:00.000Z",
+   "LDLC Arena",
+   "5 avenue Simone Veil, 69150 Décines-Charpieu",
+   45.76861,
+   4.97833,
+   "dès 78,50€",
+   "Deuxième soir de Muse à la LDLC Arena, avec un show rock puissant et visuel pour une grosse soirée.",
+   "https://www.instagram.com/p/DhaTWwykilN/",
+   "Instagram @culturel_lyon",
+   "rock",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18094419008278587.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18094419008278587-5",
+   "concert",
+   "Enola Cox",
+   "2027-01-19T19:00:00.000Z",
+   "2027-01-19T22:00:00.000Z",
+   "Ninkasi Cordeliers",
+   "Cordeliers",
+   45.764058,
+   4.83705,
+   "19€-25€",
+   "Enola Cox se produit au Ninkasi Cordeliers, un concert à taille humaine pour découvrir l'artiste de près.",
+   "https://www.instagram.com/p/DhaTWwykilN/",
+   "Instagram @culturel_lyon",
+   "",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18094419008278587.jpg",
    "Lyon"
   ],
   [
@@ -2414,6 +2522,24 @@
    "Instagram @theatreleciel",
    "théâtre et concert punk, dès 7 ans",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18141391033757216.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18094419008278587-7",
+   "concert",
+   "Orange Blossom",
+   "2027-01-21T19:00:00.000Z",
+   "2027-01-21T22:00:00.000Z",
+   "Espace Albert Camus",
+   "Rue Albert Camus 69009 Lyon",
+   45.803648,
+   4.824798,
+   "dès 36€",
+   "Orange Blossom joue à l'Espace Albert Camus, avec un live hypnotique entre électro et influences orientales.",
+   "https://www.instagram.com/p/DhaTWwykilN/",
+   "Instagram @culturel_lyon",
+   "électro orientale",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18094419008278587.jpg",
    "Lyon"
   ],
   [
