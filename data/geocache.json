@@ -254,5 +254,13 @@
   ],
   "t": "housenumber",
   "s": 0.5576623533850048
+ },
+ "14, avenue Jean Macé, 69150, DÉCINES-CHARPIEU, DÉCINES-CHARPIEU|45.769|4.955": {
+  "c": [
+   4.955837,
+   45.768904
+  ],
+  "t": "housenumber",
+  "s": 0.6695673767331678
  }
 }
