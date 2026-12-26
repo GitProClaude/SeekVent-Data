@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-26T15:01:53.630Z",
- "n": 151,
+ "maj": "2026-12-26T16:01:53.806Z",
+ "n": 152,
  "ev": [
   [
    "oa-87335275",
@@ -2144,6 +2144,24 @@
    "Instagram @centdix.club",
    "",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18122397389587042.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-29532835",
+   "spectacle",
+   "Thomas Marty - Nouveau Spectacle",
+   "2027-01-09T16:00:00.000Z",
+   "2027-01-09T18:00:00.000Z",
+   "Bourse du Travail Lyon",
+   "205, place Guichard, 69003 Lyon",
+   45.759417,
+   4.848148,
+   "Tarif : 36,00 € - 42,00 €",
+   "Thomas Marty revient sur scène avec un nouveau spectacle pour raconter ses nouvelles aventures, après le succès de son premier spectacle.",
+   "https://www.fnacspectacles.com/artist/thomas-marty/thomas-marty-nouveau-spectacle-tournee-3816921/",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/7504d223659340939562b44a984a047f.base.image.jpg",
    "Lyon"
   ],
   [
