@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-26T17:01:54.762Z",
- "n": 152,
+ "maj": "2026-12-26T17:05:44.377Z",
+ "n": 154,
  "ev": [
   [
    "oa-87335275",
@@ -2165,6 +2165,24 @@
    "Lyon"
   ],
   [
+   "ig-18354897463250110",
+   "spectacle",
+   "Petits secrets entre amis",
+   "2027-01-09T18:00:00.000Z",
+   "2027-01-09T20:00:00.000Z",
+   "Le Repaire de la Comédie",
+   "2 Place des Capucins 69001 Lyon",
+   45.76871,
+   4.83234,
+   "",
+   "Comédie de Pierre Fontes : trois amis dont les années d'amitié sont menacées par une vérité qui pourrait tout faire basculer. Antoine est prêt à vider son sac.",
+   "https://www.instagram.com/p/Dha1tB2xTbQ/",
+   "Instagram @repairedelacomedie",
+   "comédie",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18354897463250110.jpg",
+   "Lyon"
+  ],
+  [
    "ig-18036748442681285",
    "concert",
    "Orphées + Caïman – Sortie de résidence",
@@ -2738,6 +2756,24 @@
    "Instagram @rockneat",
    "psychobilly, rock",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18243207694317608.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18106162754074817",
+   "spectacle",
+   "Karole Armitage / MazelFreten – CCN Ballet de Lorraine",
+   "2027-01-26T19:00:00.000Z",
+   "2027-01-26T21:00:00.000Z",
+   "Maison de la Danse",
+   "8 Avenue Jean Mermoz 69008 Lyon",
+   45.73512,
+   4.87205,
+   "",
+   "Programme du CCN Ballet de Lorraine, dirigé par Maud Le Pladec, mêlant Karole Armitage et Mazel Freten, entre héritage et création. Une soirée électrique où les corps s'engagent sans réserve.",
+   "https://www.instagram.com/p/Dha1yEvFTS_/",
+   "Instagram @maisondeladanse_lyon",
+   "danse contemporaine",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18106162754074817.jpg",
    "Lyon"
   ]
  ]
