@@ -1,27 +1,9 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-27T20:35:58.227Z",
- "n": 156,
+ "maj": "2026-12-27T21:01:51.482Z",
+ "n": 155,
  "ev": [
-  [
-   "ig-18097688102215123-2",
-   "spectacle",
-   "Le Dîner de cons",
-   "2026-12-27T18:45:00.000Z",
-   "2026-12-27T20:45:00.000Z",
-   "Le Repaire de la Comédie",
-   "2 Place des Capucins 69001 Lyon",
-   45.76871,
-   4.83234,
-   "",
-   "La comédie culte Le Dîner de cons se joue au Repaire de la Comédie pendant les vacances de fin d'année.",
-   "https://www.instagram.com/p/DhYKEWVtqRT/",
-   "Instagram @repairedelacomedie",
-   "comédie",
-   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18097688102215123.jpg",
-   "Lyon"
-  ],
   [
    "ig-18101297144153208-1",
    "club",
