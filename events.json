@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-27T14:05:30.844Z",
- "n": 146,
+ "maj": "2026-12-27T15:02:01.430Z",
+ "n": 153,
  "ev": [
   [
    "oa-16973851",
@@ -2162,6 +2162,24 @@
    "Instagram @centdix.club",
    "",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18122397389587042.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-3069254",
+   "concert",
+   "Métropolis ciné-concert",
+   "2027-01-10T15:00:00.000Z",
+   "2027-01-10T16:00:00.000Z",
+   "Théâtre de l'Iris",
+   "331 rue Francis de Pressensé, Villeurbanne",
+   45.766508,
+   4.898008,
+   "Sur réservation",
+   "Ciné-concert Métropolis de Fritz Lang, pour ses 100 ans, avec une fresque sonore improvisée en direct par le duo Parfum aux synthétiseurs modulaires, thérémine et boîtes à rythmes.",
+   "https://openagenda.com/villeurbanne/events/3069254_metropolis-cine-concert-7308267",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/069fadc1edaa4e43b2724327b707d554.base.image.jpg",
    "Lyon"
   ],
   [
