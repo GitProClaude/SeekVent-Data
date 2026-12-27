@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-27T10:01:51.240Z",
- "n": 144,
+ "maj": "2026-12-27T11:04:42.481Z",
+ "n": 146,
  "ev": [
   [
    "oa-16973851",
@@ -1283,6 +1283,24 @@
    "Lyon"
   ],
   [
+   "ig-18380344288212544",
+   "club",
+   "CHAOS N°27",
+   "2026-12-31T22:00:00.000Z",
+   "2027-01-01T03:00:00.000Z",
+   "Loft Club",
+   "7 rue Renan, 69007 Lyon",
+   45.74844,
+   4.84191,
+   "25 €",
+   "Le Loft Club fête le réveillon du Nouvel An avec la soirée Chaos N°27 pour accueillir 2027 sans modération. Pas de lendemain, juste le chaos.",
+   "https://www.instagram.com/p/Dhcm-0eP-sz/",
+   "Instagram @loft_club_lyon_",
+   "généraliste",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18380344288212544.jpg",
+   "Lyon"
+  ],
+  [
    "oa-86887629",
    "spectacle",
    "Kallagan - En Roue Libre",
@@ -1424,6 +1442,24 @@
    "Instagram @rockneat",
    "goth, post-punk, new wave, dark wave, cold wave, ebm",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18433583011153292.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18668658706012575",
+   "club",
+   "DJ Leska au Loft Club",
+   "2027-01-02T22:00:00.000Z",
+   "2027-01-03T03:00:00.000Z",
+   "Loft Club",
+   "7 rue Renan, 69007 Lyon",
+   45.74844,
+   4.84191,
+   "15 €",
+   "DJ Leska est en DJ guest au Loft Club pour lancer 2027, avec une nuit annoncée comme explosive sur le dancefloor.",
+   "https://www.instagram.com/p/DhclnEcJzZl/",
+   "Instagram @loft_club_lyon_",
+   "généraliste",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18668658706012575.jpg",
    "Lyon"
   ],
   [
