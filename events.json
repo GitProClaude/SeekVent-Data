@@ -1,7 +1,7 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-26T23:05:34.990Z",
+ "maj": "2026-12-27T00:01:53.811Z",
  "n": 150,
  "ev": [
   [
@@ -20,24 +20,6 @@
    "Instagram @maisonmlyon",
    "house, électro",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18145956928733347.jpg",
-   "Lyon"
-  ],
-  [
-   "oa-43704764",
-   "spectacle",
-   "La Relève Comedy Club: Les Canuts",
-   "2026-12-26T21:15:00.000Z",
-   "2026-12-26T23:15:00.000Z",
-   "La Relève",
-   "5 rue octavio mey, 69005 Lyon",
-   45.765992,
-   4.827998,
-   "",
-   "Des artistes de La Relève testent, affinent et bousculent leurs sketchs devant le public. Séances de 4 à 6 humoristes. Déconseillé aux moins de 14 ans.",
-   "https://www.fnacspectacles.com/eventseries/la-releve-comedy-club-les-canuts-4207820/",
-   "OpenAgenda",
-   "",
-   "https://img.openagenda.com/main/1af3343ae7284d04aa09f4c05cdcc8a2.base.image.jpg",
    "Lyon"
   ],
   [
@@ -362,6 +344,24 @@
    "OpenAgenda",
    "",
    "https://img.openagenda.com/main/510109936857401ba893d9a5214d03a4.base.image.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-43704764",
+   "spectacle",
+   "La Relève Comedy Club: Les Canuts",
+   "2026-12-29T17:00:00.000Z",
+   "2026-12-29T19:00:00.000Z",
+   "La Relève",
+   "5 rue octavio mey, 69005 Lyon",
+   45.765992,
+   4.827998,
+   "",
+   "Des artistes de La Relève testent, affinent et bousculent leurs sketchs devant le public. Séances de 4 à 6 humoristes. Déconseillé aux moins de 14 ans.",
+   "https://www.fnacspectacles.com/eventseries/la-releve-comedy-club-les-canuts-4207820/",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/1af3343ae7284d04aa09f4c05cdcc8a2.base.image.jpg",
    "Lyon"
   ],
   [
