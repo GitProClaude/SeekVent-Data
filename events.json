@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-27T21:01:51.482Z",
- "n": 155,
+ "maj": "2026-12-27T22:01:48.848Z",
+ "n": 156,
  "ev": [
   [
    "ig-18101297144153208-1",
@@ -2792,6 +2792,24 @@
    "Instagram @kraspek_myzik",
    "psych prog, rock progressif psychédélique",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18137245255700890.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18122397389587042-11",
+   "club",
+   "Open Platine MP",
+   "2027-01-28T22:00:00.000Z",
+   "2027-01-29T03:00:00.000Z",
+   "Le 110",
+   "110 Quai Pierre Scize, 69005 Lyon",
+   45.76731,
+   4.82652,
+   "",
+   "Soirée platines ouvertes au 110.",
+   "https://www.instagram.com/p/DhN-WSQC0Av/",
+   "Instagram @centdix.club",
+   "",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18122397389587042.jpg",
    "Lyon"
   ]
  ]
