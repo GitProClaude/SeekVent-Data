@@ -1,27 +1,9 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-27T18:01:55.616Z",
- "n": 155,
+ "maj": "2026-12-27T19:01:58.060Z",
+ "n": 156,
  "ev": [
-  [
-   "oa-3000187",
-   "concert",
-   "Ali Amran en concert à Lyon",
-   "2026-12-27T17:00:00.000Z",
-   "2026-12-27T19:00:00.000Z",
-   "Bourse du Travail Lyon",
-   "205, place Guichard, 69003 Lyon",
-   45.759417,
-   4.848148,
-   "",
-   "Concert d'Ali Amran, auteur-compositeur-interprète de chanson kabyle, qui présente les titres de son nouvel album Gar Yigenni D Tmurt (Hors Sol) aux côtés de ses chansons emblématiques.",
-   "https://www.fnacspectacles.com/artist/ali-amran/ali-amran-en-concert-a-lyon-4211529/",
-   "OpenAgenda",
-   "",
-   "https://img.openagenda.com/main/9f281f6207fa41719c4651ffdb9970ff.base.image.jpg",
-   "Lyon"
-  ],
   [
    "ig-18078766415507944-1",
    "spectacle",
@@ -2792,6 +2774,42 @@
    "Instagram @halletonygarnier",
    "spectacle familial sur glace",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18083529809419851.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-17996200223862150",
+   "concert",
+   "ST Graal",
+   "2027-01-28T19:00:00.000Z",
+   "2027-01-28T22:00:00.000Z",
+   "L'Épicerie Moderne",
+   "Place René Lescot, 69320 Feyzin",
+   45.67477,
+   4.85751,
+   "",
+   "Le rap de ST Graal fait sa rentrée 2027 sur la scène de L'Épicerie Moderne.",
+   "https://www.instagram.com/p/Dg-lkDeiKI0/",
+   "Instagram @epicerie_moderne",
+   "rap",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17996200223862150.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18107425331461726",
+   "concert",
+   "Detente Group + Donny Vegas",
+   "2027-01-28T19:00:00.000Z",
+   "2027-01-28T22:00:00.000Z",
+   "Le Sonic",
+   "Quai des Étroits, 69005 Lyon",
+   45.75073,
+   4.82035,
+   "",
+   "Le trio post-rock instrumental Detente Group, collaborateur d'Oklou, et le slowcore fragile de Donny Vegas, projet solo de Maxence Mesnier, au Sonic.",
+   "https://www.instagram.com/p/DhPxGKuDaGZ/",
+   "Instagram @sonic_lyon",
+   "post-rock, avant-folk, slowcore",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18107425331461726.jpg",
    "Lyon"
   ]
  ]
