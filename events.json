@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-27T19:01:58.060Z",
- "n": 156,
+ "maj": "2026-12-27T19:48:52.872Z",
+ "n": 157,
  "ev": [
   [
    "ig-18078766415507944-1",
@@ -2810,6 +2810,24 @@
    "Instagram @sonic_lyon",
    "post-rock, avant-folk, slowcore",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18107425331461726.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18137245255700890",
+   "concert",
+   "Arkuri Arkestra + co-plateau",
+   "2027-01-28T19:30:00.000Z",
+   "2027-01-28T22:30:00.000Z",
+   "Kraspek Myzik",
+   "28 montée Saint-Sébastien, 69001 Lyon",
+   45.772171,
+   4.835315,
+   "6 · 9 · 11 · 16,5 € + adhésion à l'association Lerockepamort",
+   "Concert du power trio de rock progressif psychédélique Arkuri Arkestra, avec un co-plateau. Un son tour à tour bruitiste, symphonique et poétique, inspiré de Jimi Hendrix Experience, Magma et Pneu.",
+   "https://www.instagram.com/p/DhaoCylEZmZ/",
+   "Instagram @kraspek_myzik",
+   "psych prog, rock progressif psychédélique",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18137245255700890.jpg",
    "Lyon"
   ]
  ]
