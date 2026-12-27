@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-27T09:01:52.465Z",
- "n": 143,
+ "maj": "2026-12-27T10:01:51.240Z",
+ "n": 144,
  "ev": [
   [
    "oa-16973851",
@@ -1478,6 +1478,24 @@
    "OpenAgenda",
    "",
    "https://img.openagenda.com/main/ba39a26e20da4e98be2bfe1313eee4e0.base.image.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-84640324",
+   "activite",
+   "Rencontre d'échecs à Poupoul croix rousse",
+   "2027-01-05T18:00:00.000Z",
+   "2027-01-05T21:00:00.000Z",
+   "Poupoul croix rousse",
+   "3 Pl. Bertone, Lyon",
+   45.777758,
+   4.834232,
+   "Gratuit",
+   "Rencontre d'échecs gratuite où l'on joue quelques parties, rencontre d'autres passionnés et partage un verre dans une ambiance détendue. Débutants et joueurs confirmés sont bienvenus, les échiquiers sont fournis.",
+   "https://openagenda.com/knight-clubbers/events/84640324_rencontre-dechecs-a-poupoul-croix-rousse-90793",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/d2a9ce5f06b548ce81d9a82708b12c71.base.image.jpg",
    "Lyon"
   ],
   [
