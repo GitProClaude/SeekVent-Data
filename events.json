@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-27T15:02:01.430Z",
- "n": 153,
+ "maj": "2026-12-27T16:02:01.367Z",
+ "n": 154,
  "ev": [
   [
    "oa-16973851",
@@ -2180,6 +2180,24 @@
    "OpenAgenda",
    "",
    "https://img.openagenda.com/main/069fadc1edaa4e43b2724327b707d554.base.image.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-9729412",
+   "concert",
+   "Le Roi des Ours - Ensemble Tactus",
+   "2027-01-10T16:00:00.000Z",
+   "2027-01-10T18:00:00.000Z",
+   "Le Polaris",
+   "5, avenue de la Corbetta, 69960 Corbas",
+   45.668965,
+   4.897123,
+   "",
+   "L'Ensemble TACTUS et la dessinatrice Marion Cluzel adaptent Le Roi des Ours : le Grand Nord canadien vu par un grizzly, avec les voix de Brigitte Lecordier, Thomas VDB, Damien Witecka et Jérémie Covillault.",
+   "https://www.fnacspectacles.com/artist/le-roi-des-ours/",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/60ff2094af3f4ef486a7edcdca691d80.base.image.jpg",
    "Lyon"
   ],
   [
