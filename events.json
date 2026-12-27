@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-27T17:02:10.066Z",
- "n": 153,
+ "maj": "2026-12-27T17:05:55.036Z",
+ "n": 154,
  "ev": [
   [
    "oa-3000187",
@@ -1445,6 +1445,24 @@
    "Lyon"
   ],
   [
+   "ig-18056277815623196",
+   "sport",
+   "LOU – Racing 92 en direct au Lyon's",
+   "2027-01-02T15:35:00.000Z",
+   "2027-01-02T17:35:00.000Z",
+   "Le Lyon's",
+   "46 Avenue Paul Santy 69008 Lyon",
+   45.73281,
+   4.87229,
+   "",
+   "Le match de rugby LOU – Racing 92 est diffusé en direct au Lyon's, dans une ambiance conviviale, bière à la main, pour soutenir le LOU.",
+   "https://www.instagram.com/p/DhdTnxalL5e/",
+   "Instagram @bar_le_lyons",
+   "rugby",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18056277815623196.jpg",
+   "Lyon"
+  ],
+  [
    "ig-18097688102215123-8",
    "spectacle",
    "Le Dîner de cons",
@@ -1532,6 +1550,24 @@
    "Instagram @loft_club_lyon_",
    "généraliste",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18668658706012575.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18056277815623196-1",
+   "sport",
+   "Le Mans – OL en direct au Lyon's",
+   "2027-01-03T14:00:00.000Z",
+   "2027-01-03T16:00:00.000Z",
+   "Le Lyon's",
+   "46 Avenue Paul Santy 69008 Lyon",
+   45.73281,
+   4.87229,
+   "",
+   "Le match de football Le Mans – OL est diffusé en direct au Lyon's, à partager entre supporters de l'OL.",
+   "https://www.instagram.com/p/DhdTnxalL5e/",
+   "Instagram @bar_le_lyons",
+   "football",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18056277815623196.jpg",
    "Lyon"
   ],
   [
