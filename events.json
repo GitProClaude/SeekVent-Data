@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-28T21:01:57.131Z",
- "n": 161,
+ "maj": "2026-12-28T22:01:56.763Z",
+ "n": 162,
  "ev": [
   [
    "ig-18038154287879965",
@@ -38,24 +38,6 @@
    "Instagram @macbarlyon",
    "trance, bounce, hard house",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18141877405628753.jpg",
-   "Lyon"
-  ],
-  [
-   "oa-72859525",
-   "concert",
-   "La Soirée du Gospel",
-   "2026-12-28T19:30:00.000Z",
-   "2026-12-28T21:30:00.000Z",
-   "Basilique Saint Bonaventure",
-   "Place des Cordeliers, 69002 Lyon",
-   45.763649,
-   4.837326,
-   "Tarif : 5,00 € - 32,00 €",
-   "Concert spécial Noël de gospel et de soul avec Nicole Slack Jones et les Soul Sisters.",
-   "https://www.fnacspectacles.com/artist/la-soiree-du-gospel/la-soiree-du-gospel-tournee-3759027/",
-   "OpenAgenda",
-   "",
-   "https://img.openagenda.com/main/510109936857401ba893d9a5214d03a4.base.image.jpg",
    "Lyon"
   ],
   [
@@ -2900,6 +2882,42 @@
    "Instagram @transbolyon",
    "pop, chanson",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18112109147569564.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18122397389587042-12",
+   "club",
+   "La Super Fête / Medy Gaga & Ton's",
+   "2027-01-29T22:00:00.000Z",
+   "2027-01-30T03:00:00.000Z",
+   "Le 110",
+   "110 Quai Pierre Scize, 69005 Lyon",
+   45.76731,
+   4.82652,
+   "",
+   "La Super Fête avec Medy Gaga et Ton's au 110.",
+   "https://www.instagram.com/p/DhN-WSQC0Av/",
+   "Instagram @centdix.club",
+   "",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18122397389587042.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18023302040957088-5",
+   "club",
+   "Night Club Encore : BLNK, Kickheart & Santøs",
+   "2027-01-29T22:00:00.000Z",
+   "2027-01-30T03:00:00.000Z",
+   "La Rayonne",
+   "Rue de la Poudrette, 69100 Villeurbanne",
+   45.75695,
+   4.91703,
+   "",
+   "Night Club Encore à La Rayonne avec BLNK, Kickheart et Santøs, en hard techno.",
+   "https://www.instagram.com/p/DhQpZ0ykW00/",
+   "Instagram @larayonne_",
+   "hard techno",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18023302040957088.jpg",
    "Lyon"
   ]
  ]
