@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-28T18:54:47.899Z",
- "n": 163,
+ "maj": "2026-12-28T19:02:19.083Z",
+ "n": 164,
  "ev": [
   [
    "ig-18038154287879965",
@@ -2936,6 +2936,24 @@
    "Instagram @centdix.club",
    "",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18122397389587042.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18112109147569564",
+   "concert",
+   "Aloïse Sauvage",
+   "2027-01-29T19:00:00.000Z",
+   "2027-01-29T22:00:00.000Z",
+   "Le Transbordeur",
+   "3 boulevard de Stalingrad, 69100 Villeurbanne",
+   45.78384,
+   4.86025,
+   "",
+   "Aloïse Sauvage en concert au Transbordeur, présenté comme une session cardio musicale avec une bonne humeur garantie.",
+   "https://www.instagram.com/p/DhGAWs9DcOV/",
+   "Instagram @transbolyon",
+   "pop, chanson",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18112109147569564.jpg",
    "Lyon"
   ]
  ]
