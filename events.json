@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-28T11:01:52.934Z",
- "n": 154,
+ "maj": "2026-12-28T11:05:47.924Z",
+ "n": 156,
  "ev": [
   [
    "ig-18038154287879965",
@@ -789,7 +789,7 @@
    45.76819,
    4.83284,
    "",
-   "Le Manneken Pis fête la nouvelle année avec toute son équipe, avec une ambiance festive au bar et des shooters.",
+   "Réveillon du Nouvel An au Manneken Pis avec toute l'équipe du bar. Ambiance festive avec shooters et bonne humeur.",
    "https://www.instagram.com/p/DhXvvR6Gevi/",
    "Instagram @mannekenpis.lyon",
    "bar à bières, dj sets, blind test, karaoké",
@@ -1247,6 +1247,24 @@
    "Lyon"
   ],
   [
+   "ig-18044683871886738",
+   "club",
+   "Garçon Sauvage : Réveillon",
+   "2026-12-31T22:00:00.000Z",
+   "2027-01-01T04:00:00.000Z",
+   "Le Sucre",
+   "50 quai Rambaud, 69002 Lyon",
+   45.7381,
+   4.8168,
+   "",
+   "Réveillon du Nouvel An au Sucre avec la soirée Garçon Sauvage, avec tonperecestlhommeseul, lana.cotta, la_drag_, m_t_m_burlesque et zanni_lalune. L'événement est complet.",
+   "https://www.instagram.com/p/DhfO5vxiPEQ/",
+   "Instagram @lesucrelyon",
+   "cabaret, drag, burlesque, club",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18044683871886738.jpg",
+   "Lyon"
+  ],
+  [
    "oa-86887629",
    "spectacle",
    "Kallagan - En Roue Libre",
@@ -1460,6 +1478,24 @@
    "Instagram @loft_club_lyon_",
    "généraliste",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18668658706012575.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18044683871886738-1",
+   "club",
+   "Club",
+   "2027-01-02T22:00:00.000Z",
+   "2027-01-03T04:00:00.000Z",
+   "Le Sucre",
+   "50 quai Rambaud, 69002 Lyon",
+   45.7381,
+   4.8168,
+   "",
+   "Soirée club au Sucre avec meziguepaname et bendgt, au programme electronic, acid house et brain dance.",
+   "https://www.instagram.com/p/DhfO5vxiPEQ/",
+   "Instagram @lesucrelyon",
+   "electronic, acid house, brain dance",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18044683871886738.jpg",
    "Lyon"
   ],
   [
