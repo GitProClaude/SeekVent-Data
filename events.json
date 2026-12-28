@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-28T16:02:09.778Z",
- "n": 158,
+ "maj": "2026-12-28T17:05:38.016Z",
+ "n": 163,
  "ev": [
   [
    "ig-18038154287879965",
@@ -1265,6 +1265,24 @@
    "Lyon"
   ],
   [
+   "ig-17984720870915501",
+   "club",
+   "New Year's Eve",
+   "2026-12-31T22:00:00.000Z",
+   "2027-01-01T03:00:00.000Z",
+   "Maison M",
+   "21 place Gabriel Rambaud, 69001 Lyon",
+   45.7688,
+   4.8276,
+   "",
+   "Soirée du Nouvel An à la Maison M, actuellement complète. Il reste possible de s'inscrire sur la liste d'attente.",
+   "https://www.instagram.com/p/Dhf0-fKl7J3/",
+   "Instagram @maisonmlyon",
+   "house, électro",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17984720870915501.jpg",
+   "Lyon"
+  ],
+  [
    "oa-86887629",
    "spectacle",
    "Kallagan - En Roue Libre",
@@ -1517,6 +1535,24 @@
    "Lyon"
   ],
   [
+   "ig-17984720870915501-1",
+   "club",
+   "Back to 90/2000",
+   "2027-01-02T22:00:00.000Z",
+   "2027-01-03T03:00:00.000Z",
+   "Maison M",
+   "21 place Gabriel Rambaud, 69001 Lyon",
+   45.7688,
+   4.8276,
+   "",
+   "Soirée à la Maison M avec les meilleurs sons des années 90 et 2000, classiques et hits qu'on n'a jamais oubliés.",
+   "https://www.instagram.com/p/Dhf0-fKl7J3/",
+   "Instagram @maisonmlyon",
+   "hits années 90 et 2000",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17984720870915501.jpg",
+   "Lyon"
+  ],
+  [
    "ig-18056277815623196-1",
    "sport",
    "Le Mans – OL en direct au Lyon's",
@@ -1730,6 +1766,24 @@
    "Instagram @transbolyon",
    "electro orientale, dancefloor",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18080266547773453.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-17975529924248795-1",
+   "spectacle",
+   "L'Affaire de la rue de Lourcine",
+   "2027-01-07T19:00:00.000Z",
+   "2027-01-07T21:00:00.000Z",
+   "Radiant-Bellevue",
+   "1 rue Jean Moulin, 69300 Caluire-et-Cuire",
+   45.797254,
+   4.843351,
+   "",
+   "Vaudeville d'Eugène Labiche mis en scène par Jean-Christophe Hembert, entre thriller et comédie, inspiré d'une nouvelle d'Edgar Allan Poe.",
+   "https://www.instagram.com/reel/Dhf6ku-KK95/",
+   "Instagram @radiantbellevue",
+   "théâtre, vaudeville",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17975529924248795.jpg",
    "Lyon"
   ],
   [
@@ -2327,6 +2381,24 @@
    "Lyon"
   ],
   [
+   "ig-18115852574352817-1",
+   "spectacle",
+   "Petits secrets entre amis",
+   "2027-01-16T18:00:00.000Z",
+   "2027-01-16T20:00:00.000Z",
+   "Le Repaire de la Comédie",
+   "2 Place des Capucins 69001 Lyon",
+   45.76871,
+   4.83234,
+   "",
+   "Comédie de Pierre Fontes : trois amis, des années d'amitié et une vérité qui pourrait tout faire basculer. Antoine est prêt à vider son sac.",
+   "https://www.instagram.com/p/Dhf4bCcF2aV/",
+   "Instagram @repairedelacomedie",
+   "comédie",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18115852574352817.jpg",
+   "Lyon"
+  ],
+  [
    "ig-18023302040957088-2",
    "concert",
    "Comeback Kid",
@@ -2630,6 +2702,24 @@
    "Instagram @centdix.club",
    "",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18122397389587042.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18115852574352817-2",
+   "spectacle",
+   "Petits secrets entre amis",
+   "2027-01-23T18:00:00.000Z",
+   "2027-01-23T20:00:00.000Z",
+   "Le Repaire de la Comédie",
+   "2 Place des Capucins 69001 Lyon",
+   45.76871,
+   4.83234,
+   "",
+   "Comédie de Pierre Fontes : trois amis, des années d'amitié et une vérité qui pourrait tout faire basculer. Antoine est prêt à vider son sac.",
+   "https://www.instagram.com/p/Dhf4bCcF2aV/",
+   "Instagram @repairedelacomedie",
+   "comédie",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18115852574352817.jpg",
    "Lyon"
   ],
   [
