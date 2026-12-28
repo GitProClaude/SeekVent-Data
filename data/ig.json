@@ -1,27 +1,5 @@
 [
  {
-  "uid": "ig-18078766415507944-1",
-  "titre": "Région des Lumières à Fourvière",
-  "categorie": "spectacle",
-  "style": "mapping vidéo",
-  "debut": "2026-12-27T17:45:00.000Z",
-  "fin": "2026-12-27T20:00:00.000Z",
-  "lieu": "Basilique Notre-Dame de Fourvière",
-  "adresse": "Notre-Dame de Fourvière",
-  "lat": 45.762196,
-  "lon": 4.82258,
-  "prix": "Gratuit",
-  "gratuit": true,
-  "description": "La façade de la basilique s'illumine avec la version intégrale de 12 minutes du spectacle des Allumeurs de Rêves, avec animations 3D, effets spéciaux et univers musicaux. Gratuit.",
-  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18078766415507944.jpg",
-  "lien": "https://www.instagram.com/p/DhF3aFwIP6T/",
-  "source": "Instagram @culturel_lyon",
-  "ville": "Lyon",
-  "mis_a_jour": "2026-12-23T08:13:17.300Z",
-  "texte_long": "La magie de la Fête des Lumières se prolonge à Fourvière ! ✨\n-\nDu 26 au 31 décembre, la basilique Notre-Dame de Fourvière s’illuminera de nouveau à l’occasion du festival Région des Lumières.\n-\nAprès une première présentation lors de la Fête des Lumières, le spectacle revient dans sa version intégrale de 12 minutes.\n-\nImaginée par le collectif Les Allumeurs de Rêves, cette création met à l’honneur l’audace des bâtisseurs, des Lyonnais et des artistes à travers les époques.\n-\nAnimations 3D, effets spéciaux et univers musicaux viendront transformer la façade de la basilique pendant six soirées.\n-\n📍 Basilique Notre-Dame de Fourvière\n📅 Du 26 au 31 décembre\n🕐 18:45-21:00\n🎟️ Gratuit",
-  "resume_brut": "La façade de la basilique s'illumine avec la version intégrale de 12 minutes du spectacle des Allumeurs de Rêves. Animations 3D, effets spéciaux et univers musicaux célèbrent l'audace des bâtisseurs, des Lyonnais et des artistes."
- },
- {
   "uid": "ig-18097688102215123-2",
   "titre": "Le Dîner de cons",
   "categorie": "spectacle",
