@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-28T14:02:01.842Z",
- "n": 156,
+ "maj": "2026-12-28T14:06:06.502Z",
+ "n": 158,
  "ev": [
   [
    "ig-18038154287879965",
@@ -1427,6 +1427,24 @@
    "Lyon"
   ],
   [
+   "ig-18125297480008438-1",
+   "concert",
+   "One by One (tribute FF) + Skoolsbell + Burn the Witch (tribute QOTSA)",
+   "2027-01-02T19:00:00.000Z",
+   "2027-01-02T22:00:00.000Z",
+   "Rock'n Eat",
+   "32 quai Arloing, 69009 Lyon",
+   45.77098,
+   4.81149,
+   "",
+   "Trois groupes au Rock'n Eat : One by One, hommage aux Foo Fighters, Skoolsbell, et Burn the Witch, hommage à Queens of the Stone Age.",
+   "https://www.instagram.com/p/DhfdvFYCrFQ/",
+   "Instagram @rockneat",
+   "rock, tribute",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18125297480008438.jpg",
+   "Lyon"
+  ],
+  [
    "ig-18122397389587042-1",
    "club",
    "From Detroit to Berlin #2",
@@ -2270,6 +2288,24 @@
    "Instagram @centdix.club",
    "",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18122397389587042.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-17921413635556969",
+   "club",
+   "Colonel Reyel en showcase – Soirée années 2000",
+   "2027-01-15T22:00:00.000Z",
+   "2027-01-16T03:00:00.000Z",
+   "Azar Club",
+   "52 quai Rambaud, 69002 Lyon",
+   45.73553,
+   4.81555,
+   "18€-22€",
+   "Colonel Reyel, le roi du RnB, en showcase à l'Azar Club lors d'une soirée sous le thème des années 2000, avec l'ambiance et les tubes de l'époque. Réservé aux personnes majeures.",
+   "https://www.instagram.com/reel/Dhflr7LAd2J/",
+   "Instagram @culturel_lyon",
+   "rnb, années 2000",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17921413635556969.jpg",
    "Lyon"
   ],
   [
