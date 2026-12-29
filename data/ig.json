@@ -704,6 +704,28 @@
   "resume_brut": "Jäger Party avec le mètre de Jäger Bomb (10 verres) à 40 €, en partenariat avec Red Bull et Jägermeister."
  },
  {
+  "uid": "ig-18430336150084493",
+  "titre": "Nouvel An - Chic & Choc",
+  "categorie": "bar",
+  "style": "bar festif, soirées étudiantes",
+  "debut": "2026-12-31T19:00:00.000Z",
+  "fin": "2027-01-01T00:00:00.000Z",
+  "lieu": "Les Poupées",
+  "adresse": "19 rue Désirée, 69001 Lyon",
+  "lat": 45.76844,
+  "lon": 4.83585,
+  "prix": "",
+  "gratuit": false,
+  "description": "Soirée du Nouvel An Chic & Choc aux Poupées : on vient en sa plus belle tenue, avec un détail qui ne passe pas inaperçu.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18430336150084493.jpg",
+  "lien": "https://www.instagram.com/p/Dhi1EMPKmNC/",
+  "source": "Instagram @lespoupeeslyon",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-29T20:05:59.915Z",
+  "texte_long": "NOUVEL AN - CHIC & CHOC\n\nLe 31, on compte sur toi pour sortir dans ta plus belle tenue avec le détail qui ne passera pas inaperçu 🔥\n\nNous t'attendons à partir de 20h pour toute la nuit 🥳\n\nJeudi 31 décembre - 19 rue Désirée 69001, Lyon 1er",
+  "resume_brut": "Les Poupées fêtent le Nouvel An avec une soirée Chic & Choc : on sort sa plus belle tenue avec le détail qui ne passera pas inaperçu. Rendez-vous dès 20h pour faire la fête toute la nuit au 19 rue Désirée, Lyon 1er."
+ },
+ {
   "uid": "ig-18135523538486870",
   "titre": "New Year's Party",
   "categorie": "bar",
