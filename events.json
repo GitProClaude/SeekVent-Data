@@ -1,45 +1,9 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-29T18:45:15.674Z",
+ "maj": "2026-12-29T19:02:00.676Z",
  "n": 179,
  "ev": [
-  [
-   "ig-18104993405547612",
-   "bar",
-   "Happy hour Lokace",
-   "2026-12-29T15:00:00.000Z",
-   "2026-12-29T19:00:00.000Z",
-   "Lokace",
-   "35 Avenue Jean Jaurès 69007 Lyon",
-   45.7509,
-   4.84554,
-   "Pinte à partir de 5,50 €",
-   "Happy hour au Lokace à prix réduits : blonde, blanche et IPA à la pinte, autres bières spéciales, spritz, gin tonic, mule et mocktails Vibrante et Floréale, au comptoir.",
-   "https://www.instagram.com/reel/Dhh4Z74OF0W/",
-   "Instagram @lokacebar",
-   "happy hour",
-   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18104993405547612.jpg",
-   "Lyon"
-  ],
-  [
-   "oa-43704764",
-   "spectacle",
-   "La Relève Comedy Club: Les Canuts",
-   "2026-12-29T17:00:00.000Z",
-   "2026-12-29T19:00:00.000Z",
-   "La Relève",
-   "5 rue octavio mey, 69005 Lyon",
-   45.765992,
-   4.827998,
-   "",
-   "Des artistes de La Relève testent, affinent et bousculent leurs sketchs devant le public. Séances de 4 à 6 humoristes. Déconseillé aux moins de 14 ans.",
-   "https://www.fnacspectacles.com/eventseries/la-releve-comedy-club-les-canuts-4207820/",
-   "OpenAgenda",
-   "",
-   "https://img.openagenda.com/main/1af3343ae7284d04aa09f4c05cdcc8a2.base.image.jpg",
-   "Lyon"
-  ],
   [
    "ig-18078766415507944-3",
    "spectacle",
@@ -182,6 +146,24 @@
    "Instagram @callelatino",
    "samba, latino",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18137096932702853.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-43704764",
+   "spectacle",
+   "La Relève Comedy Club: Les Canuts",
+   "2026-12-29T19:45:00.000Z",
+   "2026-12-29T21:45:00.000Z",
+   "La Relève",
+   "5 rue octavio mey, 69005 Lyon",
+   45.765992,
+   4.827998,
+   "",
+   "Des artistes de La Relève testent, affinent et bousculent leurs sketchs devant le public. Séances de 4 à 6 humoristes. Déconseillé aux moins de 14 ans.",
+   "https://www.fnacspectacles.com/eventseries/la-releve-comedy-club-les-canuts-4207820/",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/1af3343ae7284d04aa09f4c05cdcc8a2.base.image.jpg",
    "Lyon"
   ],
   [
@@ -3224,6 +3206,24 @@
    "Instagram @repairedelacomedie",
    "comédie",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18115852574352817.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18094419008278587-9",
+   "concert",
+   "Sam Quealy",
+   "2027-01-30T19:00:00.000Z",
+   "2027-01-30T22:00:00.000Z",
+   "Le Transbordeur",
+   "3 boulevard de Stalingrad, 69100 Villeurbanne",
+   45.78384,
+   4.86025,
+   "dès 29,70€",
+   "Sam Quealy termine le mois de janvier au Transbordeur, un concert à découvrir pour une fin de mois en musique.",
+   "https://www.instagram.com/p/DhaTWwykilN/",
+   "Instagram @culturel_lyon",
+   "",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18094419008278587.jpg",
    "Lyon"
   ]
  ]
