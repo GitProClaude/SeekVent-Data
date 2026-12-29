@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-29T16:02:17.130Z",
- "n": 170,
+ "maj": "2026-12-29T17:05:10.236Z",
+ "n": 177,
  "ev": [
   [
    "ig-18104993405547612",
@@ -1751,6 +1751,24 @@
    "Lyon"
   ],
   [
+   "ig-18109292399537117-7",
+   "spectacle",
+   "Les Autres",
+   "2027-01-06T19:00:00.000Z",
+   "2027-01-06T22:00:00.000Z",
+   "Maison de la Danse",
+   "8 Avenue Jean Mermoz 69008 Lyon",
+   45.73512,
+   4.87205,
+   "8€-25€",
+   "Un spectacle de danse intitulé Les Autres, présenté à la Maison de la Danse.",
+   "https://www.instagram.com/p/DhikD5qADSE/",
+   "Instagram @culturel_lyon",
+   "danse",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18109292399537117.jpg",
+   "Lyon"
+  ],
+  [
    "oa-98347767",
    "spectacle",
    "Laura Domenge - Nouveau Spectacle",
@@ -2183,6 +2201,24 @@
    "Lyon"
   ],
   [
+   "ig-18109292399537117-8",
+   "spectacle",
+   "Les Autres",
+   "2027-01-09T19:00:00.000Z",
+   "2027-01-09T22:00:00.000Z",
+   "Maison de la Danse",
+   "8 Avenue Jean Mermoz 69008 Lyon",
+   45.73512,
+   4.87205,
+   "8€-25€",
+   "Deuxième date du spectacle de danse Les Autres.",
+   "https://www.instagram.com/p/DhikD5qADSE/",
+   "Instagram @culturel_lyon",
+   "danse",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18109292399537117.jpg",
+   "Lyon"
+  ],
+  [
    "oa-15985764",
    "concert",
    "Quatuor Debussy - Les Danses hongroises déchaînées !",
@@ -2363,6 +2399,24 @@
    "Lyon"
   ],
   [
+   "ig-18109292399537117",
+   "spectacle",
+   "Drôlement bien, plateau féminin",
+   "2027-01-14T19:00:00.000Z",
+   "2027-01-14T22:00:00.000Z",
+   "Palais de la Mutualité",
+   "Palais de la Mutualité",
+   45.756632,
+   4.841311,
+   "17€",
+   "Plateau d'humour 100 % féminin réunissant plusieurs artistes sur scène pour une soirée de rire.",
+   "https://www.instagram.com/p/DhikD5qADSE/",
+   "Instagram @culturel_lyon",
+   "humour",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18109292399537117.jpg",
+   "Lyon"
+  ],
+  [
    "ig-18122397389587042-5",
    "club",
    "Azdin / Lineoutradio",
@@ -2378,6 +2432,24 @@
    "Instagram @centdix.club",
    "",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18122397389587042.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18109292399537117-1",
+   "spectacle",
+   "Liah et moi",
+   "2027-01-15T19:00:00.000Z",
+   "2027-01-15T22:00:00.000Z",
+   "Heat",
+   "Rue Francisque Collomb, 69002 Lyon",
+   45.73737,
+   4.81964,
+   "0€-30€",
+   "Le spectacle Liah et moi, à découvrir.",
+   "https://www.instagram.com/p/DhikD5qADSE/",
+   "Instagram @culturel_lyon",
+   "théâtre",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18109292399537117.jpg",
    "Lyon"
   ],
   [
@@ -2504,6 +2576,24 @@
    "Instagram @culturel_lyon",
    "rock",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18094419008278587.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18109292399537117-2",
+   "spectacle",
+   "Liah et moi",
+   "2027-01-16T19:00:00.000Z",
+   "2027-01-16T22:00:00.000Z",
+   "Heat",
+   "Rue Francisque Collomb, 69002 Lyon",
+   45.73737,
+   4.81964,
+   "0€-30€",
+   "Deuxième date du spectacle Liah et moi.",
+   "https://www.instagram.com/p/DhikD5qADSE/",
+   "Instagram @culturel_lyon",
+   "théâtre",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18109292399537117.jpg",
    "Lyon"
   ],
   [
@@ -2651,6 +2741,24 @@
    "Lyon"
   ],
   [
+   "ig-18109292399537117-5",
+   "spectacle",
+   "Le Père",
+   "2027-01-20T19:00:00.000Z",
+   "2027-01-20T22:00:00.000Z",
+   "Radiant-Bellevue",
+   "1 rue Jean Moulin, 69300 Caluire-et-Cuire",
+   45.797254,
+   4.843351,
+   "32-65€",
+   "Une pièce intitulée Le Père, à voir au Radiant-Bellevue.",
+   "https://www.instagram.com/p/DhikD5qADSE/",
+   "Instagram @culturel_lyon",
+   "théâtre",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18109292399537117.jpg",
+   "Lyon"
+  ],
+  [
    "ig-18141391033757216-1",
    "spectacle",
    "SPUNK! – Compagnie LA MAISON",
@@ -2684,6 +2792,24 @@
    "Instagram @culturel_lyon",
    "électro orientale",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18094419008278587.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18109292399537117-6",
+   "spectacle",
+   "Le Père",
+   "2027-01-21T19:00:00.000Z",
+   "2027-01-21T22:00:00.000Z",
+   "Radiant-Bellevue",
+   "1 rue Jean Moulin, 69300 Caluire-et-Cuire",
+   45.797254,
+   4.843351,
+   "32-65€",
+   "Deuxième date de la pièce Le Père.",
+   "https://www.instagram.com/p/DhikD5qADSE/",
+   "Instagram @culturel_lyon",
+   "théâtre",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18109292399537117.jpg",
    "Lyon"
   ],
   [
