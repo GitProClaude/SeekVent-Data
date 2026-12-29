@@ -286,5 +286,13 @@
   ],
   "t": "street",
   "s": 0.7641217156862744
+ },
+ "6 avenue Gaston Berger, Villeurbanne, Villeurbanne|45.783|4.870": {
+  "c": [
+   4.870677,
+   45.783486
+  ],
+  "t": "housenumber",
+  "s": 0.6816865065380213
  }
 }

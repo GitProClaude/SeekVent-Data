@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-29T18:01:55.778Z",
- "n": 178,
+ "maj": "2026-12-29T18:45:15.674Z",
+ "n": 179,
  "ev": [
   [
    "ig-18104993405547612",
@@ -2360,6 +2360,24 @@
    "OpenAgenda",
    "",
    "https://img.openagenda.com/main/c4f1683bd21d4a91be5552c8efe0c08d.base.image.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-37949792",
+   "spectacle",
+   "NOTRE-DAME DE PARIS",
+   "2027-01-12T18:19:00.000Z",
+   "2027-01-12T20:30:00.000Z",
+   "Théâtre Astrée - Université Lyon 1",
+   "6 avenue Gaston Berger, Villeurbanne",
+   45.783357,
+   4.870438,
+   "0€(tarif étudiants et -18 ans)/6€ (tarif réduit voir conditions sur le site)/12€ (tarif plein)",
+   "Adaptation de Victor Hugo : le public plonge dans le Paris du XVe siècle, entre Cour des Miracles et cathédrale, avec Esméralda, Quasimodo et Frollo. Visite tactile du décor, entrée libre sur inscription.",
+   "https://openagenda.com/villeurbanne/events/37949792_notre-dame-de-paris-9830167",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/242b597a1def418eb955f678046cb81c.base.image.jpg",
    "Lyon"
   ],
   [
