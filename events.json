@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-29T14:05:20.499Z",
- "n": 169,
+ "maj": "2026-12-29T14:06:37.926Z",
+ "n": 170,
  "ev": [
   [
    "ig-18104993405547612",
@@ -830,6 +830,24 @@
    "OpenAgenda",
    "",
    "https://img.openagenda.com/main/d8fbb7433b3d40fc8b27f3c831d2144e.base.image.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-76387319",
+   "spectacle",
+   "La Fille de Madame Angot : réveillon du 31 décembre à l’Opéra de Lyon",
+   "2026-12-31T19:00:00.000Z",
+   "2026-12-31T21:30:00.000Z",
+   "Opéra de Lyon",
+   "Place de la Comédie, 69001 Lyon",
+   45.767808,
+   4.835757,
+   "Sur réservation, tarifs annoncés de 10 € à 125 € selon catégories et disponibilités.",
+   "Opéra-comique en trois actes de Charles Lecocq, nouvelle production de Richard Brunel qui transpose l'intrigue dans le climat de mai 1968, dirigée par Karine Locatelli. Chanté en français, surtitré.",
+   "https://openagenda.com/the-place-to-be/events/76387319_la-fille-de-madame-angot-reveillon-du-31-decembre-a-lopera-de-lyon",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/74f26edb25c94eb88357039907ab04f2.base.image.jpg",
    "Lyon"
   ],
   [
