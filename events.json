@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-29T22:01:53.854Z",
- "n": 179,
+ "maj": "2026-12-29T23:05:11.413Z",
+ "n": 184,
  "ev": [
   [
    "ig-18038154287879965-1",
@@ -1589,6 +1589,24 @@
    "Lyon"
   ],
   [
+   "ig-18084332153409357",
+   "bar",
+   "Cours & soirée Kizomba / Semba avec Nacito",
+   "2027-01-05T19:00:00.000Z",
+   "2027-01-05T23:00:00.000Z",
+   "Calle Latino",
+   "3 cours de Verdun Gensoul, 69002 Lyon",
+   45.7509,
+   4.82456,
+   "10 €",
+   "Cours de Kizomba et Semba avec le professeur Nacito, suivi d'une soirée 100 % Kizomba et Semba. Ouvert aux débutants comme aux passionnés. Une boisson offerte avec le cours.",
+   "https://www.instagram.com/p/Dhi82iTIW6L/",
+   "Instagram @callelatino",
+   "kizomba, semba",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18084332153409357.jpg",
+   "Lyon"
+  ],
+  [
    "oa-25665450",
    "concert",
    "LA JAMALAZZ | MER. 06.01",
@@ -1697,6 +1715,24 @@
    "Lyon"
   ],
   [
+   "ig-17925886560243372",
+   "bar",
+   "Salsa Night – Cours initiation débutant",
+   "2027-01-06T19:30:00.000Z",
+   "2027-01-06T20:30:00.000Z",
+   "Calle Latino",
+   "3 cours de Verdun Gensoul, 69002 Lyon",
+   45.7509,
+   4.82456,
+   "10 €",
+   "Nouveau cours d'initiation à la salsa pour débutants, animé par Nathanael et Monika dans une ambiance conviviale. Une boisson au choix offerte.",
+   "https://www.instagram.com/p/Dhi8_hmILUE/",
+   "Instagram @callelatino",
+   "salsa, latino",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17925886560243372.jpg",
+   "Lyon"
+  ],
+  [
    "oa-69015176",
    "club",
    "Acid Arab live @ Transbordeur",
@@ -1748,6 +1784,24 @@
    "Instagram @radiantbellevue",
    "théâtre, vaudeville",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17975529924248795.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-17972493450214330",
+   "bar",
+   "Cours de Bachata Fusion avec Clara",
+   "2027-01-07T19:00:00.000Z",
+   "2027-01-07T20:00:00.000Z",
+   "Calle Latino",
+   "3 cours de Verdun Gensoul, 69002 Lyon",
+   45.7509,
+   4.82456,
+   "10 €",
+   "Cours évolutif de bachata fusion animé par Clara, pour apprendre, progresser et partager un bon moment. Une boisson offerte.",
+   "https://www.instagram.com/p/Dhi9KNvolMi/",
+   "Instagram @callelatino",
+   "latino",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17972493450214330.jpg",
    "Lyon"
   ],
   [
@@ -2345,6 +2399,24 @@
    "Lyon"
   ],
   [
+   "ig-18170870782495015",
+   "bar",
+   "Cours de Bachata Dominicaine avec Gaël",
+   "2027-01-13T19:00:00.000Z",
+   "2027-01-13T20:00:00.000Z",
+   "Calle Latino",
+   "3 cours de Verdun Gensoul, 69002 Lyon",
+   45.7509,
+   4.82456,
+   "10 €",
+   "Cours de bachata dominicaine animé par Gaël, avec du rythme, des sourires et de l'énergie. Une boisson au choix offerte.",
+   "https://www.instagram.com/p/Dhi9UFsoWpw/",
+   "Instagram @callelatino",
+   "latino, bachata dominicaine",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18170870782495015.jpg",
+   "Lyon"
+  ],
+  [
    "ig-18094419008278587-2",
    "concert",
    "Claudio Capéo",
@@ -2378,6 +2450,24 @@
    "Instagram @culturel_lyon",
    "humour",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18109292399537117.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18032953250702974",
+   "bar",
+   "Cours Kompa & Zouk avec Jo & Emma",
+   "2027-01-14T19:00:00.000Z",
+   "2027-01-14T20:00:00.000Z",
+   "Calle Latino",
+   "3 cours de Verdun Gensoul, 69002 Lyon",
+   45.7509,
+   4.82456,
+   "10 €",
+   "Cours de Kompa et Zouk animé par Jo et Emma, dans une ambiance chaleureuse. Une boisson offerte.",
+   "https://www.instagram.com/p/Dhi9ds8oU_K/",
+   "Instagram @callelatino",
+   "kompa, zouk",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18032953250702974.jpg",
    "Lyon"
   ],
   [
