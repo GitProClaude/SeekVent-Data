@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-29T11:06:54.202Z",
- "n": 168,
+ "maj": "2026-12-29T12:01:52.643Z",
+ "n": 169,
  "ev": [
   [
    "ig-18104993405547612",
@@ -2288,6 +2288,24 @@
    "Instagram @larayonne_",
    "rock",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18023302040957088.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-65665735",
+   "autre",
+   "12h12, l'actu de la recherche à Villeurbanne",
+   "2027-01-12T11:12:00.000Z",
+   "2027-01-12T13:12:00.000Z",
+   "Le Rize",
+   "23 Rue Valentin Hauy, 69100 Villeurbanne",
+   45.759928,
+   4.883507,
+   "",
+   "Temps d'échanges avec Hélène Balazard sur l'actualité de la recherche en sciences humaines et sociales.",
+   "https://openagenda.com/le-rize-villeurbanne/events/65665735_12h12-lactu-de-la-recherche-5740755",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/c4f1683bd21d4a91be5552c8efe0c08d.base.image.jpg",
    "Lyon"
   ],
   [
