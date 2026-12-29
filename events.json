@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-29T17:16:49.776Z",
- "n": 177,
+ "maj": "2026-12-29T18:01:55.778Z",
+ "n": 178,
  "ev": [
   [
    "ig-18104993405547612",
@@ -3188,6 +3188,24 @@
    "Instagram @larayonne_",
    "hard techno",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18023302040957088.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18115852574352817-3",
+   "spectacle",
+   "Petits secrets entre amis",
+   "2027-01-30T18:00:00.000Z",
+   "2027-01-30T20:00:00.000Z",
+   "Le Repaire de la Comédie",
+   "2 Place des Capucins 69001 Lyon",
+   45.76871,
+   4.83234,
+   "",
+   "Comédie de Pierre Fontes : trois amis, des années d'amitié et une vérité qui pourrait tout faire basculer. Antoine est prêt à vider son sac.",
+   "https://www.instagram.com/p/Dhf4bCcF2aV/",
+   "Instagram @repairedelacomedie",
+   "comédie",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18115852574352817.jpg",
    "Lyon"
   ]
  ]
