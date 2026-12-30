@@ -294,5 +294,13 @@
   ],
   "t": "housenumber",
   "s": 0.6816865065380213
+ },
+ "117 Cours Emile Zola 69100 Villeurbanne, Villeurbanne|45.771|4.874": {
+  "c": [
+   4.874404,
+   45.770556
+  ],
+  "t": "housenumber",
+  "s": 0.7120818627448978
  }
 }
