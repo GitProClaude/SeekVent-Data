@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-30T20:02:02.237Z",
- "n": 198,
+ "maj": "2026-12-30T20:06:22.474Z",
+ "n": 196,
  "ev": [
   [
    "ig-18038154287879965-2",
@@ -1823,6 +1823,24 @@
    "Lyon"
   ],
   [
+   "ig-18106587107433024",
+   "club",
+   "Le retour du jeudi : Coil, Mido, Asley",
+   "2027-01-07T21:00:00.000Z",
+   "2027-01-08T03:00:00.000Z",
+   "Techno Tank",
+   "45 rue de Gerland, 69007 Lyon",
+   45.73986,
+   4.84057,
+   "6,99 €",
+   "Coil (schranz, rave, hard-techno), Mido (hard-bounce, hard-trance, gabber) et Asley en closing hard-techno et indus. Happy hour, tattoo, photobooth, light show et mapping, 50 places gratuites avant minuit.",
+   "https://www.instagram.com/p/DhlJ2sMAPuu/",
+   "Instagram @technotank_lyon",
+   "hard-techno, schranz, hard-bounce, indus",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18106587107433024.jpg",
+   "Lyon"
+  ],
+  [
    "ig-18122397389587042-2",
    "club",
    "Open Platine MP",
@@ -3291,7 +3309,7 @@
    45.77098,
    4.81149,
    "Prix libre",
-   "Soirée metal et hardcore au Rock'n Eat avec trois groupes : Dead Kiwis, Concessions et Cynical Path.",
+   "Soirée metal et hardcore au Rock N’Eat avec Dead Kiwis, Concessions et Cynical Path.",
    "https://www.instagram.com/p/DhlFCnhqonE/",
    "Instagram @rockneat",
    "metal, hardcore",
