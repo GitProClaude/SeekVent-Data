@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-30T17:00:41.198Z",
- "n": 186,
+ "maj": "2026-12-30T17:05:27.451Z",
+ "n": 195,
  "ev": [
   [
    "ig-18104993405547612-1",
@@ -1301,6 +1301,24 @@
    "Lyon"
   ],
   [
+   "ig-18006071829104638",
+   "spectacle",
+   "Stand-up à La Relève (18h, 19h15, 20h45, 22h15)",
+   "2027-01-02T17:00:00.000Z",
+   "2027-01-02T19:00:00.000Z",
+   "La Relève",
+   "5 Rue Octavio Mey 69005 Lyon",
+   45.766,
+   4.82811,
+   "",
+   "Plusieurs spectacles de stand-up au comedy club La Relève.",
+   "https://www.instagram.com/p/DhlI41PDUGp/",
+   "Instagram @lareleve.lyon",
+   "stand-up",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18006071829104638.jpg",
+   "Lyon"
+  ],
+  [
    "ig-18097688102215123-8",
    "spectacle",
    "Le Dîner de cons",
@@ -1553,6 +1571,24 @@
    "Lyon"
   ],
   [
+   "ig-18006071829104638-1",
+   "spectacle",
+   "Stand-up à La Relève (19h15)",
+   "2027-01-05T18:15:00.000Z",
+   "2027-01-05T20:15:00.000Z",
+   "La Relève",
+   "5 Rue Octavio Mey 69005 Lyon",
+   45.766,
+   4.82811,
+   "",
+   "Séance de stand-up au comedy club La Relève.",
+   "https://www.instagram.com/p/DhlI41PDUGp/",
+   "Instagram @lareleve.lyon",
+   "stand-up",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18006071829104638.jpg",
+   "Lyon"
+  ],
+  [
    "ig-18084332153409357",
    "bar",
    "Cours & soirée Kizomba / Semba avec Nacito",
@@ -1568,6 +1604,42 @@
    "Instagram @callelatino",
    "kizomba, semba",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18084332153409357.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18006071829104638-2",
+   "spectacle",
+   "Mouataz en spectacle",
+   "2027-01-05T19:45:00.000Z",
+   "2027-01-05T21:45:00.000Z",
+   "La Relève",
+   "5 Rue Octavio Mey 69005 Lyon",
+   45.766,
+   4.82811,
+   "",
+   "Mouataz présente son spectacle à La Relève.",
+   "https://www.instagram.com/p/DhlI41PDUGp/",
+   "Instagram @lareleve.lyon",
+   "one-man-show",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18006071829104638.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18006071829104638-3",
+   "spectacle",
+   "English Comedy",
+   "2027-01-06T18:15:00.000Z",
+   "2027-01-06T20:15:00.000Z",
+   "La Relève",
+   "5 Rue Octavio Mey 69005 Lyon",
+   45.766,
+   4.82811,
+   "",
+   "Soirée de stand-up en anglais à La Relève.",
+   "https://www.instagram.com/p/DhlI41PDUGp/",
+   "Instagram @lareleve.lyon",
+   "stand-up en anglais",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18006071829104638.jpg",
    "Lyon"
   ],
   [
@@ -1697,6 +1769,24 @@
    "Lyon"
   ],
   [
+   "ig-18006071829104638-4",
+   "spectacle",
+   "Stand-up à La Relève (20h45)",
+   "2027-01-06T19:45:00.000Z",
+   "2027-01-06T21:45:00.000Z",
+   "La Relève",
+   "5 Rue Octavio Mey 69005 Lyon",
+   45.766,
+   4.82811,
+   "",
+   "Séance de stand-up au comedy club La Relève.",
+   "https://www.instagram.com/p/DhlI41PDUGp/",
+   "Instagram @lareleve.lyon",
+   "stand-up",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18006071829104638.jpg",
+   "Lyon"
+  ],
+  [
    "oa-69015176",
    "club",
    "Acid Arab live @ Transbordeur",
@@ -1712,6 +1802,24 @@
    "Shotgun via OpenAgenda",
    "",
    "https://img.openagenda.com/main/2aff6b955b4841ca88b2e3376c0ab1b0.base.image.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18006071829104638-5",
+   "spectacle",
+   "Stand-up à La Relève (19h15 et 20h45)",
+   "2027-01-07T18:15:00.000Z",
+   "2027-01-07T20:15:00.000Z",
+   "La Relève",
+   "5 Rue Octavio Mey 69005 Lyon",
+   45.766,
+   4.82811,
+   "",
+   "Deux séances de stand-up à La Relève.",
+   "https://www.instagram.com/p/DhlI41PDUGp/",
+   "Instagram @lareleve.lyon",
+   "stand-up",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18006071829104638.jpg",
    "Lyon"
   ],
   [
@@ -1802,6 +1910,24 @@
    "Instagram @abreuvoir_lyon",
    "rock, métal",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18212427085372306.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18006071829104638-6",
+   "spectacle",
+   "Stand-up à La Relève (19h15, 20h45, 22h15)",
+   "2027-01-08T18:15:00.000Z",
+   "2027-01-08T20:15:00.000Z",
+   "La Relève",
+   "5 Rue Octavio Mey 69005 Lyon",
+   45.766,
+   4.82811,
+   "",
+   "Trois séances de stand-up à La Relève.",
+   "https://www.instagram.com/p/DhlI41PDUGp/",
+   "Instagram @lareleve.lyon",
+   "stand-up",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18006071829104638.jpg",
    "Lyon"
   ],
   [
@@ -2018,6 +2144,24 @@
    "OpenAgenda",
    "",
    "https://img.openagenda.com/main/7504d223659340939562b44a984a047f.base.image.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18006071829104638-7",
+   "spectacle",
+   "Stand-up à La Relève (18h, 19h15, 20h45, 22h15)",
+   "2027-01-09T17:00:00.000Z",
+   "2027-01-09T19:00:00.000Z",
+   "La Relève",
+   "5 Rue Octavio Mey 69005 Lyon",
+   45.766,
+   4.82811,
+   "",
+   "Quatre séances de stand-up à La Relève.",
+   "https://www.instagram.com/p/DhlI41PDUGp/",
+   "Instagram @lareleve.lyon",
+   "stand-up",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18006071829104638.jpg",
    "Lyon"
   ],
   [
@@ -3080,6 +3224,24 @@
    "Instagram @rockneat",
    "psychobilly, rock",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18243207694317608.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18143791276634000",
+   "concert",
+   "Dead Kiwis + Concessions + Cynical Path",
+   "2027-01-26T18:30:00.000Z",
+   "2027-01-26T21:30:00.000Z",
+   "Rock'n Eat",
+   "32 quai Arloing, 69009 Lyon",
+   45.77098,
+   4.81149,
+   "Prix libre",
+   "Soirée metal et hardcore au Rock'n Eat avec trois groupes : Dead Kiwis, Concessions et Cynical Path.",
+   "https://www.instagram.com/p/DhlFCnhqonE/",
+   "Instagram @rockneat",
+   "metal, hardcore",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18143791276634000.jpg",
    "Lyon"
   ],
   [
