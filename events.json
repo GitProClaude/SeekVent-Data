@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-30T16:02:00.119Z",
- "n": 185,
+ "maj": "2026-12-30T17:00:41.198Z",
+ "n": 186,
  "ev": [
   [
    "ig-18104993405547612-1",
@@ -3332,6 +3332,24 @@
    "Instagram @larayonne_",
    "techno",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18023302040957088.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18003160665059830-4",
+   "club",
+   "S.society",
+   "2027-01-31T17:00:00.000Z",
+   "2027-01-31T23:00:00.000Z",
+   "Le Sucre",
+   "50 quai Rambaud, 69002 Lyon",
+   45.7381,
+   4.8168,
+   "",
+   "S.society au Sucre avec Majes, Dica en live et ENIRAM. Entrée gratuite en début de soirée, dans la limite des places disponibles.",
+   "https://www.instagram.com/p/Dhi5sTQoyQ0/",
+   "Instagram @lesucrelyon",
+   "techno, house",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18003160665059830.jpg",
    "Lyon"
   ]
  ]
