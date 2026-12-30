@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-30T11:01:56.506Z",
- "n": 182,
+ "maj": "2026-12-30T11:06:29.131Z",
+ "n": 185,
  "ev": [
   [
    "ig-18104993405547612-1",
@@ -2255,6 +2255,24 @@
    "Lyon"
   ],
   [
+   "ig-18003160665059830-1",
+   "club",
+   "S.society",
+   "2027-01-10T17:00:00.000Z",
+   "2027-01-10T23:00:00.000Z",
+   "Le Sucre",
+   "50 quai Rambaud, 69002 Lyon",
+   45.7381,
+   4.8168,
+   "",
+   "S.society au Sucre avec MARRØN, Maemm et 44hz. Entrée gratuite en début de soirée, dans la limite des places disponibles.",
+   "https://www.instagram.com/p/Dhi5sTQoyQ0/",
+   "Instagram @lesucrelyon",
+   "techno, house",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18003160665059830.jpg",
+   "Lyon"
+  ],
+  [
    "ig-18023302040957088-1",
    "concert",
    "Once Upon A Time David Bowie",
@@ -2651,6 +2669,24 @@
    "Lyon"
   ],
   [
+   "ig-18003160665059830-2",
+   "club",
+   "S.society",
+   "2027-01-17T17:00:00.000Z",
+   "2027-01-17T23:00:00.000Z",
+   "Le Sucre",
+   "50 quai Rambaud, 69002 Lyon",
+   45.7381,
+   4.8168,
+   "",
+   "S.society au Sucre avec Ignez, Justine Perry et Soām. Entrée gratuite en début de soirée, dans la limite des places disponibles.",
+   "https://www.instagram.com/p/Dhi5sTQoyQ0/",
+   "Instagram @lesucrelyon",
+   "techno, house",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18003160665059830.jpg",
+   "Lyon"
+  ],
+  [
    "ig-17961136206339790",
    "concert",
    "Concert du Labo : Yann Ponthus + Maer + Apso",
@@ -3008,6 +3044,24 @@
    "Instagram @larayonne_",
    "raï, musiques du maghreb, pop arabe",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18140880154799033.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18003160665059830-3",
+   "club",
+   "S.society",
+   "2027-01-24T17:00:00.000Z",
+   "2027-01-24T23:00:00.000Z",
+   "Le Sucre",
+   "50 quai Rambaud, 69002 Lyon",
+   45.7381,
+   4.8168,
+   "",
+   "S.society au Sucre avec 999999999 en live, Cocox et CNTRL. Entrée gratuite en début de soirée, dans la limite des places disponibles.",
+   "https://www.instagram.com/p/Dhi5sTQoyQ0/",
+   "Instagram @lesucrelyon",
+   "techno, house",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18003160665059830.jpg",
    "Lyon"
   ],
   [
