@@ -42,27 +42,6 @@
   "mis_a_jour": "2026-12-30T17:06:14.698Z"
  },
  {
-  "uid": "oa-43704764",
-  "titre": "La Relève Comedy Club: Les Canuts",
-  "categorie": "spectacle",
-  "debut": "2026-12-30T17:00:00.000Z",
-  "fin": "2026-12-30T19:00:00.000Z",
-  "lieu": "La Releve",
-  "adresse": "5 rue octavio mey, 69005, LYON, LYON",
-  "lat": 45.765992,
-  "lon": 4.827998,
-  "prix": "",
-  "gratuit": false,
-  "description": "Des artistes de La Relève testent, affinent et bousculent leurs sketchs devant le public. Séances de 4 à 6 humoristes. Déconseillé aux moins de 14 ans.",
-  "texte_long": "Découvrez nos artistes talentueux qui viennent tester, affiner et bousculer leurs sketchs. Sortie au chapeau pour les artistes. Arrivée 30 minutes avant le début du spectacle. Bar / food sur place (pas de restauration en salle, vous pouvez vous restaurer avant ou après le spectacle côté bar) Les séances proposent de 4 à 6 humoristes par séance. Les organisateurs se réservent le droit de placer les retardataires sur la session suivante ou de refuser toute personne n'étant pas arrivée au minimum 10 minutes avant l'heure indiquée. Déconseillé aux moins de 14 ans.",
-  "image": "https://img.openagenda.com/main/1af3343ae7284d04aa09f4c05cdcc8a2.base.image.jpg",
-  "lien": "https://www.fnacspectacles.com/eventseries/la-releve-comedy-club-les-canuts-4207820/",
-  "source": "OpenAgenda",
-  "style": "",
-  "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.466Z"
- },
- {
   "uid": "oa-47316906",
   "titre": "La Relève Comedy Club: Stand Out",
   "categorie": "spectacle",
@@ -81,7 +60,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.467Z"
+  "mis_a_jour": "2026-12-30T19:01:56.460Z"
  },
  {
   "uid": "oa-7216942",
@@ -102,7 +81,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.468Z"
+  "mis_a_jour": "2026-12-30T19:01:56.462Z"
  },
  {
   "uid": "oa-10093877",
@@ -123,7 +102,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.468Z"
+  "mis_a_jour": "2026-12-30T19:01:56.462Z"
  },
  {
   "uid": "oa-94226853",
@@ -144,7 +123,28 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.468Z"
+  "mis_a_jour": "2026-12-30T19:01:56.463Z"
+ },
+ {
+  "uid": "oa-43704764",
+  "titre": "La Relève Comedy Club: Les Canuts",
+  "categorie": "spectacle",
+  "debut": "2026-12-30T19:45:00.000Z",
+  "fin": "2026-12-30T21:45:00.000Z",
+  "lieu": "La Releve",
+  "adresse": "5 rue octavio mey, 69005, LYON, LYON",
+  "lat": 45.765992,
+  "lon": 4.827998,
+  "prix": "",
+  "gratuit": false,
+  "description": "Des artistes de La Relève testent, affinent et bousculent leurs sketchs devant le public. Séances de 4 à 6 humoristes. Déconseillé aux moins de 14 ans.",
+  "texte_long": "Découvrez nos artistes talentueux qui viennent tester, affiner et bousculer leurs sketchs. Sortie au chapeau pour les artistes. Arrivée 30 minutes avant le début du spectacle. Bar / food sur place (pas de restauration en salle, vous pouvez vous restaurer avant ou après le spectacle côté bar) Les séances proposent de 4 à 6 humoristes par séance. Les organisateurs se réservent le droit de placer les retardataires sur la session suivante ou de refuser toute personne n'étant pas arrivée au minimum 10 minutes avant l'heure indiquée. Déconseillé aux moins de 14 ans.",
+  "image": "https://img.openagenda.com/main/1af3343ae7284d04aa09f4c05cdcc8a2.base.image.jpg",
+  "lien": "https://www.fnacspectacles.com/eventseries/la-releve-comedy-club-les-canuts-4207820/",
+  "source": "OpenAgenda",
+  "style": "",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-30T19:01:56.463Z"
  },
  {
   "uid": "oa-93531186",
@@ -165,7 +165,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.469Z"
+  "mis_a_jour": "2026-12-30T19:01:56.465Z"
  },
  {
   "uid": "oa-10984218",
@@ -186,7 +186,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.469Z"
+  "mis_a_jour": "2026-12-30T19:01:56.465Z"
  },
  {
   "uid": "oa-13270277",
@@ -207,7 +207,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.469Z"
+  "mis_a_jour": "2026-12-30T19:01:56.465Z"
  },
  {
   "uid": "oa-1479090",
@@ -228,7 +228,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.475Z"
+  "mis_a_jour": "2026-12-30T19:01:56.474Z"
  },
  {
   "uid": "oa-17318138",
@@ -249,7 +249,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.470Z"
+  "mis_a_jour": "2026-12-30T19:01:56.465Z"
  },
  {
   "uid": "oa-3826415",
@@ -270,7 +270,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.470Z"
+  "mis_a_jour": "2026-12-30T19:01:56.465Z"
  },
  {
   "uid": "oa-92081965",
@@ -291,7 +291,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.470Z"
+  "mis_a_jour": "2026-12-30T19:01:56.465Z"
  },
  {
   "uid": "oa-628313",
@@ -312,7 +312,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.470Z"
+  "mis_a_jour": "2026-12-30T19:01:56.465Z"
  },
  {
   "uid": "oa-51679844",
@@ -333,7 +333,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.470Z"
+  "mis_a_jour": "2026-12-30T19:01:56.466Z"
  },
  {
   "uid": "oa-22129611",
@@ -354,7 +354,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.470Z"
+  "mis_a_jour": "2026-12-30T19:01:56.466Z"
  },
  {
   "uid": "oa-42415523",
@@ -375,7 +375,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.470Z"
+  "mis_a_jour": "2026-12-30T19:01:56.466Z"
  },
  {
   "uid": "oa-70413118",
@@ -396,7 +396,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.470Z"
+  "mis_a_jour": "2026-12-30T19:01:56.466Z"
  },
  {
   "uid": "oa-44558091",
@@ -417,7 +417,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.470Z"
+  "mis_a_jour": "2026-12-30T19:01:56.466Z"
  },
  {
   "uid": "oa-15308984",
@@ -438,7 +438,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.471Z"
+  "mis_a_jour": "2026-12-30T19:01:56.466Z"
  },
  {
   "uid": "oa-79226076",
@@ -459,7 +459,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.471Z"
+  "mis_a_jour": "2026-12-30T19:01:56.466Z"
  },
  {
   "uid": "oa-21342268",
@@ -480,7 +480,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.471Z"
+  "mis_a_jour": "2026-12-30T19:01:56.466Z"
  },
  {
   "uid": "oa-77443133",
@@ -501,7 +501,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.471Z"
+  "mis_a_jour": "2026-12-30T19:01:56.466Z"
  },
  {
   "uid": "oa-76387319",
@@ -522,7 +522,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.476Z"
+  "mis_a_jour": "2026-12-30T19:01:56.475Z"
  },
  {
   "uid": "oa-65759567",
@@ -543,7 +543,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.471Z"
+  "mis_a_jour": "2026-12-30T19:01:56.466Z"
  },
  {
   "uid": "oa-99487432",
@@ -564,7 +564,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.471Z"
+  "mis_a_jour": "2026-12-30T19:01:56.466Z"
  },
  {
   "uid": "oa-8131626",
@@ -585,7 +585,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.471Z"
+  "mis_a_jour": "2026-12-30T19:01:56.466Z"
  },
  {
   "uid": "oa-35316981",
@@ -606,7 +606,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.471Z"
+  "mis_a_jour": "2026-12-30T19:01:56.466Z"
  },
  {
   "uid": "oa-71362235",
@@ -627,7 +627,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.471Z"
+  "mis_a_jour": "2026-12-30T19:01:56.466Z"
  },
  {
   "uid": "oa-72585866",
@@ -648,7 +648,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.471Z"
+  "mis_a_jour": "2026-12-30T19:01:56.466Z"
  },
  {
   "uid": "oa-86887629",
@@ -669,7 +669,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.471Z"
+  "mis_a_jour": "2026-12-30T19:01:56.467Z"
  },
  {
   "uid": "oa-46310204",
@@ -690,7 +690,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.471Z"
+  "mis_a_jour": "2026-12-30T19:01:56.467Z"
  },
  {
   "uid": "oa-95119010",
@@ -711,7 +711,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.471Z"
+  "mis_a_jour": "2026-12-30T19:01:56.467Z"
  },
  {
   "uid": "oa-8094752",
@@ -732,7 +732,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.472Z"
+  "mis_a_jour": "2026-12-30T19:01:56.467Z"
  },
  {
   "uid": "oa-55675767",
@@ -753,7 +753,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.472Z"
+  "mis_a_jour": "2026-12-30T19:01:56.468Z"
  },
  {
   "uid": "oa-85321307",
@@ -774,7 +774,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.475Z"
+  "mis_a_jour": "2026-12-30T19:01:56.474Z"
  },
  {
   "uid": "oa-98359919",
@@ -795,7 +795,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.475Z"
+  "mis_a_jour": "2026-12-30T19:01:56.474Z"
  },
  {
   "uid": "oa-84640324",
@@ -816,7 +816,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.475Z"
+  "mis_a_jour": "2026-12-30T19:01:56.473Z"
  },
  {
   "uid": "oa-25665450",
@@ -837,7 +837,7 @@
   "source": "Shotgun via OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.465Z"
+  "mis_a_jour": "2026-12-30T19:01:56.458Z"
  },
  {
   "uid": "oa-23051606",
@@ -858,7 +858,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.475Z"
+  "mis_a_jour": "2026-12-30T19:01:56.473Z"
  },
  {
   "uid": "oa-98347767",
@@ -879,7 +879,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.472Z"
+  "mis_a_jour": "2026-12-30T19:01:56.468Z"
  },
  {
   "uid": "oa-7470208",
@@ -900,7 +900,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.472Z"
+  "mis_a_jour": "2026-12-30T19:01:56.469Z"
  },
  {
   "uid": "oa-69015176",
@@ -921,7 +921,7 @@
   "source": "Shotgun via OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.465Z"
+  "mis_a_jour": "2026-12-30T19:01:56.459Z"
  },
  {
   "uid": "oa-297865",
@@ -942,7 +942,7 @@
   "source": "Shotgun via OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.466Z"
+  "mis_a_jour": "2026-12-30T19:01:56.459Z"
  },
  {
   "uid": "oa-18588048",
@@ -963,7 +963,7 @@
   "source": "Shotgun via OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.466Z"
+  "mis_a_jour": "2026-12-30T19:01:56.459Z"
  },
  {
   "uid": "oa-4312403",
@@ -984,7 +984,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.472Z"
+  "mis_a_jour": "2026-12-30T19:01:56.469Z"
  },
  {
   "uid": "oa-19497505",
@@ -1005,7 +1005,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.472Z"
+  "mis_a_jour": "2026-12-30T19:01:56.469Z"
  },
  {
   "uid": "oa-28842290",
@@ -1026,7 +1026,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.472Z"
+  "mis_a_jour": "2026-12-30T19:01:56.469Z"
  },
  {
   "uid": "oa-92846211",
@@ -1047,7 +1047,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.473Z"
+  "mis_a_jour": "2026-12-30T19:01:56.469Z"
  },
  {
   "uid": "oa-58630877",
@@ -1068,7 +1068,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.474Z"
+  "mis_a_jour": "2026-12-30T19:01:56.472Z"
  },
  {
   "uid": "oa-68926329",
@@ -1089,7 +1089,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.474Z"
+  "mis_a_jour": "2026-12-30T19:01:56.472Z"
  },
  {
   "uid": "oa-29532835",
@@ -1110,7 +1110,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.473Z"
+  "mis_a_jour": "2026-12-30T19:01:56.469Z"
  },
  {
   "uid": "oa-64535235",
@@ -1131,7 +1131,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.473Z"
+  "mis_a_jour": "2026-12-30T19:01:56.470Z"
  },
  {
   "uid": "oa-84152162",
@@ -1152,7 +1152,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.473Z"
+  "mis_a_jour": "2026-12-30T19:01:56.470Z"
  },
  {
   "uid": "oa-15985764",
@@ -1173,7 +1173,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.473Z"
+  "mis_a_jour": "2026-12-30T19:01:56.470Z"
  },
  {
   "uid": "oa-39137101",
@@ -1194,7 +1194,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.473Z"
+  "mis_a_jour": "2026-12-30T19:01:56.470Z"
  },
  {
   "uid": "oa-41879964",
@@ -1215,7 +1215,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.473Z"
+  "mis_a_jour": "2026-12-30T19:01:56.470Z"
  },
  {
   "uid": "oa-3069254",
@@ -1236,7 +1236,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.475Z"
+  "mis_a_jour": "2026-12-30T19:01:56.474Z"
  },
  {
   "uid": "oa-9729412",
@@ -1257,7 +1257,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.473Z"
+  "mis_a_jour": "2026-12-30T19:01:56.470Z"
  },
  {
   "uid": "oa-97202674",
@@ -1278,7 +1278,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.473Z"
+  "mis_a_jour": "2026-12-30T19:01:56.470Z"
  },
  {
   "uid": "oa-65665735",
@@ -1299,7 +1299,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.476Z"
+  "mis_a_jour": "2026-12-30T19:01:56.475Z"
  },
  {
   "uid": "oa-37949792",
@@ -1320,7 +1320,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.476Z"
+  "mis_a_jour": "2026-12-30T19:01:56.475Z"
  },
  {
   "uid": "oa-60831099",
@@ -1341,7 +1341,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.473Z"
+  "mis_a_jour": "2026-12-30T19:01:56.470Z"
  },
  {
   "uid": "oa-38916768",
@@ -1362,6 +1362,69 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-30T18:01:52.473Z"
+  "mis_a_jour": "2026-12-30T19:01:56.470Z"
+ },
+ {
+  "uid": "oa-21023343",
+  "titre": "Il Était Une Fois... Ennio Morricone & Nino Rota",
+  "categorie": "concert",
+  "debut": "2027-01-13T19:00:00.000Z",
+  "fin": "2027-01-13T21:00:00.000Z",
+  "lieu": "L'Amphithéâtre 3000",
+  "adresse": "10, Quai Charles De Gaulle, 69006, LYON, LYON",
+  "lat": 45.785059,
+  "lon": 4.857994,
+  "prix": "Tarif : 65,00 € - 105,00 €",
+  "gratuit": false,
+  "description": "Concert live des plus grands thèmes de Morricone et Rota, sans projection de films, joué par un orchestre symphonique dirigé par Marcello Rota. Solistes : Ludovico Fulci, Nello Salza et Susanna Rigacci.",
+  "texte_long": "Ce spectacle n'est pas un ciné-concert. Les images des films ne seront pas diffusées. UN CONCERT UNIQUEVous serez amenés à vivre une soirée unique/vive/riche en émotions en écoutant en « live » les meilleurs titres de Morricone et Rota et en redécouvrant leurs thèmes éternels.Marcello Rota, Chef d’Orchestre à la renommée mondiale, est à l’initiative de la création de ce projet.Les musiques seront interprétées par des Solistes reconnus mondialement et dont l’histoire du cinéma italien et du monde n’a plus de secrets, qui, sous la direction magistrale du Maestro Morricone ont donné plus de 500 concerts sur tous les continents. Musique de films :\"LE PARRAIN\", \"LE BON, LA BRUTE ET LE TRUAND\", \"LE PROFESSIONEL\", \"IL ÉTAIT UNE FOIS EN AMÉRIQUE\", \"LA PIOVRA\" ET D'AUTRES... Interprété par l’Orchestre Symphonique : Dirigé par MARCELLO ROTA (ITALIE)Soliste: LUDOVICO FULCI, NELLO SALZA, SUSANNA RIGACCI (ITALIE) Rencontre avec Ennio Morricone et Nino RotaAujourd’hui les deux hommes sont considérés comme deux icones absolues de la musique de film.Le spectacle retrace les moments les plus importants de la carrière des deux compositeurs ; Des illustres chansons des années 60 aux mélodies écrites pour les films de Sergio Leone et celles créées pour Hollywood. Interprètes :Marcello Rota (Chef d’orchestre)L’artiste s’est produit dans les plus prestigieuses salles de concert d’Europe depuis 1995. Il a dirigé de nombreux orchestres comme celui de San Carlo à Naples, du Théâtre Massimo à Palerme, de l’Enti Arena à Vérone, l’Orchestre National Italien, l’Orchestre Philarmonique Italo-Suisse et l’Opéra d’État de Munich.Susanna RigacciLa chanteuse suédoise d’origine italienne formée au conservatoire Luigi Cherubini de Florence. Ses prestations dans les musiques des films de Morricone comme « Le bon, la bête et le truand », « Il était une fois dans l’Ouest » ou « Une poignée de dynamite » l’ont rendu mondialement connu.Ludovico FulciDiplômé de piano des Conservatoires Santa Cécilia et Licinio Refice de Frosinone. Il débute sa carrière dans la musique de film en 1987, d’abord en tant que pianiste et claviériste puis, il devient arrangeur et travaille avec la plupart des plus illustres compositeurs de musique de film.Nello SalzaIl étudie la trompette au Conservatoire de Santa Cécilia à Rome. Il débute sa carrière dans l’Orchestre du Théâtre San Carlo de Naples puis, il travaille pour l’Opéra de Rome. Aujourd’hui, il est Premier trompettiste de l’Académie Nationale de Sicile, de l’Or",
+  "image": "https://img.openagenda.com/main/194d95db1f0845198a50a2e100b706c0.base.image.jpg",
+  "lien": "https://www.fnacspectacles.com/artist/ennio-morricone/il-etait-une-fois-ennio-morricone-nino-rota-3819066/",
+  "source": "OpenAgenda",
+  "style": "",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-30T19:01:56.471Z"
+ },
+ {
+  "uid": "oa-43339585",
+  "titre": "One Night of Queen - Wembley Show",
+  "categorie": "autre",
+  "debut": "2027-01-13T19:00:00.000Z",
+  "fin": "2027-01-13T21:00:00.000Z",
+  "lieu": "Halle Tony Garnier",
+  "adresse": "20, Place Docteurs Mérieux, 69007, LYON, LYON",
+  "lat": 45.731366,
+  "lon": 4.825486,
+  "prix": "",
+  "gratuit": false,
+  "description": "Gary Mullen reprend le concert mythique de Queen à Wembley en 1986, avec des moyens techniques gigantesques, des light shows, un podium central et des tenues de scène.",
+  "texte_long": ". ONE NIGHT OF QUEEN WEMBLEY 86 QUEEN comme vous ne l’avez jamais vu… ! GARY MULLEN à la tête de son nouveau ONE NIGHT OF QUEEN Le plus grand tribute de QUEEN au Monde, revient en France après une tournée Américaine triomphale avec son spectacle hors-normes : « WEMBLEY 86 » Et oui !! Ce n’est rien de moins que le concert mythique de Wembley 1986 qui arrive chez vous ! Imaginez des moyens techniques gigantesques, une scénographie exacte, des light shows, un podium central, des tenues grandioses et cette voix unique d’un Freddy charismatique maître de cérémonie d’un spectacle tout à la démesure de cet immense groupe, pour nous retrouver tous ensemble comme à Wembley. Gary Mullen est Freddie Mercury avec tant d’intensité que les membres du groupe originels eux-mêmes l’ont salué comme le digne héritier de leur chanteur iconique. Rappelez-vous ! le concert débuta par l’apparition de Freddie, drapé dans sa cape d’hermine et coiffé de sa couronne iconique, entonnant « God Save the Queen » devant 70 000 spectateurs ! Personne alors ne se doutait qu’on allait vivre un moment historique de l’histoire du rock. Alors qu’importe que nous ne soyons pas un soir d’été, nous sentirons quand même le sol trembler sous nos pieds et nos cœurs battre à l’unisson de notre passion pour Queen ! 40 ans après, vous aussi pourrez dire : « j’y étais » ! Grâce au talent et à la démesure de la plus imposante production de spectacle jamais présentée par un tribute de QUEEN. ONE NIGHT OF QUEEN est tout simplement le meilleur show de QUEEN au monde depuis QUEEN !!!..",
+  "image": "https://img.openagenda.com/main/cfcc5e70ed1b40959549b57447a21d62.base.image.jpg",
+  "lien": "https://www.fnacspectacles.com/artist/one-night-of-queen/one-night-of-queen-wembley-show-3876163/",
+  "source": "OpenAgenda",
+  "style": "",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-30T19:01:56.471Z"
+ },
+ {
+  "uid": "oa-12402929",
+  "titre": "ONE NIGHT OF QUEEN",
+  "categorie": "autre",
+  "debut": "2027-01-13T19:00:00.000Z",
+  "fin": "2027-01-13T21:00:00.000Z",
+  "lieu": "Halle Tony Garnier",
+  "adresse": "20 place docteurs Merieux 69007 LYON, LYON",
+  "lat": 45.731366,
+  "lon": 4.825486,
+  "prix": "Tarif : 24,50 € - 82,00 €",
+  "gratuit": false,
+  "description": "Gary Mullen et son groupe The Works reprennent les tubes de Queen dans un spectacle de plus de deux heures, dont Bohemian Rhapsody, Under Pressure et I want to break free.",
+  "texte_long": "ONE NIGHT OF QUEEN\nTHE WORKS TOUR\n\nTHE SHOW MUST GO ON...\nAprès le triomphe des tournées 2022-2023 et 2024 et ses 350 000 billets vendus dans l'hexagone, c'est un Gary Mullen au sommet de son art, plus virtuose et performant que jamais, qui revient à la conquête de la France avec son groupe THE WORKS pour nous plonger dans l'Univers de sa « Majesté » et une scénographie grandiose ! \n\nONE NIGHT OF QUEEN est plus que jamais, LE spectacle hommage à QUEEN le plus authentique, le plus abouti et le plus impressionnant qui n'ait jamais été présenté sur scène. Reprenant les tubes les plus légendaires du groupe mythique durant un spectacle fascinant de plus de deux heures, vous serez emporté par la magie et la puissance de Bohemian Rhapsody, A kind of Magic, Friends will be Friends, Under Pressure, One Vision, Somebody to love, I want to break Free...\n\nDans un show d'une qualité extraordinaire, Gary Mullen est véritablement la réincarnation et le sosie vocal et physique de Freddie Mercury. Avec son groupe The Works, il réussit l'incroyable pari de ressusciter la force et la virtuosité de ce groupe légendaire que fut QUEEN. \n\nBrian May, guitariste légendaire de Queen, certifie que Gary Mullen, non seulement dans sa performance scénique mais également dans sa voix, « est bien le digne héritier de l'excessif Freddie Mercury ».\n\nONE NIGHT OF QUEEN EST SANS CONTESTE LE MEILLEUR SHOW DE QUEEN DEPUIS QUEEN !\n\nRichard Walter Productions (licence n°R-2022006816 - R2022008495)",
+  "image": "https://img.openagenda.com/main/a6cee3bff5d74c3dba3908ba72295499.base.image.jpg",
+  "lien": "https://www.seetickets.com/fr/d/event/one-night-of-queen/halle-tony-garnier/11057181",
+  "source": "OpenAgenda",
+  "style": "",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-30T19:01:56.473Z"
  }
 ]
