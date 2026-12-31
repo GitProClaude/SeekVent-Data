@@ -273,27 +273,6 @@
   "mis_a_jour": "2026-12-31T21:01:56.897Z"
  },
  {
-  "uid": "oa-65759567",
-  "titre": "Le Mari de ma Femme - Tournée",
-  "categorie": "soiree",
-  "debut": "2026-12-31T19:30:00.000Z",
-  "fin": "2026-12-31T21:30:00.000Z",
-  "lieu": "THEATRE A L'OUEST - LYON",
-  "adresse": "2 AVENUE SIMONE VEIL, 69150, DECINES CHARPIEU, DECINES CHARPIEU",
-  "lat": 45.76826,
-  "lon": 4.979795,
-  "prix": "",
-  "gratuit": false,
-  "description": "Le soir de leur dixième anniversaire de mariage, Victor découvre l'arrivée imminente de Antonio, l'ex-mari de sa femme France, ancien taulard qui ignore leur remariage. Les situations rocambolesques s'enchaînent.",
-  "texte_long": "Le soir de sa dixième année de mariage, Victor apprend soudainement l’existence de l’ex-mari de sa femme, et surtout son arrivée imminente !Lors de cette soirée, France, sa femme, lui révèle également qu’Antonio, son ex-mari et accessoirement ancien taulard, ignore l’existence de son remariage.Pour Victor, ce n’est que le début des ennuis, car le tueur d’origine sicilienne et sa femme n’ont jamais réellement divorcé ! Dans le but de protéger son couple et la vie de son mari, France a justifié pendant dix ans la présence de Victor chez elle en le faisant passer pour un colocataire gay, le rendant par ce stratagème inoffensif aux yeux jaloux d’Antonio.Mais rien ne peut se passer si facilement et les situations les plus rocambolesques vont s’enchaîner, faisant vivre à France et à Victor un dixième anniversaire de mariage pour le moins mémorable.",
-  "image": "https://img.openagenda.com/main/bced3baf96bb48ae9b0679c8e32bfaba.base.image.jpg",
-  "lien": "https://www.fnacspectacles.com/artist/le-mari-de-ma-femme/",
-  "source": "OpenAgenda",
-  "style": "",
-  "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.886Z"
- },
- {
   "uid": "oa-99487432",
   "titre": "C'est Décidé, Je deviens une connasse - Le Rideau Rouge - Lyon",
   "categorie": "spectacle",
@@ -334,27 +313,6 @@
   "style": "",
   "ville": "Lyon",
   "mis_a_jour": "2026-12-31T21:01:56.888Z"
- },
- {
-  "uid": "oa-70413118",
-  "titre": "Cabaret Burlesque Klub",
-  "categorie": "autre",
-  "debut": "2026-12-31T20:00:00.000Z",
-  "fin": "2026-12-31T22:00:00.000Z",
-  "lieu": "Acte 2 Théâtre",
-  "adresse": "32, quai Arloing, 69009, LYON, LYON",
-  "lat": 45.77106,
-  "lon": 4.811561,
-  "prix": "",
-  "gratuit": false,
-  "description": "Cabaret néo-burlesque de Valentina del Pearls avec Froufrou D'absinthe, Haydee, Lolaloo Des Bois, Madame Plum'ti et Miss Glitter Painkiller, mêlant effeuillage, humour et sensualité.",
-  "texte_long": "Présenté par Acte 2 ThéâtrePour le Nouvel An, osez un réveillon glamour, drôle et délicieusement déjanté !Le 31 décembre, le célèbre Cabaret Burlesque de Valentina del Pearls revient à Lyon pour une soirée exceptionnelle à l'Acte 2 Théâtre !Plumes, paillettes, humour et sensualité : embarquez pour un voyage haut en couleur dans l'univers extravagant du néo-burlesque. Sur scène, des artistes aussi audacieuses que talentueuses revisitent l'art de l'effeuillage avec fantaisie, élégance et une bonne dose d'autodérision.Entre glamour rétro et modernité insolente, chaque numéro réserve son lot de surprises, de rires et d'émotions. Un cabaret libre, joyeux et impertinent, où toutes les féminités sont célébrées !Avec Froufrou D'absinthe, Haydee, Lolaloo Des Bois, Madame Plum'ti ET Miss Glitter Painkiller",
-  "image": "https://img.openagenda.com/main/663a5f44e5e64336ad827707869db86f.base.image.jpg",
-  "lien": "https://www.fnacspectacles.com/artist/cabaret-burlesque-klub/",
-  "source": "OpenAgenda",
-  "style": "",
-  "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.887Z"
  },
  {
   "uid": "oa-1479090",
@@ -417,7 +375,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.888Z"
+  "mis_a_jour": "2026-12-31T22:01:50.247Z"
  },
  {
   "uid": "oa-92081965",
@@ -438,7 +396,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.889Z"
+  "mis_a_jour": "2026-12-31T22:01:50.249Z"
  },
  {
   "uid": "oa-35316981",
@@ -459,7 +417,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.888Z"
+  "mis_a_jour": "2026-12-31T22:01:50.248Z"
  },
  {
   "uid": "oa-71362235",
@@ -480,7 +438,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.889Z"
+  "mis_a_jour": "2026-12-31T22:01:50.249Z"
  },
  {
   "uid": "oa-72585866",
@@ -501,7 +459,49 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.889Z"
+  "mis_a_jour": "2026-12-31T22:01:50.250Z"
+ },
+ {
+  "uid": "oa-65759567",
+  "titre": "Le Mari de ma Femme - Tournée",
+  "categorie": "soiree",
+  "debut": "2026-12-31T22:00:00.000Z",
+  "fin": "2027-01-01T00:00:00.000Z",
+  "lieu": "THEATRE A L'OUEST - LYON",
+  "adresse": "2 AVENUE SIMONE VEIL, 69150, DECINES CHARPIEU, DECINES CHARPIEU",
+  "lat": 45.76826,
+  "lon": 4.979795,
+  "prix": "",
+  "gratuit": false,
+  "description": "Le soir de leur dixième anniversaire de mariage, Victor découvre l'arrivée imminente de Antonio, l'ex-mari de sa femme France, ancien taulard qui ignore leur remariage. Les situations rocambolesques s'enchaînent.",
+  "texte_long": "Le soir de sa dixième année de mariage, Victor apprend soudainement l’existence de l’ex-mari de sa femme, et surtout son arrivée imminente !Lors de cette soirée, France, sa femme, lui révèle également qu’Antonio, son ex-mari et accessoirement ancien taulard, ignore l’existence de son remariage.Pour Victor, ce n’est que le début des ennuis, car le tueur d’origine sicilienne et sa femme n’ont jamais réellement divorcé ! Dans le but de protéger son couple et la vie de son mari, France a justifié pendant dix ans la présence de Victor chez elle en le faisant passer pour un colocataire gay, le rendant par ce stratagème inoffensif aux yeux jaloux d’Antonio.Mais rien ne peut se passer si facilement et les situations les plus rocambolesques vont s’enchaîner, faisant vivre à France et à Victor un dixième anniversaire de mariage pour le moins mémorable.",
+  "image": "https://img.openagenda.com/main/bced3baf96bb48ae9b0679c8e32bfaba.base.image.jpg",
+  "lien": "https://www.fnacspectacles.com/artist/le-mari-de-ma-femme/",
+  "source": "OpenAgenda",
+  "style": "",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-31T22:01:50.250Z"
+ },
+ {
+  "uid": "oa-70413118",
+  "titre": "Cabaret Burlesque Klub",
+  "categorie": "autre",
+  "debut": "2026-12-31T22:00:00.000Z",
+  "fin": "2027-01-01T00:00:00.000Z",
+  "lieu": "Acte 2 Théâtre",
+  "adresse": "32, quai Arloing, 69009, LYON, LYON",
+  "lat": 45.77106,
+  "lon": 4.811561,
+  "prix": "",
+  "gratuit": false,
+  "description": "Cabaret néo-burlesque de Valentina del Pearls avec Froufrou D'absinthe, Haydee, Lolaloo Des Bois, Madame Plum'ti et Miss Glitter Painkiller, mêlant effeuillage, humour et sensualité.",
+  "texte_long": "Présenté par Acte 2 ThéâtrePour le Nouvel An, osez un réveillon glamour, drôle et délicieusement déjanté !Le 31 décembre, le célèbre Cabaret Burlesque de Valentina del Pearls revient à Lyon pour une soirée exceptionnelle à l'Acte 2 Théâtre !Plumes, paillettes, humour et sensualité : embarquez pour un voyage haut en couleur dans l'univers extravagant du néo-burlesque. Sur scène, des artistes aussi audacieuses que talentueuses revisitent l'art de l'effeuillage avec fantaisie, élégance et une bonne dose d'autodérision.Entre glamour rétro et modernité insolente, chaque numéro réserve son lot de surprises, de rires et d'émotions. Un cabaret libre, joyeux et impertinent, où toutes les féminités sont célébrées !Avec Froufrou D'absinthe, Haydee, Lolaloo Des Bois, Madame Plum'ti ET Miss Glitter Painkiller",
+  "image": "https://img.openagenda.com/main/663a5f44e5e64336ad827707869db86f.base.image.jpg",
+  "lien": "https://www.fnacspectacles.com/artist/cabaret-burlesque-klub/",
+  "source": "OpenAgenda",
+  "style": "",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-31T22:01:50.250Z"
  },
  {
   "uid": "oa-86887629",
@@ -522,7 +522,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.889Z"
+  "mis_a_jour": "2026-12-31T22:01:50.250Z"
  },
  {
   "uid": "oa-46310204",
@@ -543,7 +543,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.890Z"
+  "mis_a_jour": "2026-12-31T22:01:50.251Z"
  },
  {
   "uid": "oa-93531186",
@@ -564,7 +564,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.890Z"
+  "mis_a_jour": "2026-12-31T22:01:50.251Z"
  },
  {
   "uid": "oa-95119010",
@@ -585,7 +585,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.890Z"
+  "mis_a_jour": "2026-12-31T22:01:50.251Z"
  },
  {
   "uid": "oa-10093877",
@@ -606,7 +606,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.890Z"
+  "mis_a_jour": "2026-12-31T22:01:50.252Z"
  },
  {
   "uid": "oa-8094752",
@@ -627,7 +627,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.890Z"
+  "mis_a_jour": "2026-12-31T22:01:50.252Z"
  },
  {
   "uid": "oa-55675767",
@@ -648,7 +648,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.890Z"
+  "mis_a_jour": "2026-12-31T22:01:50.252Z"
  },
  {
   "uid": "oa-85321307",
@@ -669,7 +669,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.897Z"
+  "mis_a_jour": "2026-12-31T22:01:50.258Z"
  },
  {
   "uid": "oa-98359919",
@@ -690,7 +690,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.897Z"
+  "mis_a_jour": "2026-12-31T22:01:50.258Z"
  },
  {
   "uid": "oa-84640324",
@@ -711,7 +711,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.895Z"
+  "mis_a_jour": "2026-12-31T22:01:50.256Z"
  },
  {
   "uid": "oa-25665450",
@@ -732,7 +732,7 @@
   "source": "Shotgun via OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.884Z"
+  "mis_a_jour": "2026-12-31T22:01:50.245Z"
  },
  {
   "uid": "oa-23051606",
@@ -753,7 +753,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.895Z"
+  "mis_a_jour": "2026-12-31T22:01:50.257Z"
  },
  {
   "uid": "oa-98347767",
@@ -774,7 +774,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.891Z"
+  "mis_a_jour": "2026-12-31T22:01:50.252Z"
  },
  {
   "uid": "oa-7470208",
@@ -795,7 +795,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.891Z"
+  "mis_a_jour": "2026-12-31T22:01:50.252Z"
  },
  {
   "uid": "oa-69015176",
@@ -816,7 +816,7 @@
   "source": "Shotgun via OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.884Z"
+  "mis_a_jour": "2026-12-31T22:01:50.246Z"
  },
  {
   "uid": "oa-297865",
@@ -837,7 +837,7 @@
   "source": "Shotgun via OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.885Z"
+  "mis_a_jour": "2026-12-31T22:01:50.247Z"
  },
  {
   "uid": "oa-18588048",
@@ -858,7 +858,7 @@
   "source": "Shotgun via OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.885Z"
+  "mis_a_jour": "2026-12-31T22:01:50.247Z"
  },
  {
   "uid": "oa-4312403",
@@ -879,7 +879,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.891Z"
+  "mis_a_jour": "2026-12-31T22:01:50.252Z"
  },
  {
   "uid": "oa-19497505",
@@ -900,7 +900,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.891Z"
+  "mis_a_jour": "2026-12-31T22:01:50.252Z"
  },
  {
   "uid": "oa-28842290",
@@ -921,7 +921,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.891Z"
+  "mis_a_jour": "2026-12-31T22:01:50.252Z"
  },
  {
   "uid": "oa-92846211",
@@ -942,7 +942,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.891Z"
+  "mis_a_jour": "2026-12-31T22:01:50.253Z"
  },
  {
   "uid": "oa-58630877",
@@ -963,7 +963,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.894Z"
+  "mis_a_jour": "2026-12-31T22:01:50.255Z"
  },
  {
   "uid": "oa-68926329",
@@ -984,7 +984,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.894Z"
+  "mis_a_jour": "2026-12-31T22:01:50.255Z"
  },
  {
   "uid": "oa-29532835",
@@ -1005,7 +1005,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.891Z"
+  "mis_a_jour": "2026-12-31T22:01:50.253Z"
  },
  {
   "uid": "oa-64535235",
@@ -1026,7 +1026,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.892Z"
+  "mis_a_jour": "2026-12-31T22:01:50.253Z"
  },
  {
   "uid": "oa-84152162",
@@ -1047,7 +1047,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.892Z"
+  "mis_a_jour": "2026-12-31T22:01:50.253Z"
  },
  {
   "uid": "oa-15985764",
@@ -1068,7 +1068,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.892Z"
+  "mis_a_jour": "2026-12-31T22:01:50.253Z"
  },
  {
   "uid": "oa-39137101",
@@ -1089,7 +1089,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.892Z"
+  "mis_a_jour": "2026-12-31T22:01:50.253Z"
  },
  {
   "uid": "oa-41879964",
@@ -1110,7 +1110,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.892Z"
+  "mis_a_jour": "2026-12-31T22:01:50.253Z"
  },
  {
   "uid": "oa-3069254",
@@ -1131,7 +1131,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.896Z"
+  "mis_a_jour": "2026-12-31T22:01:50.257Z"
  },
  {
   "uid": "oa-9729412",
@@ -1152,7 +1152,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.892Z"
+  "mis_a_jour": "2026-12-31T22:01:50.253Z"
  },
  {
   "uid": "oa-97202674",
@@ -1173,7 +1173,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.892Z"
+  "mis_a_jour": "2026-12-31T22:01:50.253Z"
  },
  {
   "uid": "oa-65665735",
@@ -1194,7 +1194,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.897Z"
+  "mis_a_jour": "2026-12-31T22:01:50.258Z"
  },
  {
   "uid": "oa-37949792",
@@ -1215,7 +1215,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.897Z"
+  "mis_a_jour": "2026-12-31T22:01:50.258Z"
  },
  {
   "uid": "oa-60831099",
@@ -1236,7 +1236,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.892Z"
+  "mis_a_jour": "2026-12-31T22:01:50.253Z"
  },
  {
   "uid": "oa-38916768",
@@ -1257,7 +1257,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.892Z"
+  "mis_a_jour": "2026-12-31T22:01:50.253Z"
  },
  {
   "uid": "oa-21023343",
@@ -1278,7 +1278,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.892Z"
+  "mis_a_jour": "2026-12-31T22:01:50.254Z"
  },
  {
   "uid": "oa-43339585",
@@ -1299,7 +1299,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.892Z"
+  "mis_a_jour": "2026-12-31T22:01:50.254Z"
  },
  {
   "uid": "oa-12402929",
@@ -1320,7 +1320,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.894Z"
+  "mis_a_jour": "2026-12-31T22:01:50.256Z"
  },
  {
   "uid": "oa-39359473",
@@ -1341,7 +1341,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.897Z"
+  "mis_a_jour": "2026-12-31T22:01:50.258Z"
  },
  {
   "uid": "oa-61224732",
@@ -1362,7 +1362,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.892Z"
+  "mis_a_jour": "2026-12-31T22:01:50.254Z"
  },
  {
   "uid": "oa-69302192",
@@ -1383,7 +1383,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.892Z"
+  "mis_a_jour": "2026-12-31T22:01:50.254Z"
  },
  {
   "uid": "oa-37480959",
@@ -1404,7 +1404,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.896Z"
+  "mis_a_jour": "2026-12-31T22:01:50.257Z"
  },
  {
   "uid": "oa-62416733",
@@ -1425,7 +1425,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.897Z"
+  "mis_a_jour": "2026-12-31T22:01:50.258Z"
  },
  {
   "uid": "oa-87968343",
@@ -1446,7 +1446,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.896Z"
+  "mis_a_jour": "2026-12-31T22:01:50.257Z"
  },
  {
   "uid": "oa-22758804",
@@ -1467,7 +1467,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.892Z"
+  "mis_a_jour": "2026-12-31T22:01:50.254Z"
  },
  {
   "uid": "oa-1016397",
@@ -1488,7 +1488,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.893Z"
+  "mis_a_jour": "2026-12-31T22:01:50.254Z"
  },
  {
   "uid": "oa-73413637",
@@ -1509,7 +1509,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.893Z"
+  "mis_a_jour": "2026-12-31T22:01:50.254Z"
  },
  {
   "uid": "oa-74722349",
@@ -1530,7 +1530,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.893Z"
+  "mis_a_jour": "2026-12-31T22:01:50.254Z"
  },
  {
   "uid": "oa-2169621",
@@ -1551,7 +1551,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.894Z"
+  "mis_a_jour": "2026-12-31T22:01:50.256Z"
  },
  {
   "uid": "oa-18212349",
@@ -1572,7 +1572,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.895Z"
+  "mis_a_jour": "2026-12-31T22:01:50.256Z"
  },
  {
   "uid": "oa-29564571",
@@ -1593,7 +1593,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.895Z"
+  "mis_a_jour": "2026-12-31T22:01:50.256Z"
  },
  {
   "uid": "oa-60866172",
@@ -1614,7 +1614,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.895Z"
+  "mis_a_jour": "2026-12-31T22:01:50.256Z"
  },
  {
   "uid": "oa-79059560",
@@ -1635,7 +1635,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.895Z"
+  "mis_a_jour": "2026-12-31T22:01:50.256Z"
  },
  {
   "uid": "oa-3467932",
@@ -1656,7 +1656,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.893Z"
+  "mis_a_jour": "2026-12-31T22:01:50.254Z"
  },
  {
   "uid": "oa-18308378",
@@ -1677,7 +1677,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.893Z"
+  "mis_a_jour": "2026-12-31T22:01:50.254Z"
  },
  {
   "uid": "oa-53355629",
@@ -1698,6 +1698,6 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T21:01:56.893Z"
+  "mis_a_jour": "2026-12-31T22:01:50.254Z"
  }
 ]
