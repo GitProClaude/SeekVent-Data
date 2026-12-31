@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-31T18:02:01.128Z",
- "n": 213,
+ "maj": "2026-12-31T18:37:48.331Z",
+ "n": 212,
  "ev": [
   [
    "ig-18154021111566170",
@@ -20,42 +20,6 @@
    "Instagram @laferialyon",
    "latino, reggaeton, dembow, rkt, salsa, bachata",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18154021111566170.jpg",
-   "Lyon"
-  ],
-  [
-   "oa-17318138",
-   "spectacle",
-   "Jamais le deuxième Soir",
-   "2026-12-31T16:15:00.000Z",
-   "2026-12-31T18:15:00.000Z",
-   "Le Rideau Rouge",
-   "1, place Bertone, 69004 Lyon",
-   45.777483,
-   4.834559,
-   "",
-   "Comédie de boulevard culte où les rôles sont inversés : les femmes ne croient plus au grand amour et l'homme idéal frappe à leur porte. Porté par des personnages hauts en couleur.",
-   "https://www.fnacspectacles.com/artist/jamais-le-deuxieme-soir/jamais-le-deuxieme-soir-le-rideau-rouge-lyon-3864892/",
-   "OpenAgenda",
-   "",
-   "https://img.openagenda.com/main/63e2522f621744068c53cc5316279d2d.base.image.jpg",
-   "Lyon"
-  ],
-  [
-   "oa-3826415",
-   "spectacle",
-   "Camille Lienard - Fissurée",
-   "2026-12-31T16:30:00.000Z",
-   "2026-12-31T18:30:00.000Z",
-   "Le Boui-Boui",
-   "7 Rue Mourguet, 69005 Lyon",
-   45.759604,
-   4.825957,
-   "",
-   "Spectacle d'humour de Camille Lienard, qui bouscule références et codes actuels en jouant et en performant. Programmée notamment au festival national des humoristes, aux Andaineries et au festival d'Orchies.",
-   "https://www.fnacspectacles.com/artist/camille-lienard/",
-   "OpenAgenda",
-   "",
-   "https://img.openagenda.com/main/4903263b327244eea977d084a14ba205.base.image.jpg",
    "Lyon"
   ],
   [
@@ -2666,6 +2630,24 @@
    "OpenAgenda",
    "",
    "https://img.openagenda.com/main/9eb4c4b64de14e24b748121e188aa348.base.image.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-87968343",
+   "spectacle",
+   "Les insomniaques, petit cabaret des gros foutus",
+   "2027-01-14T18:30:00.000Z",
+   "2027-01-14T19:45:00.000Z",
+   "Théâtre de l'Iris",
+   "331 rue Francis de Pressensé, Villeurbanne",
+   45.766508,
+   4.898008,
+   "Sur réservation",
+   "Ophélie Kern dessine des passants et voisins aux désirs immenses et aux quotidiens trop petits, avec marionnettes, ombres et papier. Des dialogues volés, poussés jusqu'à l'absurde.",
+   "https://openagenda.com/villeurbanne/events/87968343_les-insomniaques-petit-cabaret-des-gros-foutus-6178793",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/91de18063da04c4ba0b84f56c9ee7df9.base.image.jpg",
    "Lyon"
   ],
   [
