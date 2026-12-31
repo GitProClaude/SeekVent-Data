@@ -1,27 +1,5 @@
 [
  {
-  "uid": "ig-18085198481757841-1",
-  "titre": "Soirée latina",
-  "categorie": "club",
-  "style": "latino",
-  "debut": "2026-12-30T22:00:00.000Z",
-  "fin": "2026-12-31T03:00:00.000Z",
-  "lieu": "La Feria",
-  "adresse": "13 quai Romain Rolland, 69005 Lyon",
-  "lat": 45.76353,
-  "lon": 4.82891,
-  "prix": "",
-  "gratuit": true,
-  "description": "Soirée latina à La Feria, l'une des soirées de la semaine de fiesta juste avant le réveillon latino. Ambiance festive, entrée gratuite hors réveillon et cours de danse.",
-  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18085198481757841.jpg",
-  "lien": "https://www.instagram.com/p/DhhrMepIBm7/",
-  "source": "Instagram @laferialyon",
-  "ville": "Lyon",
-  "mis_a_jour": "2026-12-29T11:06:33.052Z",
-  "texte_long": "ON TERMINE 2026 EN BEAUTÉ ET ON COMMENCE 2027 EN MODE LATINO ! 🔥\n\nUne semaine de fiesta, de bonnes vibes et surtout, le plus grand réveillon latino de Lyon !\n\nAu programme :\n🌶️ Mardi 29 & mercredi 30 : soirées latinas\n🥂 Jeudi 31 : RÉVEILLON LATINO — 18h de fiesta, des cadeaux, un show de saxophone et plein de surprises !\n🔥 Vendredi 1er: La Feria reste ouverte de 22h jusqu'à 6h00 du mat' \n💃 Dimanche 3 : cours de bachata & Domingos Sociales\n\nIl ne reste que quelques places pour le Nouvel An. Prends la tienne avant qu’il ne soit trop tard ! Billetterie en bio. 🎟️\n\n📍 La Feria Lyon – 13 quai Romain Rolland, Lyon 5\n🎉 Entrée gratuite hors réveillon et cours de danse.\n\n¡Nos vemos en La Feria!\n\n#LaFeriaLyon #LyonByNight #NouvelAnLyon #SoireeLatino #fiestalatina",
-  "resume_brut": "Deuxième soirée latina de la semaine à La Feria, juste avant le réveillon. Ambiance festive et entrée gratuite."
- },
- {
   "uid": "ig-18017721995770507",
   "titre": "Spectacle jeune public : la malle de mamie (Capucine)",
   "categorie": "spectacle",
