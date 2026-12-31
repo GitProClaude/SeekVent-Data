@@ -63,69 +63,6 @@
   "mis_a_jour": "2026-12-31T18:01:54.965Z"
  },
  {
-  "uid": "oa-92081965",
-  "titre": "Le Complexe Comedy Club - Le Complexe, Lyon",
-  "categorie": "spectacle",
-  "debut": "2026-12-31T17:00:00.000Z",
-  "fin": "2026-12-31T19:00:00.000Z",
-  "lieu": "Le Complexe - Salle du Bas",
-  "adresse": "7 Rue des Capucins, 69001, LYON, LYON",
-  "lat": 45.769297,
-  "lon": 4.832914,
-  "prix": "",
-  "gratuit": false,
-  "description": "Une soirée de stand-up avec 4 artistes, pour l'humour décalé, l'observation sarcastique de la vie quotidienne et les réflexions profondes déguisées en punchlines.",
-  "texte_long": "Le Complexe café-théâtre a minutieusement sélectionné pour vous une équipe de 4 artistes qui maîtrisent l’art du stand-up comme personne ! Que vous aimiez l’humour décalé, l’observation sarcastique de la vie quotidienne, ou les réflexions profondes habilement déguisées en punchlines, il y en aura pour tous les goûts et nous vous garantissons une soirée explosive où le rire est roi !",
-  "image": "https://img.openagenda.com/main/d3242ec1f24c4b2e8132c0ad18a28c70.base.image.jpg",
-  "lien": "https://www.fnacspectacles.com/artist/complexe-comedy-club/",
-  "source": "OpenAgenda",
-  "style": "",
-  "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.099Z"
- },
- {
-  "uid": "oa-628313",
-  "titre": "Tu Voeux ou tu Voeux pas ?",
-  "categorie": "autre",
-  "debut": "2026-12-31T17:00:00.000Z",
-  "fin": "2026-12-31T19:00:00.000Z",
-  "lieu": "Le Méliès",
-  "adresse": "67, chemin de Vassieux, 69300, CALUIRE-ET-CUIRE, CALUIRE-ET-CUIRE",
-  "lat": 45.797672,
-  "lon": 4.866556,
-  "prix": "",
-  "gratuit": false,
-  "description": "Une comédie à sketchs où une héroïne, victime d'un vœu magique, se retrouve piégée dans une faille temporelle lors d'une croisière, avec Céline Iannucci et Thierry Marconnet.",
-  "texte_long": "Présenté par la Mairie de St Quentin FallavierEt si un simple détail pouvait réecrire votre destin ?Victime d'un voeux magique, notre héroine se retrouve piégée dans une faille temporelle lors d'une croisière. La meme rencontre amoureuse va se rejouer sous vos yeux, encore et encore.Savourez le chaos de réalités alternatives hilarantes : Une comédie à sketchs brillante où le duo Céline Iannucci et Thierry Marconnet explore tous les possibles pour notre plus grand plaisir",
-  "image": "https://img.openagenda.com/main/bd85f0df19fd462090180516d8000ea5.base.image.jpg",
-  "lien": "https://www.fnacspectacles.com/artist/tu-voeux-ou-tu-voeux-pas/",
-  "source": "OpenAgenda",
-  "style": "",
-  "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.101Z"
- },
- {
-  "uid": "oa-51679844",
-  "titre": "De Quoi je me Mêle (Tournée)",
-  "categorie": "autre",
-  "debut": "2026-12-31T17:00:00.000Z",
-  "fin": "2026-12-31T19:00:00.000Z",
-  "lieu": "Centre Laurent Bonnevay",
-  "adresse": "Rue du Castellard, 69370, SAINT-DIDIER-AU-MONT-D'OR, SAINT-DIDIER-AU-MONT-D'OR",
-  "lat": 45.810866,
-  "lon": 4.797369,
-  "prix": "",
-  "gratuit": false,
-  "description": "Pour sauver leur mariage, Marion et Mathieu louent la maison de leur rencontre, déjà occupée par Pierre, écrivain dépressif. Avec Romy Chenelat, Jean-Christophe Acquaviva, Yohan Genin ou Paul Valy.",
-  "texte_long": "Pour sauver leur mariage, Marion et Mathieu ont une idée originale : revivre dans les moindres détails le week-end où ils sont tombés amoureux. Pour cela ils louent la maison dans laquelle ils s’étaient rencontrés, mais en arrivant ils découvrent qu’elle est déjà occupée par Pierre, écrivain dépressif venu s’isoler pour écrire un livre sur les bienfaits du divorce. Contraints et forcés de cohabiter, notre trio va vivre le weekend le plus explosif de sa vie ! Avec Romy Chenelat, Jean-Christophe Acquaviva, Yohan Genin ou Paul Valy",
-  "image": "https://img.openagenda.com/main/d56d9d7313ba47c78e41e4cb1766fb0a.base.image.jpg",
-  "lien": "https://www.fnacspectacles.com/artist/de-quoi-je-me-mele/de-quoi-je-me-mele-tournee-3864215/",
-  "source": "OpenAgenda",
-  "style": "",
-  "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.102Z"
- },
- {
   "uid": "oa-22129611",
   "titre": "Comment Rater sa Vie Amoureuse ? - Theatre La Maison De Guignol, Lyon",
   "categorie": "spectacle",
@@ -168,6 +105,27 @@
   "mis_a_jour": "2026-12-31T18:37:42.102Z"
  },
  {
+  "uid": "oa-67524",
+  "titre": "Malik Mike - No Comment - Le Boui Boui de Lyon",
+  "categorie": "spectacle",
+  "debut": "2026-12-31T17:45:00.000Z",
+  "fin": "2026-12-31T19:45:00.000Z",
+  "lieu": "Le Boui-Boui",
+  "adresse": "7 Rue Mourguet, 69005, LYON, LYON",
+  "lat": 45.759604,
+  "lon": 4.825957,
+  "prix": "",
+  "gratuit": false,
+  "description": "Malik Mike raconte les galères de sa vie, couple, mensonges, alcool, sexe et argent, dans un spectacle d'environ 1h avec des impros et des personnages loufoques.",
+  "texte_long": "Malik Mike dans son Nouveau spectacle, vous raconte les multiples galères de sa vie completement folle.Après le succès de Tarba mais sympas, Malik Mike vous rassemble 1h00 sur toutes les choix de vie qu'il a faits et souvent pas les bons.Couple, Mensonge, alcool, sexe, Argent.Il se livre comme jamais, son histoire est unique mais on s'y retrouve tous dans sa vie de trentenaire.Un spectacle encore plus interactif via ses impros et quelques personnages loufoque.Un spectacle touchant et solaire qui vous fera du bien dans ce monde de fou.Le Saviez-vous ?Tremplin de l'humour Valence - Prix du Jury (2021)1ère partie Julien Bing (2024)1ère partie Elodie Arnould (Bourse du Travail 2023)1ère partie Karim Duval (2023)1ère partie Doully (2023)1ère partie Julien Santini (2022)",
+  "image": "https://img.openagenda.com/main/0abbb8cce3164fcf8cc97a188b7ab787.base.image.jpg",
+  "lien": "https://www.fnacspectacles.com/artist/malik-mike/",
+  "source": "OpenAgenda",
+  "style": "",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-31T19:01:52.386Z"
+ },
+ {
   "uid": "oa-13270277",
   "titre": "Cabaret Flamenco - Espace Culturel du Vieux Lyon",
   "categorie": "concert",
@@ -186,7 +144,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.103Z"
+  "mis_a_jour": "2026-12-31T19:01:52.387Z"
  },
  {
   "uid": "oa-70413118",
@@ -207,7 +165,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.103Z"
+  "mis_a_jour": "2026-12-31T19:01:52.387Z"
  },
  {
   "uid": "oa-44558091",
@@ -228,7 +186,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.103Z"
+  "mis_a_jour": "2026-12-31T19:01:52.387Z"
  },
  {
   "uid": "oa-15308984",
@@ -249,7 +207,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.103Z"
+  "mis_a_jour": "2026-12-31T19:01:52.388Z"
  },
  {
   "uid": "oa-79226076",
@@ -270,7 +228,70 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.103Z"
+  "mis_a_jour": "2026-12-31T19:01:52.388Z"
+ },
+ {
+  "uid": "oa-92081965",
+  "titre": "Le Complexe Comedy Club - Le Complexe, Lyon",
+  "categorie": "spectacle",
+  "debut": "2026-12-31T19:00:00.000Z",
+  "fin": "2026-12-31T21:00:00.000Z",
+  "lieu": "Le Complexe - Salle du Bas",
+  "adresse": "7 Rue des Capucins, 69001, LYON, LYON",
+  "lat": 45.769297,
+  "lon": 4.832914,
+  "prix": "",
+  "gratuit": false,
+  "description": "Une soirée de stand-up avec 4 artistes, pour l'humour décalé, l'observation sarcastique de la vie quotidienne et les réflexions profondes déguisées en punchlines.",
+  "texte_long": "Le Complexe café-théâtre a minutieusement sélectionné pour vous une équipe de 4 artistes qui maîtrisent l’art du stand-up comme personne ! Que vous aimiez l’humour décalé, l’observation sarcastique de la vie quotidienne, ou les réflexions profondes habilement déguisées en punchlines, il y en aura pour tous les goûts et nous vous garantissons une soirée explosive où le rire est roi !",
+  "image": "https://img.openagenda.com/main/d3242ec1f24c4b2e8132c0ad18a28c70.base.image.jpg",
+  "lien": "https://www.fnacspectacles.com/artist/complexe-comedy-club/",
+  "source": "OpenAgenda",
+  "style": "",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-31T19:01:52.388Z"
+ },
+ {
+  "uid": "oa-628313",
+  "titre": "Tu Voeux ou tu Voeux pas ?",
+  "categorie": "autre",
+  "debut": "2026-12-31T19:00:00.000Z",
+  "fin": "2026-12-31T21:00:00.000Z",
+  "lieu": "Le Méliès",
+  "adresse": "67, chemin de Vassieux, 69300, CALUIRE-ET-CUIRE, CALUIRE-ET-CUIRE",
+  "lat": 45.797672,
+  "lon": 4.866556,
+  "prix": "",
+  "gratuit": false,
+  "description": "Une comédie à sketchs où une héroïne, victime d'un vœu magique, se retrouve piégée dans une faille temporelle lors d'une croisière, avec Céline Iannucci et Thierry Marconnet.",
+  "texte_long": "Présenté par la Mairie de St Quentin FallavierEt si un simple détail pouvait réecrire votre destin ?Victime d'un voeux magique, notre héroine se retrouve piégée dans une faille temporelle lors d'une croisière. La meme rencontre amoureuse va se rejouer sous vos yeux, encore et encore.Savourez le chaos de réalités alternatives hilarantes : Une comédie à sketchs brillante où le duo Céline Iannucci et Thierry Marconnet explore tous les possibles pour notre plus grand plaisir",
+  "image": "https://img.openagenda.com/main/bd85f0df19fd462090180516d8000ea5.base.image.jpg",
+  "lien": "https://www.fnacspectacles.com/artist/tu-voeux-ou-tu-voeux-pas/",
+  "source": "OpenAgenda",
+  "style": "",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-31T19:01:52.388Z"
+ },
+ {
+  "uid": "oa-51679844",
+  "titre": "De Quoi je me Mêle (Tournée)",
+  "categorie": "autre",
+  "debut": "2026-12-31T19:00:00.000Z",
+  "fin": "2026-12-31T21:00:00.000Z",
+  "lieu": "Centre Laurent Bonnevay",
+  "adresse": "Rue du Castellard, 69370, SAINT-DIDIER-AU-MONT-D'OR, SAINT-DIDIER-AU-MONT-D'OR",
+  "lat": 45.810866,
+  "lon": 4.797369,
+  "prix": "",
+  "gratuit": false,
+  "description": "Pour sauver leur mariage, Marion et Mathieu louent la maison de leur rencontre, déjà occupée par Pierre, écrivain dépressif. Avec Romy Chenelat, Jean-Christophe Acquaviva, Yohan Genin ou Paul Valy.",
+  "texte_long": "Pour sauver leur mariage, Marion et Mathieu ont une idée originale : revivre dans les moindres détails le week-end où ils sont tombés amoureux. Pour cela ils louent la maison dans laquelle ils s’étaient rencontrés, mais en arrivant ils découvrent qu’elle est déjà occupée par Pierre, écrivain dépressif venu s’isoler pour écrire un livre sur les bienfaits du divorce. Contraints et forcés de cohabiter, notre trio va vivre le weekend le plus explosif de sa vie ! Avec Romy Chenelat, Jean-Christophe Acquaviva, Yohan Genin ou Paul Valy",
+  "image": "https://img.openagenda.com/main/d56d9d7313ba47c78e41e4cb1766fb0a.base.image.jpg",
+  "lien": "https://www.fnacspectacles.com/artist/de-quoi-je-me-mele/de-quoi-je-me-mele-tournee-3864215/",
+  "source": "OpenAgenda",
+  "style": "",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-31T19:01:52.388Z"
  },
  {
   "uid": "oa-21342268",
@@ -291,7 +312,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.103Z"
+  "mis_a_jour": "2026-12-31T19:01:52.388Z"
  },
  {
   "uid": "oa-77443133",
@@ -312,7 +333,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.103Z"
+  "mis_a_jour": "2026-12-31T19:01:52.388Z"
  },
  {
   "uid": "oa-76387319",
@@ -333,7 +354,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.112Z"
+  "mis_a_jour": "2026-12-31T19:01:52.394Z"
  },
  {
   "uid": "oa-65759567",
@@ -354,7 +375,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.103Z"
+  "mis_a_jour": "2026-12-31T19:01:52.388Z"
  },
  {
   "uid": "oa-99487432",
@@ -375,7 +396,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.103Z"
+  "mis_a_jour": "2026-12-31T19:01:52.388Z"
  },
  {
   "uid": "oa-1479090",
@@ -396,7 +417,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.110Z"
+  "mis_a_jour": "2026-12-31T19:01:52.393Z"
  },
  {
   "uid": "oa-8131626",
@@ -417,7 +438,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.103Z"
+  "mis_a_jour": "2026-12-31T19:01:52.388Z"
  },
  {
   "uid": "oa-35316981",
@@ -438,7 +459,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.103Z"
+  "mis_a_jour": "2026-12-31T19:01:52.388Z"
  },
  {
   "uid": "oa-71362235",
@@ -459,7 +480,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.104Z"
+  "mis_a_jour": "2026-12-31T19:01:52.388Z"
  },
  {
   "uid": "oa-72585866",
@@ -480,7 +501,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.104Z"
+  "mis_a_jour": "2026-12-31T19:01:52.388Z"
  },
  {
   "uid": "oa-86887629",
@@ -501,7 +522,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.104Z"
+  "mis_a_jour": "2026-12-31T19:01:52.389Z"
  },
  {
   "uid": "oa-46310204",
@@ -522,7 +543,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.104Z"
+  "mis_a_jour": "2026-12-31T19:01:52.389Z"
  },
  {
   "uid": "oa-93531186",
@@ -543,7 +564,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.104Z"
+  "mis_a_jour": "2026-12-31T19:01:52.389Z"
  },
  {
   "uid": "oa-95119010",
@@ -564,7 +585,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.104Z"
+  "mis_a_jour": "2026-12-31T19:01:52.389Z"
  },
  {
   "uid": "oa-10093877",
@@ -585,7 +606,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.105Z"
+  "mis_a_jour": "2026-12-31T19:01:52.389Z"
  },
  {
   "uid": "oa-8094752",
@@ -606,7 +627,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.105Z"
+  "mis_a_jour": "2026-12-31T19:01:52.390Z"
  },
  {
   "uid": "oa-55675767",
@@ -627,7 +648,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.105Z"
+  "mis_a_jour": "2026-12-31T19:01:52.390Z"
  },
  {
   "uid": "oa-85321307",
@@ -648,7 +669,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.111Z"
+  "mis_a_jour": "2026-12-31T19:01:52.394Z"
  },
  {
   "uid": "oa-98359919",
@@ -669,7 +690,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.111Z"
+  "mis_a_jour": "2026-12-31T19:01:52.394Z"
  },
  {
   "uid": "oa-84640324",
@@ -690,7 +711,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.109Z"
+  "mis_a_jour": "2026-12-31T19:01:52.393Z"
  },
  {
   "uid": "oa-25665450",
@@ -711,7 +732,7 @@
   "source": "Shotgun via OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.098Z"
+  "mis_a_jour": "2026-12-31T19:01:52.384Z"
  },
  {
   "uid": "oa-23051606",
@@ -732,7 +753,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.110Z"
+  "mis_a_jour": "2026-12-31T19:01:52.393Z"
  },
  {
   "uid": "oa-98347767",
@@ -753,7 +774,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.105Z"
+  "mis_a_jour": "2026-12-31T19:01:52.390Z"
  },
  {
   "uid": "oa-7470208",
@@ -774,7 +795,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.106Z"
+  "mis_a_jour": "2026-12-31T19:01:52.390Z"
  },
  {
   "uid": "oa-69015176",
@@ -795,7 +816,7 @@
   "source": "Shotgun via OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.099Z"
+  "mis_a_jour": "2026-12-31T19:01:52.385Z"
  },
  {
   "uid": "oa-297865",
@@ -816,7 +837,7 @@
   "source": "Shotgun via OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.099Z"
+  "mis_a_jour": "2026-12-31T19:01:52.386Z"
  },
  {
   "uid": "oa-18588048",
@@ -837,7 +858,7 @@
   "source": "Shotgun via OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.099Z"
+  "mis_a_jour": "2026-12-31T19:01:52.386Z"
  },
  {
   "uid": "oa-4312403",
@@ -858,7 +879,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.106Z"
+  "mis_a_jour": "2026-12-31T19:01:52.390Z"
  },
  {
   "uid": "oa-19497505",
@@ -879,7 +900,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.106Z"
+  "mis_a_jour": "2026-12-31T19:01:52.390Z"
  },
  {
   "uid": "oa-28842290",
@@ -900,7 +921,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.106Z"
+  "mis_a_jour": "2026-12-31T19:01:52.390Z"
  },
  {
   "uid": "oa-92846211",
@@ -921,7 +942,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.106Z"
+  "mis_a_jour": "2026-12-31T19:01:52.390Z"
  },
  {
   "uid": "oa-58630877",
@@ -942,7 +963,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.108Z"
+  "mis_a_jour": "2026-12-31T19:01:52.392Z"
  },
  {
   "uid": "oa-68926329",
@@ -963,7 +984,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.108Z"
+  "mis_a_jour": "2026-12-31T19:01:52.392Z"
  },
  {
   "uid": "oa-29532835",
@@ -984,7 +1005,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.106Z"
+  "mis_a_jour": "2026-12-31T19:01:52.390Z"
  },
  {
   "uid": "oa-64535235",
@@ -1005,7 +1026,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.106Z"
+  "mis_a_jour": "2026-12-31T19:01:52.390Z"
  },
  {
   "uid": "oa-84152162",
@@ -1026,7 +1047,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.106Z"
+  "mis_a_jour": "2026-12-31T19:01:52.390Z"
  },
  {
   "uid": "oa-15985764",
@@ -1047,7 +1068,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.106Z"
+  "mis_a_jour": "2026-12-31T19:01:52.390Z"
  },
  {
   "uid": "oa-39137101",
@@ -1068,7 +1089,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.106Z"
+  "mis_a_jour": "2026-12-31T19:01:52.390Z"
  },
  {
   "uid": "oa-41879964",
@@ -1089,7 +1110,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.106Z"
+  "mis_a_jour": "2026-12-31T19:01:52.390Z"
  },
  {
   "uid": "oa-3069254",
@@ -1110,7 +1131,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.110Z"
+  "mis_a_jour": "2026-12-31T19:01:52.393Z"
  },
  {
   "uid": "oa-9729412",
@@ -1131,7 +1152,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.106Z"
+  "mis_a_jour": "2026-12-31T19:01:52.391Z"
  },
  {
   "uid": "oa-97202674",
@@ -1152,7 +1173,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.107Z"
+  "mis_a_jour": "2026-12-31T19:01:52.391Z"
  },
  {
   "uid": "oa-65665735",
@@ -1173,7 +1194,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.111Z"
+  "mis_a_jour": "2026-12-31T19:01:52.394Z"
  },
  {
   "uid": "oa-37949792",
@@ -1194,7 +1215,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.111Z"
+  "mis_a_jour": "2026-12-31T19:01:52.394Z"
  },
  {
   "uid": "oa-60831099",
@@ -1215,7 +1236,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.107Z"
+  "mis_a_jour": "2026-12-31T19:01:52.391Z"
  },
  {
   "uid": "oa-38916768",
@@ -1236,7 +1257,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.107Z"
+  "mis_a_jour": "2026-12-31T19:01:52.391Z"
  },
  {
   "uid": "oa-21023343",
@@ -1257,7 +1278,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.107Z"
+  "mis_a_jour": "2026-12-31T19:01:52.391Z"
  },
  {
   "uid": "oa-43339585",
@@ -1278,7 +1299,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.107Z"
+  "mis_a_jour": "2026-12-31T19:01:52.391Z"
  },
  {
   "uid": "oa-12402929",
@@ -1299,7 +1320,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.109Z"
+  "mis_a_jour": "2026-12-31T19:01:52.392Z"
  },
  {
   "uid": "oa-39359473",
@@ -1320,7 +1341,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.111Z"
+  "mis_a_jour": "2026-12-31T19:01:52.394Z"
  },
  {
   "uid": "oa-61224732",
@@ -1341,7 +1362,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.107Z"
+  "mis_a_jour": "2026-12-31T19:01:52.391Z"
  },
  {
   "uid": "oa-69302192",
@@ -1362,7 +1383,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.107Z"
+  "mis_a_jour": "2026-12-31T19:01:52.391Z"
  },
  {
   "uid": "oa-37480959",
@@ -1383,7 +1404,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.110Z"
+  "mis_a_jour": "2026-12-31T19:01:52.393Z"
  },
  {
   "uid": "oa-62416733",
@@ -1404,7 +1425,7 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.111Z"
+  "mis_a_jour": "2026-12-31T19:01:52.394Z"
  },
  {
   "uid": "oa-87968343",
@@ -1425,6 +1446,195 @@
   "source": "OpenAgenda",
   "style": "",
   "ville": "Lyon",
-  "mis_a_jour": "2026-12-31T18:37:42.110Z"
+  "mis_a_jour": "2026-12-31T19:01:52.393Z"
+ },
+ {
+  "uid": "oa-22758804",
+  "titre": "Festival Drôlement Bien - Lyon",
+  "categorie": "festival",
+  "debut": "2027-01-14T19:00:00.000Z",
+  "fin": "2027-01-14T21:00:00.000Z",
+  "lieu": "Salle Molière",
+  "adresse": "18/20, Quai de Bondy, 69005, LYON, LYON",
+  "lat": 45.765748,
+  "lon": 4.828841,
+  "prix": "",
+  "gratuit": false,
+  "description": "Festival d'humour de quatre jours dans 9 salles de la métropole, avec près de 40 spectacles, des têtes d'affiche, des talents de demain, des projections de films cultes et un engagement social.",
+  "texte_long": ".Drôlement Bien : le 1er festival d’humour de France arrive à Lyon !Lyon, métropole culturelle et ville d’artistes, s’apprête à accueillir son nouveau grand rendez-vous dédié à l’humour ! Drôlement Bien, le 1er festival d’humour de France, pose ses valises dans votre ville du 14 au 17 janvier 2027.Préparez-vous pour quatre jours de rire fédérateur : 9 salles seront investies à travers la métropole pour près de 40 spectacles.Au programme : les plus grandes têtes d’affiche, le meilleur de la scène actuelle, et la découverte des talents de demain. Retrouvez aussi des projections de films cultes et un engagement social fort pour que le rire soit accessible à tous les Lyonnais..",
+  "image": "https://img.openagenda.com/main/b1034188dfbc41a893d87ba21d229930.base.image.jpg",
+  "lien": "https://www.fnacspectacles.com/artist/festival-drolement-bien/festival-drolement-bien-lyon-4148683/",
+  "source": "OpenAgenda",
+  "style": "",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-31T19:01:52.391Z"
+ },
+ {
+  "uid": "oa-1016397",
+  "titre": "Carte Blanche d'A Thou Bout d'Chant - Avec Tania Wyss et Frédé",
+  "categorie": "autre",
+  "debut": "2027-01-14T19:00:00.000Z",
+  "fin": "2027-01-14T21:00:00.000Z",
+  "lieu": "Transbordeur",
+  "adresse": "3, boulevard Stalingrad, 69100, VILLEURBANNE, VILLEURBANNE",
+  "lat": 45.783843,
+  "lon": 4.860246,
+  "prix": "Tarif : 30,00 €",
+  "gratuit": false,
+  "description": "Carte blanche avec Tania Wyss et Frédéric Fromet.",
+  "texte_long": "en accord avec A Thou Bout D'Chant et Adone Productions Carte Blanche D'A Thou Bout D'Chant.Avec Tania Wyss et Frédéric Fromet.",
+  "image": "",
+  "lien": "https://www.fnacspectacles.com/artist/carte-blanche-d-a-thou-bout-d-chant/",
+  "source": "OpenAgenda",
+  "style": "",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-31T19:01:52.391Z"
+ },
+ {
+  "uid": "oa-73413637",
+  "titre": "Les Chevaliers du Fiel - Vacances à Dubaï (Tournée)",
+  "categorie": "autre",
+  "debut": "2027-01-14T19:00:00.000Z",
+  "fin": "2027-01-14T21:00:00.000Z",
+  "lieu": "Halle Tony Garnier",
+  "adresse": "20, Place Docteurs Mérieux, 69007, LYON, LYON",
+  "lat": 45.731366,
+  "lon": 4.825486,
+  "prix": "",
+  "gratuit": false,
+  "description": "Les Chevaliers du Fiel présentent Vacances à Dubaï : Christian Lambert emmène par surprise sa femme Martine à Dubaï, et deux comédiens jouent 12 personnages.",
+  "texte_long": ". Les Chevaliers du Fiel Vacances à DubaïAvec : Eric Carrière et Francis GinibreEcrit et mis en en scène par Eric Carrière Quelle est la destination à la mode ? La plus chébran ?La plus fashion du moment : Dubaï !Critiquée, enviée, rêvée, détestée elle est le paradis des vedettes et des influenceurs !Il est donc logique que Christian Lambert, personnage star des pièces a succès des Chevaliers du fiel amène par surprise sa femme Martine Lambert à Dubaï.Les Lambert à Dubaï, ça sonne …ça sent le fou rire, l’aventure et l’excès.12 personnages joués par deux comédiens …ça ne se fait pasC’est pour ça qu’ils l’ont fait… c’est ça les Chevaliers.",
+  "image": "https://img.openagenda.com/main/5714047905234cfbbdd4ed2a3d9039dc.base.image.jpg",
+  "lien": "https://www.fnacspectacles.com/artist/les-chevaliers-du-fiel/",
+  "source": "OpenAgenda",
+  "style": "",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-31T19:01:52.391Z"
+ },
+ {
+  "uid": "oa-74722349",
+  "titre": "Claudio Capéo - Tournée",
+  "categorie": "autre",
+  "debut": "2027-01-14T19:00:00.000Z",
+  "fin": "2027-01-14T21:00:00.000Z",
+  "lieu": "LDLC Arena",
+  "adresse": "5 avenue Simone Veil, 69150, DÉCINES-CHARPIEU, DÉCINES-CHARPIEU",
+  "lat": 45.76843,
+  "lon": 4.979889,
+  "prix": "Tarif : 39,00 € - 69,00 €",
+  "gratuit": false,
+  "description": "Claudio Capéo en tournée, avec son album Rose des vents et les singles Si j'avais su et Chez toi en duo avec Slimane, ainsi que son nouveau single T'en aller.",
+  "texte_long": "Artiste multi-récompensé et recordman des ventes de disques avec plus d’un million et demi d’albums vendus, Claudio Capéo est l’un des artistes les plus plébiscités de la scène française des années 2020. Son dernier album Rose des vents s’est écoulé à plus de 150 000 exemplaires (disque de platine) et se classe toujours dans le top des ventes en France, porté notamment par les singles « Si j’avais su » (single de platine) et « Chez toi » en duo avec Slimane (single de platine). Claudio Capéo a dévoilé le 22 novembre 2024 un album best of incluant « ses plus grands succès » et son nouveau single inédit « T’en aller ».Il repartira en tournée dans toute la France à partir de novembre 2026 ! Présenté par Cekito et Caramba Culture Live (L2: LR-22-0216 / L3: LR22-0218)",
+  "image": "https://img.openagenda.com/main/2ee545ca778047f4bb886d37e068a80e.base.image.jpg",
+  "lien": "https://www.fnacspectacles.com/artist/claudio-capeo-2/claudio-capeo-tournee-3187756/",
+  "source": "OpenAgenda",
+  "style": "",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-31T19:01:52.391Z"
+ },
+ {
+  "uid": "oa-2169621",
+  "titre": "LE PLATEAU FEMININ",
+  "categorie": "festival",
+  "debut": "2027-01-14T19:00:00.000Z",
+  "fin": "2027-01-14T21:00:00.000Z",
+  "lieu": "Salle Edouard Herriot",
+  "adresse": "1  place Antonin Jutard 69003 LYON, LYON",
+  "lat": 45.756531,
+  "lon": 4.841261,
+  "prix": "Tarif : 17,00 €",
+  "gratuit": false,
+  "description": "Quatre humoristes sur scène : Amandine Lourdel, Nadia Richard, Hélène Sido et la Lyonnaise Morgane Berling, qui évoque la période de la vingtaine.",
+  "texte_long": "Le Plateau Féminin, jeudi 14 janvier à 20h au Palais de la Mutualité\n \nQuatre humoristes, quatre façons de regarder le monde, une seule soirée pour en rire ensemble.\n \nLe festival Drôlement Bien réunit un plateau d'exception, certifiant si l'en était besoin, l'humour au féminin.\n \nAvec :\n-       Amandine Lourdel, sans œillères, pied au plancher, Amandine Lourdel roule sur vos certitudes. Insolente et tendre elle dissèque mœurs et appartenances, entre ironie et satire sociale. \n-       Nadia Richard, la comédienne aux 250 000 abonné.e.s sur sa chaine You Tube arpente les scènes depuis de nombreuses années, dévoilant avec humour son histoire et ses précieux conseils pour reprendre confiance en soi et reprendre le contrôle sur sa vie amoureuse.\n-       Hélène Sido a rapidement fait le choix entre efficacité et bienveillance, même si elle n'a pas encore trouvé la manière positive d'envoyer balader les autres. Dotée d'un style incisif et singulier, elle aborde la bêtise humaine sans détours, sans s'épargner.\n-       Morgane Berling, la Lyonnaise de la soirée, s'interroge avec humour et impertinence sur cette période de la vie qu'elle traverse et se demande comment devenir adulte. Qu'on s'y projette, qu'on soit dedans ou qu'on l'ai eu : la vingtaine reste une période charnière de notre vie.\n \nUne soirée au cours de laquelle chacune apportera son univers et son style pour rire ensemble.\nAu départ, on voulait aussi mettre des mecs drôles, mais on n'en a pas trouvé ;-) \n \n\n \nRenseignements Personnes à Mobilité Réduite : billetterie@lesdernierscouches.com",
+  "image": "https://img.openagenda.com/main/28379d9386ba4c61beac4a39f5a6b2de.base.image.jpg",
+  "lien": "https://www.seetickets.com/fr/d/event/le-plateau-feminin/salle-edouard-herriot/12111501",
+  "source": "OpenAgenda",
+  "style": "",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-31T19:01:52.392Z"
+ },
+ {
+  "uid": "oa-18212349",
+  "titre": "ARIANE BRODIER",
+  "categorie": "spectacle",
+  "debut": "2027-01-14T19:00:00.000Z",
+  "fin": "2027-01-14T21:00:00.000Z",
+  "lieu": "THEATRE DE L'ILE Ô",
+  "adresse": "Berge Bertha Von, Ber Bertha Von Suttner 69007 LYON, LYON",
+  "lat": 45.7452,
+  "lon": 4.842,
+  "prix": "Tarif : 35,00 €",
+  "gratuit": false,
+  "description": "Ariane Brodier présente Bonne, un one-woman-show mis en scène par Kevin Levy, où elle démonte avec humour et tendresse les étiquettes imposées aux femmes.",
+  "texte_long": "Un homme bon, c'est une qualité.Une femme bonne… c'est tout de suite plus compliqué.\nSept ans après “Mytho” son spectacle sur la Mythologie Grecque  mis en scène par Jarry, Ariane Brodier revient avec Bonne, un one-woman-show mordant mis en scène par Kevin Levy.\nElle y démonte avec humour et tendresse toutes les étiquettes qu'on colle aux femmes : bonne mère, bonne copine, bonne a tout faire, bonne à marier… ou juste “bonne” ?\nDans ce spectacle plus personnel, Ariane se dévoile, partage ses contradictions, ses expériences, ses fêlures aussi - toujours avec autodérision et franchise.\nEt si on arrêtait de vouloir être bonne partout, pour simplement être soi ?\nUn spectacle cash, drôle, touchant et libérateur\n\n \n \n \n \n \nCONTACT PMR : billetterie@lesdernierscouches.com",
+  "image": "https://img.openagenda.com/main/1fe7b511ff3f47d5a219f0a507fd8519.base.image.jpg",
+  "lien": "https://www.seetickets.com/fr/d/event/ariane-brodier/theatre-de-l-ile-o/11750839",
+  "source": "OpenAgenda",
+  "style": "",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-31T19:01:52.392Z"
+ },
+ {
+  "uid": "oa-29564571",
+  "titre": "KEVIN LEVY",
+  "categorie": "spectacle",
+  "debut": "2027-01-14T19:00:00.000Z",
+  "fin": "2027-01-14T21:00:00.000Z",
+  "lieu": "SALLE MOLIERE",
+  "adresse": "18, quai de Bondy 69005 Lyon, Lyon",
+  "lat": 45.765894,
+  "lon": 4.828791,
+  "prix": "Tarif : 33,00 €",
+  "gratuit": false,
+  "description": "Kevin Levy transforme en humour la fin de sa relation de 9 ans, en mêlant sketch, stand-up, danse, musique et impro, avec un regard sur la société actuelle.",
+  "texte_long": "Kevin Levy apprend qu'il est Cocu après 9 ans de relation.\nA travers son spectacle, il va devoir trouver les mots pour soigner ses maux.\n \nSeul en scène, il raconte son histoire, mêlant sketch, stand-up, danse, musique et Impro. Kevin porte également un regard sur la société actuelle, les aberrations politiques, la qualité des textes de nos chansons, etc.\n \nBref, Kevin transforme son histoire d'amour en histoire d'humour et comprend qu'avoir été cocu est sa plus grande chance. \n \nLa chance du cocu.",
+  "image": "https://img.openagenda.com/main/08c07cd0796f464fbcfc84a7464587c2.base.image.jpg",
+  "lien": "https://www.seetickets.com/fr/d/event/kevin-levy/salle-moliere/11750835",
+  "source": "OpenAgenda",
+  "style": "",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-31T19:01:52.392Z"
+ },
+ {
+  "uid": "oa-60866172",
+  "titre": "KINO",
+  "categorie": "autre",
+  "debut": "2027-01-14T19:00:00.000Z",
+  "fin": "2027-01-14T21:00:00.000Z",
+  "lieu": "THEATRE DE L'ILE Ô",
+  "adresse": "Berge Bertha Von, Ber Bertha Von Suttner 69007 LYON, LYON",
+  "lat": 45.7452,
+  "lon": 4.842,
+  "prix": "Tarif : 35,00 €",
+  "gratuit": false,
+  "description": "Kino raconte comment un diagnostic d'anxiété généralisée est tombé sur lui, et deux années difficiles dont il fait un spectacle drôle et honnête.",
+  "texte_long": "Alors que tout allait bien dans sa vie… elle est arrivée. La première. Celle dont on se souvient toujours : L'a aque de panic  Kino va être diagnos qué d'une anxiété généralisée avec op on agoraphobie.  Le meilleur diagnos c possible quand on joue tous les soirs devant des centaines de personnes, dans une salle, fermée, sans fenêtres. Parfait ming.  Aujourd'hui, tout va mieux. Il a enfin assez de recul pour raconter ce bordel sur scène : comment la santé mentale lui est tombée dessus sans prévenir, comment il a géré, foiré, survécu et surtout… comment il a décidé d'en faire un spectacle. PANIC ATTACK, c'est drôle, honnête et décomplexé. Un spectacle sur deux années d'enfer… racontées par quelqu'un qui peut enfin en rire.\n \nCONTACT PMR : billetterie@lesdernierscouches.com",
+  "image": "https://img.openagenda.com/main/7d28b9fc585e4c58a635710223a572f4.base.image.jpg",
+  "lien": "https://www.seetickets.com/fr/d/event/kino/theatre-de-l-ile-o/12031139",
+  "source": "OpenAgenda",
+  "style": "",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-31T19:01:52.392Z"
+ },
+ {
+  "uid": "oa-79059560",
+  "titre": "THOMAS ANGELVY",
+  "categorie": "autre",
+  "debut": "2027-01-14T19:00:00.000Z",
+  "fin": "2027-01-14T21:00:00.000Z",
+  "lieu": "Bourse Du Travail",
+  "adresse": "205, place Guichard 69003 Lyon, Lyon",
+  "lat": 45.759098,
+  "lon": 4.847224,
+  "prix": "Tarif : 40,00 € - 45,00 €",
+  "gratuit": false,
+  "description": "Spectacle de Thomas Angelvy.",
+  "texte_long": "CONTACT PMR : billetterie@lesdernierscouches.com",
+  "image": "https://img.openagenda.com/main/9ab14364aef840f69defc235e5380baa.base.image.jpg",
+  "lien": "https://www.seetickets.com/fr/d/event/thomas-angelvy/bourse-du-travail/11750741",
+  "source": "OpenAgenda",
+  "style": "",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-31T19:01:52.392Z"
  }
 ]
