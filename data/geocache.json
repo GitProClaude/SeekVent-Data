@@ -302,5 +302,13 @@
   ],
   "t": "housenumber",
   "s": 0.7120818627448978
+ },
+ "251 cours Emile Zola 69100 Villeurbanne, Villeurbanne|45.768|4.889": {
+  "c": [
+   4.888533,
+   45.767985
+  ],
+  "t": "housenumber",
+  "s": 0.7120818627187541
  }
 }
