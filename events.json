@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-31T17:01:52.975Z",
- "n": 193,
+ "maj": "2026-12-31T17:06:09.844Z",
+ "n": 211,
  "ev": [
   [
    "ig-18154021111566170",
@@ -434,6 +434,24 @@
    "Instagram @cafeozlyon",
    "dj, soirées à thème",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18155366743668005.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18239219830334791",
+   "bar",
+   "Réveillon du Nouvel An à L'Abreuvoir",
+   "2026-12-31T18:00:00.000Z",
+   "2026-12-31T23:00:00.000Z",
+   "L'Abreuvoir",
+   "18 rue Sainte-Catherine, 69001 Lyon",
+   45.76818,
+   4.83368,
+   "",
+   "L'Abreuvoir fête le réveillon du Nouvel An ce soir.",
+   "https://www.instagram.com/reel/DhngO0xzmss/",
+   "Instagram @abreuvoir_lyon",
+   "bar rock, metal",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18239219830334791.jpg",
    "Lyon"
   ],
   [
@@ -1301,6 +1319,24 @@
    "Lyon"
   ],
   [
+   "ig-17943343572128494",
+   "autre",
+   "Brunch buffet à volonté au Chalet du Parc",
+   "2027-01-03T10:00:00.000Z",
+   "2027-01-03T13:00:00.000Z",
+   "Chalet du Parc",
+   "Parc de la Tête d'Or, 69006 Lyon",
+   45.780455,
+   4.852617,
+   "60€/couvert",
+   "Brunch buffet sucré et salé à volonté avec vue sur le lac de la Tête d'Or. Plats chauds préparés à la minute, boissons chaudes, options végétariennes et vegan.",
+   "https://www.instagram.com/p/DhnkmrhOMoD/",
+   "Instagram @culturel_lyon",
+   "brunch buffet",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17943343572128494.jpg",
+   "Lyon"
+  ],
+  [
    "ig-18056277815623196-1",
    "sport",
    "Le Mans – OL en direct au Lyon's",
@@ -1553,6 +1589,24 @@
    "Lyon"
   ],
   [
+   "ig-18150817552594837",
+   "concert",
+   "Jam Jazz - Bernard Jean (Vibraphone)",
+   "2027-01-06T19:00:00.000Z",
+   "2027-01-06T22:00:00.000Z",
+   "Hot Club de Lyon",
+   "26 rue Lanterne, 69001 Lyon",
+   45.765641,
+   4.831986,
+   "",
+   "Jam session jazz au Hot Club de Lyon, menée par le vibraphoniste Bernard Jean.",
+   "https://www.instagram.com/p/DhnriuyNene/",
+   "Instagram @hotclubdelyon",
+   "jazz, jam session",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18150817552594837.jpg",
+   "Lyon"
+  ],
+  [
    "oa-98347767",
    "spectacle",
    "Laura Domenge - Nouveau Spectacle",
@@ -1712,6 +1766,24 @@
    "Instagram @callelatino",
    "latino",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17972493450214330.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18150817552594837-1",
+   "concert",
+   "Vincent Touchard Trio",
+   "2027-01-07T19:00:00.000Z",
+   "2027-01-07T22:00:00.000Z",
+   "Hot Club de Lyon",
+   "26 rue Lanterne, 69001 Lyon",
+   45.765641,
+   4.831986,
+   "",
+   "Concert du Vincent Touchard Trio au Hot Club de Lyon.",
+   "https://www.instagram.com/p/DhnriuyNene/",
+   "Instagram @hotclubdelyon",
+   "jazz",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18150817552594837.jpg",
    "Lyon"
   ],
   [
@@ -1967,6 +2039,24 @@
    "Lyon"
   ],
   [
+   "ig-18150817552594837-2",
+   "concert",
+   "What's up Doc",
+   "2027-01-08T19:00:00.000Z",
+   "2027-01-08T22:00:00.000Z",
+   "Hot Club de Lyon",
+   "26 rue Lanterne, 69001 Lyon",
+   45.765641,
+   4.831986,
+   "",
+   "Concert de What's up Doc au Hot Club de Lyon.",
+   "https://www.instagram.com/p/DhnriuyNene/",
+   "Instagram @hotclubdelyon",
+   "jazz",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18150817552594837.jpg",
+   "Lyon"
+  ],
+  [
    "ig-18122397389587042-3",
    "club",
    "Last Session / NDG & Leoo",
@@ -2126,6 +2216,24 @@
    "Instagram @culturel_lyon",
    "danse",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18109292399537117.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18150817552594837-3",
+   "concert",
+   "Audrey Pierre Quartet",
+   "2027-01-09T19:00:00.000Z",
+   "2027-01-09T22:00:00.000Z",
+   "Hot Club de Lyon",
+   "26 rue Lanterne, 69001 Lyon",
+   45.765641,
+   4.831986,
+   "",
+   "Le quartet d'Audrey Pierre en concert au Hot Club de Lyon.",
+   "https://www.instagram.com/p/DhnriuyNene/",
+   "Instagram @hotclubdelyon",
+   "jazz",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18150817552594837.jpg",
    "Lyon"
   ],
   [
@@ -2453,6 +2561,24 @@
    "Lyon"
   ],
   [
+   "ig-18150817552594837-4",
+   "concert",
+   "Jam Fusion - Greg Théveniau",
+   "2027-01-13T19:00:00.000Z",
+   "2027-01-13T22:00:00.000Z",
+   "Hot Club de Lyon",
+   "26 rue Lanterne, 69001 Lyon",
+   45.765641,
+   4.831986,
+   "",
+   "Jam session fusion animée par Greg Théveniau au Hot Club de Lyon.",
+   "https://www.instagram.com/p/DhnriuyNene/",
+   "Instagram @hotclubdelyon",
+   "jazz fusion, jam session",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18150817552594837.jpg",
+   "Lyon"
+  ],
+  [
    "oa-39359473",
    "autre",
    "CIN&SCIENCES 3/4 (hors les murs)",
@@ -2561,6 +2687,24 @@
    "Lyon"
   ],
   [
+   "ig-18150817552594837-5",
+   "concert",
+   "Colombo Kociołek Frontini Trio",
+   "2027-01-14T19:00:00.000Z",
+   "2027-01-14T22:00:00.000Z",
+   "Hot Club de Lyon",
+   "26 rue Lanterne, 69001 Lyon",
+   45.765641,
+   4.831986,
+   "",
+   "Concert du trio Colombo Kociołek Frontini au Hot Club de Lyon.",
+   "https://www.instagram.com/p/DhnriuyNene/",
+   "Instagram @hotclubdelyon",
+   "jazz",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18150817552594837.jpg",
+   "Lyon"
+  ],
+  [
    "ig-18122397389587042-5",
    "club",
    "Azdin / Lineoutradio",
@@ -2594,6 +2738,24 @@
    "Instagram @culturel_lyon",
    "théâtre",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18109292399537117.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18150817552594837-6",
+   "concert",
+   "Tommy Scott Trio",
+   "2027-01-15T19:00:00.000Z",
+   "2027-01-15T22:00:00.000Z",
+   "Hot Club de Lyon",
+   "26 rue Lanterne, 69001 Lyon",
+   45.765641,
+   4.831986,
+   "",
+   "Le Tommy Scott Trio en concert au Hot Club de Lyon.",
+   "https://www.instagram.com/p/DhnriuyNene/",
+   "Instagram @hotclubdelyon",
+   "jazz",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18150817552594837.jpg",
    "Lyon"
   ],
   [
@@ -2738,6 +2900,24 @@
    "Instagram @culturel_lyon",
    "théâtre",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18109292399537117.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18150817552594837-7",
+   "concert",
+   "Léo Geller Quartet ft. Jérémie Lucchese",
+   "2027-01-16T19:00:00.000Z",
+   "2027-01-16T22:00:00.000Z",
+   "Hot Club de Lyon",
+   "26 rue Lanterne, 69001 Lyon",
+   45.765641,
+   4.831986,
+   "",
+   "Le Léo Geller Quartet accueille Jérémie Lucchese en invité au Hot Club de Lyon.",
+   "https://www.instagram.com/p/DhnriuyNene/",
+   "Instagram @hotclubdelyon",
+   "jazz",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18150817552594837.jpg",
    "Lyon"
   ],
   [
@@ -2921,6 +3101,24 @@
    "Lyon"
   ],
   [
+   "ig-18150817552594837-8",
+   "concert",
+   "Jam Jazz - Vincent Périer",
+   "2027-01-20T19:00:00.000Z",
+   "2027-01-20T22:00:00.000Z",
+   "Hot Club de Lyon",
+   "26 rue Lanterne, 69001 Lyon",
+   45.765641,
+   4.831986,
+   "",
+   "Jam session jazz menée par Vincent Périer au Hot Club de Lyon.",
+   "https://www.instagram.com/p/DhnriuyNene/",
+   "Instagram @hotclubdelyon",
+   "jazz, jam session",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18150817552594837.jpg",
+   "Lyon"
+  ],
+  [
    "ig-18141391033757216-1",
    "spectacle",
    "SPUNK! – Compagnie LA MAISON",
@@ -2975,6 +3173,24 @@
    "Lyon"
   ],
   [
+   "ig-18150817552594837-9",
+   "concert",
+   "Papagal",
+   "2027-01-21T19:00:00.000Z",
+   "2027-01-21T22:00:00.000Z",
+   "Hot Club de Lyon",
+   "26 rue Lanterne, 69001 Lyon",
+   45.765641,
+   4.831986,
+   "",
+   "Concert de Papagal au Hot Club de Lyon.",
+   "https://www.instagram.com/p/DhnriuyNene/",
+   "Instagram @hotclubdelyon",
+   "balkan",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18150817552594837.jpg",
+   "Lyon"
+  ],
+  [
    "ig-18122397389587042-8",
    "club",
    "Open Platine MP",
@@ -3026,6 +3242,24 @@
    "Instagram @larayonne_",
    "punk",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18023302040957088.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18150817552594837-10",
+   "concert",
+   "David Bressat « Sphère » - Sortie d'album",
+   "2027-01-22T19:00:00.000Z",
+   "2027-01-22T22:00:00.000Z",
+   "Hot Club de Lyon",
+   "26 rue Lanterne, 69001 Lyon",
+   45.765641,
+   4.831986,
+   "",
+   "David Bressat présente son album Sphère sur la scène du Hot Club de Lyon, pour une soirée de sortie d'album.",
+   "https://www.instagram.com/p/DhnriuyNene/",
+   "Instagram @hotclubdelyon",
+   "jazz",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18150817552594837.jpg",
    "Lyon"
   ],
   [
@@ -3116,6 +3350,24 @@
    "Instagram @transbolyon",
    "punk, new wave",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18080266547773453.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18150817552594837-11",
+   "concert",
+   "Hugo Diaz Quintet",
+   "2027-01-23T19:00:00.000Z",
+   "2027-01-23T22:00:00.000Z",
+   "Hot Club de Lyon",
+   "26 rue Lanterne, 69001 Lyon",
+   45.765641,
+   4.831986,
+   "",
+   "Concert du Hugo Diaz Quintet au Hot Club de Lyon.",
+   "https://www.instagram.com/p/DhnriuyNene/",
+   "Instagram @hotclubdelyon",
+   "jazz",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18150817552594837.jpg",
    "Lyon"
   ],
   [
@@ -3263,6 +3515,24 @@
    "Lyon"
   ],
   [
+   "ig-18150817552594837-12",
+   "concert",
+   "Hommage aux chanteuses françaises : autour d'Édith Piaf",
+   "2027-01-27T19:00:00.000Z",
+   "2027-01-27T22:00:00.000Z",
+   "Hot Club de Lyon",
+   "26 rue Lanterne, 69001 Lyon",
+   45.765641,
+   4.831986,
+   "",
+   "Soirée hommage aux chanteuses françaises, autour d'Édith Piaf, au Hot Club de Lyon.",
+   "https://www.instagram.com/p/DhnriuyNene/",
+   "Instagram @hotclubdelyon",
+   "jazz, chanson française",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18150817552594837.jpg",
+   "Lyon"
+  ],
+  [
    "ig-17996200223862150",
    "concert",
    "ST Graal",
@@ -3296,6 +3566,24 @@
    "Instagram @sonic_lyon",
    "post-rock, avant-folk, slowcore",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18107425331461726.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18150817552594837-13",
+   "concert",
+   "Joel Forrester - Ciné Concert",
+   "2027-01-28T19:00:00.000Z",
+   "2027-01-28T22:00:00.000Z",
+   "Hot Club de Lyon",
+   "26 rue Lanterne, 69001 Lyon",
+   45.765641,
+   4.831986,
+   "",
+   "Ciné-concert avec Joel Forrester au Hot Club de Lyon.",
+   "https://www.instagram.com/p/DhnriuyNene/",
+   "Instagram @hotclubdelyon",
+   "jazz, ciné-concert",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18150817552594837.jpg",
    "Lyon"
   ],
   [
@@ -3350,6 +3638,24 @@
    "Instagram @transbolyon",
    "pop, chanson",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18112109147569564.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18150817552594837-14",
+   "concert",
+   "Julien Bertrand Quintet",
+   "2027-01-29T19:00:00.000Z",
+   "2027-01-29T22:00:00.000Z",
+   "Hot Club de Lyon",
+   "26 rue Lanterne, 69001 Lyon",
+   45.765641,
+   4.831986,
+   "",
+   "Concert du Julien Bertrand Quintet au Hot Club de Lyon.",
+   "https://www.instagram.com/p/DhnriuyNene/",
+   "Instagram @hotclubdelyon",
+   "jazz",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18150817552594837.jpg",
    "Lyon"
   ],
   [
@@ -3422,6 +3728,24 @@
    "Instagram @culturel_lyon",
    "",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18094419008278587.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18150817552594837-15",
+   "concert",
+   "Rubinho Antunes Quartet",
+   "2027-01-30T19:00:00.000Z",
+   "2027-01-30T22:00:00.000Z",
+   "Hot Club de Lyon",
+   "26 rue Lanterne, 69001 Lyon",
+   45.765641,
+   4.831986,
+   "",
+   "Concert du Rubinho Antunes Quartet au Hot Club de Lyon, qui clôture le mois de janvier.",
+   "https://www.instagram.com/p/DhnriuyNene/",
+   "Instagram @hotclubdelyon",
+   "jazz",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18150817552594837.jpg",
    "Lyon"
   ],
   [
