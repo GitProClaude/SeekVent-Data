@@ -264,6 +264,28 @@
   "resume_brut": "Ripaille ouvre ses portes pour partager de bons petits plats, trinquer et profiter des derniers instants de 2026. Réservation de table en ligne conseillée (lien en bio). Le lieu sera fermé les 1er et 2 janvier."
  },
  {
+  "uid": "ig-18155366743668005",
+  "titre": "Soirée du Nouvel An au Café Oz Lyon",
+  "categorie": "bar",
+  "style": "dj, soirées à thème",
+  "debut": "2026-12-31T18:00:00.000Z",
+  "fin": "2026-12-31T23:00:00.000Z",
+  "lieu": "Café Oz Lyon",
+  "adresse": "4 quai Victor Augagneur, 69003 Lyon",
+  "lat": 45.761683,
+  "lon": 4.84136,
+  "prix": "",
+  "gratuit": false,
+  "description": "Dernier rendez-vous de l'année sur le dancefloor du Café Oz Lyon pour finir 2026 en beauté : ambiance festive pour trinquer et danser avec la communauté du lieu.",
+  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18155366743668005.jpg",
+  "lien": "https://www.instagram.com/reel/DhnFw9aB0Qb/",
+  "source": "Instagram @cafeozlyon",
+  "ville": "Lyon",
+  "mis_a_jour": "2026-12-31T14:05:12.616Z",
+  "texte_long": "Quelle année !! 🥹🪩\n\nDes nuits mémorables, des matchs enflammés, des afterworks au coucher du soleil, des émotions partagées et surtout des milliers de souvenirs à vos côtés 🫶🎆✨\n\nMerci d’avoir écrit cette nouvelle page de l’histoire du Café Oz Lyon avec nous… On fait encore plus fort en 2027 ? \n\nDernier rendez-vous de l’année ce soir sur le dancefloor ! 🥂",
+  "resume_brut": "Dernier rendez-vous de l'année ce soir sur le dancefloor du Café Oz Lyon, pour finir 2026 en beauté. L'ambiance festive est au programme pour trinquer et danser avec la communauté du lieu. Le programme détaillé, les horaires et les tarifs ne sont pas précisés dans le post."
+ },
+ {
   "uid": "ig-18138010078680204",
   "titre": "New Year by MiaMia",
   "categorie": "club",

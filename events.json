@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-31T13:02:06.770Z",
- "n": 192,
+ "maj": "2026-12-31T14:05:16.790Z",
+ "n": 193,
  "ev": [
   [
    "ig-18154021111566170",
@@ -416,6 +416,24 @@
    "Instagram @ripaille.bistro",
    "restaurant, bons petits plats",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17936630208164756.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18155366743668005",
+   "bar",
+   "Soirée du Nouvel An au Café Oz Lyon",
+   "2026-12-31T18:00:00.000Z",
+   "2026-12-31T23:00:00.000Z",
+   "Café Oz Lyon",
+   "4 quai Victor Augagneur, 69003 Lyon",
+   45.761683,
+   4.84136,
+   "",
+   "Dernier rendez-vous de l'année sur le dancefloor du Café Oz Lyon pour finir 2026 en beauté : ambiance festive pour trinquer et danser avec la communauté du lieu.",
+   "https://www.instagram.com/reel/DhnFw9aB0Qb/",
+   "Instagram @cafeozlyon",
+   "dj, soirées à thème",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18155366743668005.jpg",
    "Lyon"
   ],
   [
