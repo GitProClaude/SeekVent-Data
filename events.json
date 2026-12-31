@@ -1,27 +1,9 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-31T02:30:07.684Z",
- "n": 193,
+ "maj": "2026-12-31T03:01:49.191Z",
+ "n": 192,
  "ev": [
-  [
-   "ig-18085198481757841-1",
-   "bar",
-   "Soirée latina",
-   "2026-12-30T22:00:00.000Z",
-   "2026-12-31T03:00:00.000Z",
-   "La Feria",
-   "13 quai Romain Rolland, 69005 Lyon",
-   45.76353,
-   4.82891,
-   "",
-   "Soirée latina à La Feria, l'une des soirées de la semaine de fiesta juste avant le réveillon latino. Ambiance festive, entrée gratuite hors réveillon et cours de danse.",
-   "https://www.instagram.com/p/DhhrMepIBm7/",
-   "Instagram @laferialyon",
-   "latino",
-   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18085198481757841.jpg",
-   "Lyon"
-  ],
   [
    "ig-18154021111566170",
    "bar",
