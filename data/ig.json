@@ -1,27 +1,5 @@
 [
  {
-  "uid": "ig-18022771106966414-3",
-  "titre": "Grand Espace",
-  "categorie": "spectacle",
-  "style": "spectacle jeune public",
-  "debut": "2027-01-01T13:30:00.000Z",
-  "fin": "2027-01-01T15:30:00.000Z",
-  "lieu": "Le Repaire de la Comédie",
-  "adresse": "2 Place des Capucins 69001 Lyon",
-  "lat": 45.76871,
-  "lon": 4.83234,
-  "prix": "",
-  "gratuit": false,
-  "description": "Spectacle loufoque et touchant pour les petits astronomes et les curieux : une comédienne en combinaison d'astronaute nous embarque à travers les planètes et le temps. Dernière semaine de représentations.",
-  "image": "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18022771106966414.jpg",
-  "lien": "https://www.instagram.com/reel/DhhtNhvl0Cg/",
-  "source": "Instagram @repairedelacomedie",
-  "ville": "Lyon",
-  "mis_a_jour": "2026-12-29T11:06:20.990Z",
-  "texte_long": "Avis aux petits astronomes et aux curieux : c’est la dernière semaine pour profiter de Grand Espace ! 💫 Un spectacle loufoque et touchant à ne pas manquer ! 🚀\n\n📆 Jusqu’au 02/01 - les samedis et pendant les vacances à 14h30\n📍 Métro Hôtel de Ville - 2 place des Capucins, Lyon 69001\nInfos et résa :\n✉ contact@lerepairelyon.com\n📞 04 82 31 68 02\n🎫 ou sur notre site\n\n#lerepairedelacomedie #theatrelyon #sortiralyon #spectacle #jeunepublic #sortieenfamille #sortirensemble #rireboiremanger",
-  "resume_brut": "Un spectacle loufoque et touchant pour les petits astronomes et les curieux. Une comédienne en combinaison d'astronaute nous embarque dans un voyage à travers les planètes et le temps. Dernière semaine de représentations au Repaire de la Comédie."
- },
- {
   "uid": "ig-18097688102215123-7",
   "titre": "Le Dîner de cons",
   "categorie": "spectacle",
