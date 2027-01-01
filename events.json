@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2027-01-01T07:02:10.353Z",
- "n": 170,
+ "maj": "2027-01-01T08:01:58.418Z",
+ "n": 171,
  "ev": [
   [
    "ig-18083956823740906-2",
@@ -1982,6 +1982,24 @@
    "Instagram @centdix.club",
    "",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18122397389587042.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-65838303",
+   "autre",
+   "Grande Vente de Plantes à Lyon : trois jours de verdure chez In-Sted",
+   "2027-01-15T08:00:00.000Z",
+   "2027-01-15T18:00:00.000Z",
+   "In-Sted",
+   "6 Rue de la Part Dieu, Lyon",
+   45.759087,
+   4.841763,
+   "Entrée gratuite sur réservation ; plantes et accessoires payants.",
+   "Vente éphémère de plus de 150 variétés de plantes d'intérieur et d'extérieur, petites et grandes, avec pots, cache-pots et terreaux. Entrée gratuite sur réservation, achats payants.",
+   "https://openagenda.com/the-place-to-be/events/65838303_grande-vente-de-plantes-a-lyon-trois-jours-de-verdure-chez-in-sted",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/b4076a799bc94426bb61b2c733d57c1a.base.image.jpg",
    "Lyon"
   ],
   [
