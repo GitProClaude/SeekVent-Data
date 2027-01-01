@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2027-01-01T01:01:57.406Z",
- "n": 194,
+ "maj": "2027-01-01T02:01:50.909Z",
+ "n": 192,
  "ev": [
   [
    "ig-18154021111566170",
@@ -59,24 +59,6 @@
    "Lyon"
   ],
   [
-   "ig-17920368855515481",
-   "bar",
-   "Soirée Time Machine",
-   "2026-12-31T18:00:00.000Z",
-   "2027-01-01T02:00:00.000Z",
-   "Le Coup de Pelle",
-   "5 petite rue des Feuillants, 69001 Lyon",
-   45.7695,
-   4.83684,
-   "",
-   "Réveillon sur le thème de sept décennies de bangers, des années 60 à 2020, avec DJ set de Mistafly. Réservation gratuite de l'étage, petits groupes acceptés.",
-   "https://www.instagram.com/p/DhBFxGkoN47/",
-   "Instagram @lecoupdepelle",
-   "hits années 60 à 2020, disco, variété française, tubes de camping",
-   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17920368855515481.jpg",
-   "Lyon"
-  ],
-  [
    "ig-17898585603670357",
    "club",
    "New Year's Eve à l'Avenue 45",
@@ -110,24 +92,6 @@
    "Instagram @miamiabypoissonchat",
    "clubbing, dj set",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18138010078680204.jpg",
-   "Lyon"
-  ],
-  [
-   "ig-18199636174412092",
-   "bar",
-   "Nouvel An à La Calle Latino",
-   "2026-12-31T19:00:00.000Z",
-   "2027-01-01T02:00:00.000Z",
-   "Calle Latino",
-   "3 cours de Verdun Gensoul, 69002 Lyon",
-   45.7509,
-   4.82456,
-   "",
-   "Réveillon à La Calle Latino pour fêter la nouvelle année.",
-   "https://www.instagram.com/p/DgzkzEJokO9/",
-   "Instagram @callelatino",
-   "latino",
-   "",
    "Lyon"
   ],
   [
