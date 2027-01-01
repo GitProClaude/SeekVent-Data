@@ -1,27 +1,9 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2027-01-01T10:01:53.445Z",
- "n": 171,
+ "maj": "2027-01-01T11:01:55.957Z",
+ "n": 170,
  "ev": [
-  [
-   "ig-18083956823740906-2",
-   "club",
-   "Night Club 23:59 Nouvel An - 12H Marathon",
-   "2026-12-31T22:59:00.000Z",
-   "2027-01-01T10:59:00.000Z",
-   "La Rayonne",
-   "Rue de la Poudrette, 69100 Villeurbanne",
-   45.75695,
-   4.91703,
-   "",
-   "Night Club 23:59 Nouvel An, un marathon de 12 heures à La Rayonne pour passer au Nouvel An.",
-   "https://www.instagram.com/p/Dg5eRN0An62/",
-   "Instagram @larayonne_",
-   "électro, concerts",
-   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18083956823740906.jpg",
-   "Lyon"
-  ],
   [
    "ig-18097688102215123-7",
    "spectacle",
