@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2027-01-01T17:01:47.665Z",
- "n": 175,
+ "maj": "2027-01-01T17:06:42.500Z",
+ "n": 182,
  "ev": [
   [
    "ig-18097688102215123-7",
@@ -689,6 +689,24 @@
    "Lyon"
   ],
   [
+   "ig-17984900574157841",
+   "club",
+   "LA BOOM!",
+   "2027-01-06T22:00:00.000Z",
+   "2027-01-07T04:00:00.000Z",
+   "Le Plouf (bateau)",
+   "21 quai Victor Augagneur, 69003 Lyon",
+   45.758296,
+   4.840981,
+   "",
+   "LA BOOM! au Plouf : une nuit sans règles avec du commercial, pop, rap FR & US, shatta et hits gold. Bracelets vert, rouge ou bleu pour afficher son humeur, bonbons offerts. Réservé aux +18 ans.",
+   "https://www.instagram.com/p/DhqSe72iJhq/",
+   "Instagram @leplouf_lyon",
+   "commercial, pop, rap fr & us, shatta, hits gold",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17984900574157841.jpg",
+   "Lyon"
+  ],
+  [
    "oa-69015176",
    "club",
    "Acid Arab live @ Transbordeur",
@@ -704,6 +722,24 @@
    "Shotgun via OpenAgenda",
    "",
    "https://img.openagenda.com/main/2aff6b955b4841ca88b2e3376c0ab1b0.base.image.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18094104218295279",
+   "bar",
+   "Soirée Rougail saucisse",
+   "2027-01-07T18:00:00.000Z",
+   "2027-01-07T23:00:00.000Z",
+   "La Pavane Villeurbanne",
+   "79 Rue Louis Becker, 69100 Villeurbanne",
+   45.76536,
+   4.87212,
+   "",
+   "Soirée gourmande autour du rougail saucisse, plat réunionnais réconfortant.",
+   "https://www.instagram.com/p/Dhp_91Rkcmz/",
+   "Instagram @pavanevilleurbanne",
+   "",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18094104218295279.jpg",
    "Lyon"
   ],
   [
@@ -848,6 +884,24 @@
    "Instagram @abreuvoir_lyon",
    "rock, métal",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18212427085372306.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18094104218295279-1",
+   "bar",
+   "DJ set avec Rainstlin",
+   "2027-01-08T18:00:00.000Z",
+   "2027-01-08T23:00:00.000Z",
+   "La Pavane Villeurbanne",
+   "79 Rue Louis Becker, 69100 Villeurbanne",
+   45.76536,
+   4.87212,
+   "",
+   "Rainstlin est aux platines de La Pavane pour un DJ set ambiancé.",
+   "https://www.instagram.com/p/Dhp_91Rkcmz/",
+   "Instagram @pavanevilleurbanne",
+   "",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18094104218295279.jpg",
    "Lyon"
   ],
   [
@@ -1499,6 +1553,24 @@
    "Lyon"
   ],
   [
+   "ig-18094104218295279-2",
+   "bar",
+   "Départ de Toto avec Justin Binsson",
+   "2027-01-13T18:00:00.000Z",
+   "2027-01-13T23:00:00.000Z",
+   "La Pavane Villeurbanne",
+   "79 Rue Louis Becker, 69100 Villeurbanne",
+   45.76536,
+   4.87212,
+   "",
+   "Soirée pour fêter le départ du célèbre Toto, ambiancée par Justin Binsson aux platines. Venez trinquer et lui dire au revoir.",
+   "https://www.instagram.com/p/Dhp_91Rkcmz/",
+   "Instagram @pavanevilleurbanne",
+   "",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18094104218295279.jpg",
+   "Lyon"
+  ],
+  [
    "oa-21023343",
    "concert",
    "Il Était Une Fois... Ennio Morricone & Nino Rota",
@@ -1676,6 +1748,24 @@
    "OpenAgenda",
    "",
    "https://img.openagenda.com/main/9eb4c4b64de14e24b748121e188aa348.base.image.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18094104218295279-3",
+   "activite",
+   "Blind test avec Morriphone",
+   "2027-01-14T18:00:00.000Z",
+   "2027-01-14T23:00:00.000Z",
+   "La Pavane Villeurbanne",
+   "79 Rue Louis Becker, 69100 Villeurbanne",
+   45.76536,
+   4.87212,
+   "",
+   "Blind test animé par Morriphone à La Pavane : venez tester votre culture musicale dans une ambiance conviviale.",
+   "https://www.instagram.com/p/Dhp_91Rkcmz/",
+   "Instagram @pavanevilleurbanne",
+   "",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18094104218295279.jpg",
    "Lyon"
   ],
   [
@@ -2471,6 +2561,24 @@
    "Lyon"
   ],
   [
+   "ig-18094104218295279-4",
+   "bar",
+   "Soirée Flammekueche",
+   "2027-01-21T18:00:00.000Z",
+   "2027-01-21T23:00:00.000Z",
+   "La Pavane Villeurbanne",
+   "79 Rue Louis Becker, 69100 Villeurbanne",
+   45.76536,
+   4.87212,
+   "",
+   "Soirée gourmande autour de la flammekueche, à partager dans une ambiance chaleureuse.",
+   "https://www.instagram.com/p/Dhp_91Rkcmz/",
+   "Instagram @pavanevilleurbanne",
+   "",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18094104218295279.jpg",
+   "Lyon"
+  ],
+  [
    "ig-18141391033757216-1",
    "spectacle",
    "SPUNK! – Compagnie LA MAISON",
@@ -2972,6 +3080,24 @@
    "Instagram @centdix.club",
    "",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18122397389587042.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-18094104218295279-5",
+   "bar",
+   "DJ set avec Fatalgerian",
+   "2027-01-29T18:00:00.000Z",
+   "2027-01-29T23:00:00.000Z",
+   "La Pavane Villeurbanne",
+   "79 Rue Louis Becker, 69100 Villeurbanne",
+   45.76536,
+   4.87212,
+   "",
+   "Fatalgerian passe derrière les platines de La Pavane pour un DJ set.",
+   "https://www.instagram.com/p/Dhp_91Rkcmz/",
+   "Instagram @pavanevilleurbanne",
+   "",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18094104218295279.jpg",
    "Lyon"
   ],
   [
