@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2027-01-01T14:01:50.914Z",
- "n": 170,
+ "maj": "2027-01-01T14:05:58.635Z",
+ "n": 175,
  "ev": [
   [
    "ig-18097688102215123-7",
@@ -74,6 +74,24 @@
    "Instagram @laferialyon",
    "latino",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18085198481757841.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-17962755954322300",
+   "bar",
+   "Wayatt au Soda Bar",
+   "2027-01-01T22:30:00.000Z",
+   "2027-01-02T02:30:00.000Z",
+   "Soda Bar",
+   "7 rue de la Martinière, 69001 Lyon",
+   45.76828,
+   4.829024,
+   "",
+   "Wayatt aux platines pour une soirée DJ au Soda Bar.",
+   "https://www.instagram.com/p/Dhp22qioMF8/",
+   "Instagram @sodabarlyon",
+   "soul, cocktails",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17962755954322300.jpg",
    "Lyon"
   ],
   [
@@ -290,6 +308,24 @@
    "Instagram @maisonmlyon",
    "hits années 90 et 2000",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17984720870915501.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-17962755954322300-1",
+   "bar",
+   "Ryck Sun au Soda Bar",
+   "2027-01-02T22:30:00.000Z",
+   "2027-01-03T02:30:00.000Z",
+   "Soda Bar",
+   "7 rue de la Martinière, 69001 Lyon",
+   45.76828,
+   4.829024,
+   "",
+   "Ryck Sun aux platines pour une soirée DJ au Soda Bar, la suite du week-end.",
+   "https://www.instagram.com/p/Dhp22qioMF8/",
+   "Instagram @sodabarlyon",
+   "soul, cocktails",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17962755954322300.jpg",
    "Lyon"
   ],
   [
@@ -2021,6 +2057,24 @@
    "Lyon"
   ],
   [
+   "ig-17919763932575321-3",
+   "spectacle",
+   "La soirée Drôlement Bien",
+   "2027-01-15T19:00:00.000Z",
+   "2027-01-15T21:00:00.000Z",
+   "Halle Tony Garnier",
+   "20 place Docteurs Charles et Christophe Mérieux, 69007 Lyon",
+   45.731366,
+   4.825486,
+   "",
+   "La soirée Drôlement Bien investit la Halle Tony Garnier.",
+   "https://www.instagram.com/p/Dhp2_2cCGjr/",
+   "Instagram @halletonygarnier",
+   "humour",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17919763932575321.jpg",
+   "Lyon"
+  ],
+  [
    "ig-17998975104059134",
    "concert",
    "Borderline + Great Panic Roger",
@@ -2183,6 +2237,24 @@
    "Lyon"
   ],
   [
+   "ig-17919763932575321-4",
+   "spectacle",
+   "Lion, le roi est de retour",
+   "2027-01-16T19:00:00.000Z",
+   "2027-01-16T21:00:00.000Z",
+   "Halle Tony Garnier",
+   "20 place Docteurs Charles et Christophe Mérieux, 69007 Lyon",
+   45.731366,
+   4.825486,
+   "",
+   "Lion, le roi est de retour est programmé à la Halle Tony Garnier.",
+   "https://www.instagram.com/p/Dhp2_2cCGjr/",
+   "Instagram @halletonygarnier",
+   "concerts, spectacles",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17919763932575321.jpg",
+   "Lyon"
+  ],
+  [
    "ig-18088617629708213",
    "concert",
    "Mangoustine + Olga Bost",
@@ -2288,6 +2360,24 @@
    "Instagram @culturel_lyon",
    "",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18094419008278587.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-17919763932575321-6",
+   "spectacle",
+   "Clément Viktorovitch",
+   "2027-01-19T19:00:00.000Z",
+   "2027-01-19T21:00:00.000Z",
+   "Halle Tony Garnier",
+   "20 place Docteurs Charles et Christophe Mérieux, 69007 Lyon",
+   45.731366,
+   4.825486,
+   "",
+   "Clément Viktorovitch est programmé à la Halle Tony Garnier.",
+   "https://www.instagram.com/p/Dhp2_2cCGjr/",
+   "Instagram @halletonygarnier",
+   "conférence, spectacle",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17919763932575321.jpg",
    "Lyon"
   ],
   [
