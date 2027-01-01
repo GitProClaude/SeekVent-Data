@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2026-12-31T23:37:42.558Z",
- "n": 198,
+ "maj": "2027-01-01T00:01:57.103Z",
+ "n": 195,
  "ev": [
   [
    "ig-18154021111566170",
@@ -185,24 +185,6 @@
    "Lyon"
   ],
   [
-   "ig-18430336150084493",
-   "bar",
-   "Nouvel An - Chic & Choc",
-   "2026-12-31T19:00:00.000Z",
-   "2027-01-01T00:00:00.000Z",
-   "Les Poupées",
-   "19 rue Désirée, 69001 Lyon",
-   45.76844,
-   4.83585,
-   "",
-   "Soirée du Nouvel An Chic & Choc aux Poupées : on vient en sa plus belle tenue, avec un détail qui ne passe pas inaperçu.",
-   "https://www.instagram.com/p/Dhi1EMPKmNC/",
-   "Instagram @lespoupeeslyon",
-   "bar festif, soirées étudiantes",
-   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18430336150084493.jpg",
-   "Lyon"
-  ],
-  [
    "ig-18135523538486870",
    "club",
    "New Year's Party",
@@ -344,42 +326,6 @@
    "Instagram @super7_lyon",
    "électro, bar et club",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18101297144153208.jpg",
-   "Lyon"
-  ],
-  [
-   "oa-65759567",
-   "spectacle",
-   "Le Mari de ma Femme",
-   "2026-12-31T22:00:00.000Z",
-   "2027-01-01T00:00:00.000Z",
-   "Théâtre à l'Ouest",
-   "2 Avenue Simone Veil, 69150 Décines Charpieu",
-   45.76826,
-   4.979795,
-   "",
-   "Le soir de leur dixième anniversaire de mariage, Victor découvre l'arrivée imminente de Antonio, l'ex-mari de sa femme France, ancien taulard qui ignore leur remariage. Les situations rocambolesques s'enchaînent.",
-   "https://www.fnacspectacles.com/artist/le-mari-de-ma-femme/",
-   "OpenAgenda",
-   "",
-   "https://img.openagenda.com/main/bced3baf96bb48ae9b0679c8e32bfaba.base.image.jpg",
-   "Lyon"
-  ],
-  [
-   "oa-70413118",
-   "spectacle",
-   "Cabaret Burlesque Klub",
-   "2026-12-31T22:00:00.000Z",
-   "2027-01-01T00:00:00.000Z",
-   "Acte 2 Théâtre",
-   "32, quai Arloing, 69009 Lyon",
-   45.77106,
-   4.811561,
-   "",
-   "Cabaret néo-burlesque de Valentina del Pearls avec Froufrou D'absinthe, Haydee, Lolaloo Des Bois, Madame Plum'ti et Miss Glitter Painkiller, mêlant effeuillage, humour et sensualité.",
-   "https://www.fnacspectacles.com/artist/cabaret-burlesque-klub/",
-   "OpenAgenda",
-   "",
-   "https://img.openagenda.com/main/663a5f44e5e64336ad827707869db86f.base.image.jpg",
    "Lyon"
   ],
   [
