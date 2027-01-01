@@ -342,5 +342,37 @@
   ],
   "t": "housenumber",
   "s": 0.768055
+ },
+ "353 rue Garibaldi, 69007, LYON, LYON|45.748|4.852": {
+  "c": [
+   4.851813,
+   45.747981
+  ],
+  "t": "street",
+  "s": 0.6821900000000001
+ },
+ "ZI Nord - Les Vallières, 69530, BRIGNAIS, BRIGNAIS|45.676|4.772": {
+  "c": [
+   4.776557,
+   45.679405
+  ],
+  "t": "locality",
+  "s": 0.5811697734822193
+ },
+ "Berge Bertha Von Suttner, 69007, LYON, LYON|45.747|4.832": {
+  "c": [
+   4.832275,
+   45.746845
+  ],
+  "t": "locality",
+  "s": 0.7829436538461538
+ },
+ "8, Boulevard Gerin, 69200, VÉNISSIEUX, VÉNISSIEUX|45.704|4.882": {
+  "c": [
+   4.882022,
+   45.704316
+  ],
+  "t": "housenumber",
+  "s": 0.6421599998778279
  }
 }
