@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2027-01-02T13:52:57.858Z",
- "n": 197,
+ "maj": "2027-01-02T14:04:41.088Z",
+ "n": 199,
  "ev": [
   [
    "oa-95119010",
@@ -326,6 +326,24 @@
    "Instagram @repairedelacomedie",
    "comédie",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18097688102215123.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-17971616547251341",
+   "bar",
+   "Réouverture de Lokace",
+   "2027-01-04T14:00:00.000Z",
+   "2027-01-04T19:00:00.000Z",
+   "Lokace",
+   "35 Avenue Jean Jaurès 69007 Lyon",
+   45.7509,
+   4.84554,
+   "",
+   "Réouverture de Lokace pour lancer la nouvelle année, avec tapas, découvertes et moments à partager.",
+   "https://www.instagram.com/p/DhsR814ux0-/",
+   "Instagram @lokacebar",
+   "tapas",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17971616547251341.jpg",
    "Lyon"
   ],
   [
@@ -1352,6 +1370,24 @@
    "Instagram @lesucrelyon",
    "techno, house",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18003160665059830.jpg",
+   "Lyon"
+  ],
+  [
+   "ig-17971616547251341-1",
+   "bar",
+   "Huîtres fraîches de saison",
+   "2027-01-10T18:00:00.000Z",
+   "2027-01-10T23:00:00.000Z",
+   "Lokace",
+   "35 Avenue Jean Jaurès 69007 Lyon",
+   45.7509,
+   4.84554,
+   "",
+   "Huîtres fraîches de saison servies avec une sauce et du citron, accompagnées de crevettes sur le plateau.",
+   "https://www.instagram.com/p/DhsR814ux0-/",
+   "Instagram @lokacebar",
+   "huîtres, fruits de mer",
+   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17971616547251341.jpg",
    "Lyon"
   ],
   [
