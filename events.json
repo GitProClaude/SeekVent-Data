@@ -1,27 +1,9 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2027-01-02T04:01:45.390Z",
- "n": 196,
+ "maj": "2027-01-02T05:02:05.542Z",
+ "n": 195,
  "ev": [
-  [
-   "ig-18085198481757841-3",
-   "club",
-   "Nouvel An : La Feria ouverte jusqu'à 6h",
-   "2027-01-01T21:00:00.000Z",
-   "2027-01-02T05:00:00.000Z",
-   "La Feria",
-   "13 quai Romain Rolland, 69005 Lyon",
-   45.76353,
-   4.82891,
-   "",
-   "La Feria reste ouverte pour le Nouvel An, avec entrée gratuite.",
-   "https://www.instagram.com/p/DhhrMepIBm7/",
-   "Instagram @laferialyon",
-   "latino",
-   "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-18085198481757841.jpg",
-   "Lyon"
-  ],
   [
    "oa-95119010",
    "sport",
