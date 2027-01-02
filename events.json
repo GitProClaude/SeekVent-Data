@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2027-01-02T09:01:51.434Z",
- "n": 195,
+ "maj": "2027-01-02T10:01:54.751Z",
+ "n": 196,
  "ev": [
   [
    "oa-95119010",
@@ -2450,6 +2450,24 @@
    "Instagram @culturel_lyon",
    "rnb, années 2000",
    "https://raw.githubusercontent.com/GitProClaude/SeekVent-Data/main/images/ig-17921413635556969.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-91853061",
+   "club",
+   "Club lecture",
+   "2027-01-16T09:30:00.000Z",
+   "2027-01-16T11:30:00.000Z",
+   "Le Rize",
+   "23 Rue Valentin Hauy, 69100 Villeurbanne",
+   45.759928,
+   4.883507,
+   "",
+   "Échange entre lecteurs et bibliothécaires pour présenter ses derniers coups de cœur littéraires ou écouter ceux des autres participants.",
+   "https://openagenda.com/le-rize-villeurbanne/events/91853061_club-lecture-646404",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/aca12cd6da504d8284cc311d2454c0d4.base.image.jpg",
    "Lyon"
   ],
   [
