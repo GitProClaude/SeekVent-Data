@@ -374,5 +374,13 @@
   ],
   "t": "housenumber",
   "s": 0.6421599998778279
+ },
+ "234, cours Emile Zola, 69100, Villeurbanne, Villeurbanne|45.768|4.888": {
+  "c": [
+   4.887708,
+   45.767776
+  ],
+  "t": "housenumber",
+  "s": 0.7120818521101179
  }
 }

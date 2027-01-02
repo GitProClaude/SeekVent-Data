@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2027-01-02T16:01:49.240Z",
- "n": 201,
+ "maj": "2027-01-02T17:01:49.702Z",
+ "n": 203,
  "ev": [
   [
    "oa-95119010",
@@ -2558,6 +2558,42 @@
    "OpenAgenda",
    "",
    "https://img.openagenda.com/main/3e8f95cadd0b4f8ab2a8695133080e7f.base.image.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-39366875",
+   "concert",
+   "THOMAS POITEVIN",
+   "2027-01-16T17:00:00.000Z",
+   "2027-01-16T19:00:00.000Z",
+   "Salle Edouard Herriot",
+   "1  place Antonin Jutard 69003 LYON",
+   45.756531,
+   4.841261,
+   "Tarif : 35,00 €",
+   "Seul-en-scène de Thomas Poitevin, intitulé Yaourt ! Il y incarne des hommes, des femmes et un enfant qui surgissent sur scène avec leurs fantaisies et leur besoin de partage adressé au public.",
+   "https://www.seetickets.com/fr/d/event/thomas-poitevin/salle-edouard-herriot/11743337",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/a3760b8c45be4e4a8db3623b03ebf7fa.base.image.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-84183435",
+   "concert",
+   "Noël éthiopien",
+   "2027-01-16T17:00:00.000Z",
+   "2027-01-16T22:30:00.000Z",
+   "CCVA - Centre Culturel et de la Vie Associative",
+   "234, cours Emile Zola, 69100 Villeurbanne",
+   45.767893,
+   4.887866,
+   "Réservation obligatoire pour le repas. Adultes : 30 € / Étudiants : 15 € / Enfants <10 ans : gratuit",
+   "Découverte de la culture éthiopienne avec repas, musique, habits traditionnels et artisanat, dans une ambiance festive.",
+   "https://openagenda.com/wikilleurbanne/events/84183435_noel-ethiopien-7059052",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/b97a9070f4714955acc5f1521a5451f9.base.image.jpg",
    "Lyon"
   ],
   [
