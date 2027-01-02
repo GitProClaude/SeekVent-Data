@@ -382,5 +382,29 @@
   ],
   "t": "housenumber",
   "s": 0.7120818521101179
+ },
+ "Place de la Nation, 69120, VAULX-EN-VELIN, VAULX-EN-VELIN|45.778|4.922": {
+  "c": [
+   4.921221,
+   45.778049
+  ],
+  "t": "locality",
+  "s": 0.6647107999894257
+ },
+ "33 rue Bossuet 69006 Lyon, Lyon|45.768|4.851": {
+  "c": [
+   4.849616,
+   45.767795
+  ],
+  "t": "housenumber",
+  "s": 0.7628877093421313
+ },
+ "234 cours émile zola 69100 Villeurbanne, Villeurbanne|45.768|4.888": {
+  "c": [
+   4.887708,
+   45.767776
+  ],
+  "t": "housenumber",
+  "s": 0.7120818521101179
  }
 }
