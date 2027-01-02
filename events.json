@@ -1,8 +1,8 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2027-01-02T12:01:59.903Z",
- "n": 196,
+ "maj": "2027-01-02T13:01:47.153Z",
+ "n": 197,
  "ev": [
   [
    "oa-95119010",
@@ -2468,6 +2468,24 @@
    "OpenAgenda",
    "",
    "https://img.openagenda.com/main/aca12cd6da504d8284cc311d2454c0d4.base.image.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-23294552",
+   "autre",
+   "MARC-ANTOINE LE BRET",
+   "2027-01-16T13:00:00.000Z",
+   "2027-01-16T15:00:00.000Z",
+   "Salle Edouard Herriot",
+   "1  place Antonin Jutard 69003 LYON",
+   45.756531,
+   4.841261,
+   "Tarif : 35,00 €",
+   "Marc-Antoine Le Bret mêle stand-up et imitations dans une odyssée au cœur de son cerveau, où ses personnages racontent sa propre histoire.",
+   "https://www.seetickets.com/fr/d/event/marc-antoine-le-bret/salle-edouard-herriot/11740381",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/cf4700e60cd6427594207d58c6ae7846.base.image.jpg",
    "Lyon"
   ],
   [
