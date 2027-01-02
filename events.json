@@ -1,7 +1,7 @@
 {
  "v": 2,
  "ville": "lyon",
- "maj": "2027-01-02T14:04:41.088Z",
+ "maj": "2027-01-02T14:05:33.238Z",
  "n": 199,
  "ev": [
   [
@@ -2522,6 +2522,42 @@
    "OpenAgenda",
    "",
    "https://img.openagenda.com/main/cf4700e60cd6427594207d58c6ae7846.base.image.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-14172906",
+   "concert",
+   "Festival Drôlement Bien",
+   "2027-01-16T14:00:00.000Z",
+   "2027-01-16T16:00:00.000Z",
+   "Halle Tony Garnier",
+   "20, Place Docteurs Mérieux, 69007 Lyon",
+   45.731366,
+   4.825486,
+   "",
+   "Festival d'humour de quatre jours avec près de 40 spectacles dans 9 salles de la métropole. Au programme : des têtes d'affiche, le meilleur de la scène actuelle, de jeunes talents, des projections de films cultes et un engagement social.",
+   "https://www.fnacspectacles.com/artist/festival-drolement-bien/festival-drolement-bien-lyon-4148683/",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/c936aaca4380431a921cfefaa0d3a578.base.image.jpg",
+   "Lyon"
+  ],
+  [
+   "oa-42406792",
+   "club",
+   "Le RIZEFIRE CLUB",
+   "2027-01-16T14:00:00.000Z",
+   "2027-01-16T16:00:00.000Z",
+   "Le Rize",
+   "23 Rue Valentin Hauy, 69100 Villeurbanne",
+   45.759928,
+   4.883507,
+   "",
+   "Club de jeux de rôle pour jeunes dès 12 ans, une fois par mois. On y découvre les jeux des médiathèques de Villeurbanne, on parle des nouveautés, on crée son propre jeu et on joue.",
+   "https://openagenda.com/le-rize-villeurbanne/events/42406792_le-rizefire-club-le-rdv-dedie-au-jeu-de-role-8332263",
+   "OpenAgenda",
+   "",
+   "https://img.openagenda.com/main/3e8f95cadd0b4f8ab2a8695133080e7f.base.image.jpg",
    "Lyon"
   ],
   [
